@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Imbue Lab | Path of Exile</title>
+<style>
+:root {
+  --bg:#101116;
+  --panel:#191b23;
+  --panel2:#20232d;
+  --text:#eeeef2;
+  --muted:#9295a3;
+  --gold:#c5a66b;
+  --red:#d66c6c;
+  --green:#63b987;
+  --blue:#6d9dd5;
+  --border:#30333e;
+}
+* {box-sizing:border-box}
+body {
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:Inter,Arial,sans-serif;
+}
+header {
+  border-bottom:1px solid var(--border);
+  padding:22px 6%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.logo {font-size:22px;letter-spacing:3px;color:var(--gold);font-weight:800}
+.logo span {color:#fff}
+.tag {font-size:11px;color:var(--muted);letter-spacing:2px}
+main {max-width:1050px;margin:40px auto;padding:0 20px}
+.intro {margin-bottom:30px}
+h1 {font-size:34px;margin:0 0 10px}
+h1 span {color:var(--gold)}
+.subtitle {color:var(--muted);line-height:1.6}
+.layout {display:grid;grid-template-columns:1.1fr .9fr;gap:20px}
+.panel {
+  background:var(--panel);
+  border:1px solid var(--border);
+  border-radius:10px;
+  padding:23px;
+  margin-bottom:18px;
+}
+h2 {font-size:16px;margin:0 0 20px}
+label {display:block;color:var(--muted);font-size:12px;margin:16px 0 8px}
+input,select,textarea {
+  width:100%;background:var(--bg);color:var(--text);
+  border:1px solid var(--border);border-radius:6px;
+  padding:12px;font:inherit;outline:none;
+}
+input:focus,textarea:focus,select:focus {border-color:var(--gold)}
+textarea {min-height:145px;resize:vertical;line-height:1.6}
+.coins {display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+.coin {
+  padding:13px 5px;border:1px solid var(--border);
+  background:var(--bg);border-radius:7px;
+  color:var(--muted);cursor:pointer;
+}
+.coin.active {border-color:var(--gold);color:var(--gold);background:#28251e}
+.coin.red.active {border-color:var(--red);color:var(--red)}
+.coin.green.active {border-color:var(--green);color:var(--green)}
+.coin.blue.active {border-color:var(--blue);color:var(--blue)}
+.supports {
+  max-height:280px;overflow:auto;margin-top:12px;
+  display:grid;grid-template-columns:1fr 1fr;gap:7px;
+}
+.support {
+  display:flex;align-items:center;gap:8px;
+  padding:9px;background:var(--bg);border-radius:5px;
+  font-size:12px;cursor:pointer;
+}
+.support input {width:auto;accent-color:var(--gold)}
+.muted {color:var(--muted);font-size:12px;line-height:1.6}
+.result {
+  background:linear-gradient(145deg,#29251e,#191b23);
+  border:1px solid #5c4c31;
+  border-radius:9px;padding:24px;text-align:center;
+}
+.result-label {color:var(--gold);font-size:11px;letter-spacing:2px}
+.big {font-size:45px;font-weight:800;margin:12px 0;color:#e5c78b}
+.stats {display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.stat {background:var(--panel2);padding:15px;border-radius:7px}
+.stat strong {display:block;font-size:21px;margin-bottom:5px}
+.stat span {font-size:11px;color:var(--muted)}
+.bar {height:9px;background:#30333e;border-radius:10px;overflow:hidden;margin-top:18px}
+.fill {height:100%;background:var(--gold);width:0;transition:width .2s}
+button.action {
+  border:0;background:var(--gold);color:#17130c;
+  padding:12px 17px;border-radius:6px;font-weight:700;
+  cursor:pointer;width:100%;margin-top:14px;
+}
+button.action:hover {background:#dfc18a}
+.notice {
+  border-left:3px solid var(--gold);padding:12px;
+  background:#25231e;color:#c8bda8;
+  font-size:12px;line-height:1.6;margin-top:15px;
+}
+footer {
+  text-align:center;color:var(--muted);font-size:11px;
+  padding:35px 15px;border-top:1px solid var(--border);
+}
+@media(max-width:720px) {
+  .layout {grid-template-columns:1fr}
+  h1 {font-size:27px}
+  main {margin-top:25px}
+  .supports {grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">IMBUE <span>LAB</span></div>
+  <div class="tag">PATH OF EXILE 1 · GEM TOOLS</div>
+</header>
+
+<main>
+  <div class="intro">
+    <h1>Find your perfect <span>imbue.</span></h1>
+    <p class="subtitle">
+      Calculate your chances of obtaining the support gems
+      you want. Select your skill, coin and acceptable outcomes.
+    </p>
+  </div>
+
+  <div class="layout">
+    <section>
+      <div class="panel">
+        <h2>01 / Your skill gem</h2>
+        <label for="gem">Skill gem name</label>
+        <input id="gem" placeholder="e.g. Fireball">
+        <label>Imbue coin</label>
+        <div class="coins">
+          <button class="coin red active" data-coin="Power">POWER<br>STR</button>
+          <button class="coin green" data-coin="Skill">SKILL<br>DEX</button>
+          <button class="coin blue" data-coin="Knowledge">KNOWLEDGE<br>INT</button>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2>02 / Eligible support pool</h2>
+        <p class="muted">
+          Enter the eligible supports for this skill and coin,
+          one support per line. Only enter supports that can
+          actually roll on this gem.
+        </p>
+        <label for="pool">Eligible support gems</label>
+        <textarea id="pool" placeholder="Support Gem A&#10;Support Gem B&#10;Support Gem C"></textarea>
+        <button class="action" id="load">Load support pool</button>
+        <p class="muted" id="poolCount">No support pool loaded.</p>
+      </div>
+
+      <div class="panel">
+        <h2>03 / Your desired supports</h2>
+        <p class="muted">Select every support you would be happy to receive.</p>
+        <input id="filter" placeholder="Search supports...">
+        <div class="supports" id="supports">
+          <p class="muted">Load a support pool to begin.</p>
+        </div>
+        <p class="muted" id="selectedCount">0 desired supports selected.</p>
+      </div>
+    </section>
+
+    <aside>
+      <div class="panel">
+        <h2>Probability breakdown</h2>
+        <div class="result">
+          <div class="result-label">CHANCE PER ATTEMPT</div>
+          <div class="big" id="chance">--%</div>
+          <div class="muted" id="fraction">Select your desired supports</div>
+          <div class="bar"><div class="fill" id="fill"></div></div>
+        </div>
+        <div class="stats">
+          <div class="stat">
+            <strong id="average">--</strong>
+            <span>Average attempts</span>
+          </div>
+          <div class="stat">
+            <strong id="median">--</strong>
+            <span>Attempts for 50% chance</span>
+          </div>
+          <div class="stat">
+            <strong id="ninety">--</strong>
+            <span>Attempts for 90% chance</span>
+          </div>
+          <div class="stat">
+            <strong id="ninetyfive">--</strong>
+            <span>Attempts for 95% chance</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2>Attempts simulator</h2>
+        <label for="attempts">Number of attempts</label>
+        <input id="attempts" type="number" min="1" max="100000" value="10">
+        <div class="result" style="margin-top:15px">
+          <div class="result-label">CUMULATIVE SUCCESS CHANCE</div>
+          <div class="big" id="cumulative">--%</div>
+          <div class="muted" id="attemptLabel">After 10 attempts</div>
+        </div>
+      </div>
+
+      <div class="notice">
+        <strong>Important:</strong> This initial calculator assumes
+        all eligible supports are equally weighted and that attempts
+        are independent. Results are only as accurate as the support
+        pool supplied. These are not yet verified in-game odds.
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer>
+  IMBUE LAB · An independent Path of Exile community tool.
+  Not affiliated with Grinding Gear Games.
+</footer>
+
+<script>
+let coin = "Power";
+let pool = [];
+let desired = new Set();
+
+const $ = id => document.getElementById(id);
+
+document.querySelectorAll(".coin").forEach(button => {
+  button.addEventListener("click", () => {
+    document.querySelectorAll(".coin").forEach(b => b.classList.remove("active"));
+    button.classList.add("active");
+    coin = button.dataset.coin;
+  });
+});
+
+$("load").addEventListener("click", () => {
+  pool = [...new Set(
+    $("pool").value.split("\n").map(s => s.trim()).filter(Boolean)
+  )];
+  desired.clear();
+  renderSupports();
+  calculate();
+});
+
+$("filter").addEventListener("input", renderSupports);
+$("attempts").addEventListener("input", calculate);
+
+function renderSupports() {
+  const query = $("filter").value.toLowerCase();
+  const container = $("supports");
+  container.innerHTML = "";
+
+  const filtered = pool.filter(name => name.toLowerCase().includes(query));
+
+  if (!filtered.length) {
+    container.innerHTML = '<p class="muted">No matching supports.</p>';
+  }
+
+  filtered.forEach(name => {
+    const label = document.createElement("label");
+    label.className = "support";
+
+    const checkbox = document.createElement("input");
+    checkbox.type = "checkbox";
+    checkbox.checked = desired.has(name);
+
+    checkbox.addEventListener("change", () => {
+      if (checkbox.checked) desired.add(name);
+      else desired.delete(name);
+      calculate();
+    });
+
+    const text = document.createElement("span");
+    text.textContent = name;
+    label.append(checkbox, text);
+    container.append(label);
+  });
+
+  $("poolCount").textContent = pool.length + " unique eligible supports loaded.";
+  $("selectedCount").textContent = desired.size + " desired supports selected.";
+}
+
+function attemptsFor(target, p) {
+  if (p <= 0) return "Impossible";
+  if (p >= 1) return "1";
+  return Math.ceil(Math.log(1 - target) / Math.log(1 - p));
+}
+
+function calculate() {
+  const total = pool.length;
+  const wanted = desired.size;
+  const p = total > 0 ? wanted / total : 0;
+  const attempts = Math.max(1, Math.min(100000, Number($("attempts").value) || 1));
+
+  $("chance").textContent = total ? (p * 100).toFixed(2) + "%" : "--%";
+  $("fraction").textContent = total ? wanted + " / " + total + " eligible supports" : "Select your support pool";
+  $("fill").style.width = (p * 100) + "%";
+  $("average").textContent = p > 0 ? (1 / p).toFixed(2) : "--";
+  $("median").textContent = p > 0 ? attemptsFor(0.5, p) : "--";
+  $("ninety").textContent = p > 0 ? attemptsFor(0.9, p) : "--";
+  $("ninetyfive").textContent = p > 0 ? attemptsFor(0.95, p) : "--";
+
+  const cumulative = p > 0 ? 1 - Math.pow(1 - p, attempts) : 0;
+  $("cumulative").textContent = (cumulative * 100).toFixed(2) + "%";
+  $("attemptLabel").textContent = "After " + attempts + " attempts";
+  $("selectedCount").textContent = wanted + " desired supports selected.";
+}
+
+calculate();
+</script>
+</body>
+</html>
