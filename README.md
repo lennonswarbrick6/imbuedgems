@@ -52,3 +52,6 @@ Skill/support compatibility is inferred from RePoE `allowed_types` and `excluded
 - Compatibility data reference: https://github.com/zgeoff/poe-skill-support-reference
 
 Independent community project; not affiliated with Grinding Gear Games.
+
+Entirely vibecoded (if u can even call it that) by ChatGPT 6.3 Astra
+Hopefully my sources don't mind me taking their works, if people request i can update this maybe idk. Feel free to use it in any other community tools if you so please, might make more stuff like this in the future.
