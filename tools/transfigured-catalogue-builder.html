@@ -1,0 +1,351 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Imbue Lab - Transfigured Catalogue Builder</title>
+<style>
+:root {
+  --bg:#101116;
+  --panel:#1c202a;
+  --text:#eee;
+  --muted:#999eae;
+  --gold:#c5a66b;
+  --border:#30333e;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;padding:30px 20px;
+  background:var(--bg);color:var(--text);
+  font-family:Arial,sans-serif;
+}
+main{max-width:850px;margin:auto}
+h1{color:var(--gold);letter-spacing:3px}
+p{color:var(--muted);line-height:1.6}
+.panel{
+  background:var(--panel);
+  border:1px solid var(--border);
+  border-radius:9px;
+  padding:22px;margin:20px 0;
+}
+input{display:block;margin:15px 0;max-width:100%}
+button{
+  background:var(--gold);color:#17130c;
+  border:0;border-radius:5px;
+  padding:13px 18px;font-weight:bold;
+  cursor:pointer;margin:5px;
+}
+pre{
+  background:var(--bg);padding:15px;
+  border-radius:6px;white-space:pre-wrap;
+  overflow-wrap:anywhere;color:#a9d5b5;
+  font-size:12px;line-height:1.6;
+}
+.stat{
+  display:inline-block;background:#29251e;
+  border:1px solid #5c4c31;
+  border-radius:6px;padding:12px;margin:5px;
+}
+.stat strong{
+  display:block;font-size:23px;color:var(--gold);
+}
+.stat span{font-size:11px;color:var(--muted)}
+</style>
+</head>
+<body>
+<main>
+
+<h1>IMBUE LAB</h1>
+<p>Transfigured Skill Gem Catalogue Builder</p>
+
+<div class="panel">
+<h2>01 / Upload skill database</h2>
+<p>Use your freshly regenerated skill-gems.json.</p>
+<input type="file" id="skills" accept=".json">
+<button id="build">Build transfigured catalogue</button>
+</div>
+
+<div class="panel">
+<h2>02 / Results</h2>
+<div id="status">Waiting for database.</div>
+<div id="stats"></div>
+<pre id="output">No catalogue generated.</pre>
+<div id="downloads"></div>
+</div>
+
+</main>
+
+<script>
+const $ = id => document.getElementById(id);
+
+function normalise(value) {
+  return String(value || "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]/g,"");
+}
+
+function download(filename,data) {
+  const blob = new Blob(
+    [JSON.stringify(data,null,2)],
+    {type:"application/json"}
+  );
+
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+
+  a.href = url;
+  a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+
+  setTimeout(() => URL.revokeObjectURL(url),1000);
+}
+
+$("build").addEventListener("click",async () => {
+  const file = $("skills").files[0];
+
+  if (!file) {
+    $("status").textContent =
+      "Please upload skill-gems.json.";
+    return;
+  }
+
+  try {
+    $("status").textContent = "Reading database...";
+
+    const records = JSON.parse(await file.text());
+
+    if (!Array.isArray(records)) {
+      throw new Error("Expected an array of skill records.");
+    }
+
+    // Create lookup of original, non-transfigured skills.
+    const originals = new Map();
+
+    for (const gem of records) {
+      if (!gem.id || !gem.active_skill) continue;
+
+      if (gem.discriminator === "alt_x" ||
+          gem.discriminator === "alt_y") continue;
+
+      if (gem.is_vaal) continue;
+
+      originals.set(
+        normalise(gem.id),
+        gem
+      );
+    }
+
+    const catalogue = [];
+    const audit = [];
+
+    for (const gem of records) {
+      if (!gem.active_skill) continue;
+
+      const discriminator =
+        String(gem.discriminator || "").toLowerCase();
+
+      const id = String(gem.id || "");
+
+      let variant = null;
+
+      if (discriminator === "alt_x") {
+        variant = "X";
+      } else if (discriminator === "alt_y") {
+        variant = "Y";
+      } else {
+        const match = id.match(/Alt([XY])$/i);
+
+        if (match) variant = match[1].toUpperCase();
+      }
+
+      if (!variant) continue;
+
+      if (gem.is_vaal) {
+        audit.push({
+          id,
+          reason:"Vaal variant excluded"
+        });
+        continue;
+      }
+
+      // Remove AltX or AltY to identify the base skill.
+      const originalId = id.replace(/Alt[XY]$/i,"");
+      const original = originals.get(
+        normalise(originalId)
+      );
+
+      const variantName =
+        gem.active_skill.display_name ||
+        gem.name ||
+        id;
+
+      const originalName = original
+        ? (
+          original.active_skill?.display_name ||
+          original.name ||
+          originalId
+        )
+        : null;
+
+      const effectiveness =
+        gem.static?.damage_effectiveness ?? null;
+
+      const record = {
+        id,
+        gem_id:gem.gem_id || null,
+
+        original_skill_id:originalId,
+        original_skill_name:originalName,
+
+        transfigured_name:variantName,
+
+        discriminator,
+        variant,
+
+        colour:gem.colour || null,
+
+        damage_effectiveness:effectiveness,
+
+        critical_strike_chance:
+          gem.static?.crit_chance ?? null,
+
+        active_skill_id:
+          gem.active_skill.id || null,
+
+        description:
+          gem.active_skill.description || "",
+
+        skill_types:
+          gem.active_skill.types || [],
+
+        release_state:
+          gem.release_state || null,
+
+        verification:{
+          original_skill_found:!!original,
+          name_found:!!variantName,
+          damage_effectiveness_found:
+            effectiveness !== null,
+          status:
+            !original ? "needs_review" :
+            effectiveness === null ? "partial" :
+            "source_data_present"
+        }
+      };
+
+      catalogue.push(record);
+
+      if (!original || effectiveness === null) {
+        audit.push({
+          id,
+          transfigured_name:variantName,
+          reason:!original
+            ? "Original skill could not be matched"
+            : "Damage effectiveness missing"
+        });
+      }
+    }
+
+    catalogue.sort((a,b) =>
+      a.original_skill_name?.localeCompare(
+        b.original_skill_name || ""
+      ) || a.variant.localeCompare(b.variant)
+    );
+
+    const altX = catalogue.filter(g =>
+      g.variant === "X"
+    );
+
+    const altY = catalogue.filter(g =>
+      g.variant === "Y"
+    );
+
+    const metadata = {
+      game:"Path of Exile 1",
+      game_version:"3.30",
+      generated_at:new Date().toISOString(),
+      source_file:file.name,
+
+      total_transfigured:catalogue.length,
+      alt_x_count:altX.length,
+      alt_y_count:altY.length,
+
+      original_matches:catalogue.filter(
+        g => g.verification.original_skill_found
+      ).length,
+
+      damage_effectiveness_available:catalogue.filter(
+        g => g.verification.damage_effectiveness_found
+      ).length,
+
+      review_count:audit.length,
+
+      warning:
+        "Damage effectiveness is copied from RePoE source data. It is not a measure of total skill damage."
+    };
+
+    const files = [
+      ["transfigured-gem-catalogue.json",catalogue],
+      ["transfigured-gem-audit.json",audit],
+      ["transfigured-gem-metadata.json",metadata]
+    ];
+
+    $("status").textContent =
+      "Catalogue generated! Three files ready.";
+
+    $("stats").innerHTML = `
+      <div class="stat">
+        <strong>${catalogue.length}</strong>
+        <span>Total transfigured</span>
+      </div>
+      <div class="stat">
+        <strong>${altX.length}</strong>
+        <span>Alt X</span>
+      </div>
+      <div class="stat">
+        <strong>${altY.length}</strong>
+        <span>Alt Y</span>
+      </div>
+      <div class="stat">
+        <strong>${metadata.original_matches}</strong>
+        <span>Original matches</span>
+      </div>
+      <div class="stat">
+        <strong>${metadata.damage_effectiveness_available}</strong>
+        <span>Damage values found</span>
+      </div>
+      <div class="stat">
+        <strong>${audit.length}</strong>
+        <span>Needs review</span>
+      </div>
+    `;
+
+    $("output").textContent =
+      JSON.stringify(metadata,null,2);
+
+    $("downloads").innerHTML = "";
+
+    files.forEach(([filename,data]) => {
+      const button = document.createElement("button");
+
+      button.textContent = "Download " + filename;
+
+      button.addEventListener("click",() =>
+        download(filename,data)
+      );
+
+      $("downloads").appendChild(button);
+    });
+
+  } catch(error) {
+    $("status").textContent = "Generation failed.";
+    $("output").textContent =
+      error.stack || error.message;
+  }
+});
+</script>
+</body>
+</html>
