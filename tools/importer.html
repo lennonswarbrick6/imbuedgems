@@ -51,17 +51,31 @@ function getRecords(data) {
   throw new Error("Unexpected JSON format.");
 }
 
+
 function cleanGem(gem) {
   const active = gem.active_skill || {};
   const support = gem.support_gem || {};
+  const item = gem.base_item || {};
 
   return {
     id: gem.id || "",
-    name: gem.display_name || gem.name || "",
+    gem_id: item.id || null,
+
+    name:
+      item.display_name ||
+      active.display_name ||
+      support.support_name ||
+      gem.display_name ||
+      gem.name ||
+      gem.id,
+
+    has_gem_item: !!gem.base_item,
     is_support: gem.is_support === true,
-    release_state: gem.release_state || "unknown",
+    release_state: item.release_state || null,
     colour: gem.color || "",
+
     tags: gem.tags || [],
+
     active_skill: gem.active_skill ? {
       description: active.description || "",
       types: active.types || [],
@@ -70,6 +84,7 @@ function cleanGem(gem) {
       is_manually_casted: active.is_manually_casted ?? null,
       is_skill_totem: active.is_skill_totem ?? null
     } : null,
+
     support_gem: gem.support_gem ? {
       allowed_types: support.allowed_types || [],
       excluded_types: support.excluded_types || [],
@@ -79,6 +94,7 @@ function cleanGem(gem) {
     } : null
   };
 }
+
 
 function download(filename, data) {
   const blob = new Blob(
