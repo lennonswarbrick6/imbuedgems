@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Imbue Lab Database Importer</title>
+<style>
+body{background:#11131a;color:#eee;font:15px Arial,sans-serif;max-width:750px;margin:50px auto;padding:20px}
+h1{color:#c5a66b}
+section{background:#1c202a;padding:22px;border-radius:10px;margin:18px 0}
+button,input{padding:12px;margin:8px 0}
+button{background:#c5a66b;border:0;border-radius:5px;cursor:pointer;font-weight:bold}
+input{max-width:100%}
+pre{white-space:pre-wrap;background:#101116;padding:15px;border-radius:6px;color:#a9d5b5}
+small{color:#a0a4b2}
+</style>
+</head>
+<body>
+<h1>IMBUE LAB</h1>
+<p>PoE 1 gem database importer</p>
+
+<section>
+<h2>1. Select RePoE data</h2>
+<p>Choose your existing gems.min.json file.</p>
+<input type="file" id="file" accept=".json,application/json">
+<br>
+<button id="process">Process gem database</button>
+</section>
+
+<section>
+<h2>2. Import results</h2>
+<div id="status">Waiting for a JSON file.</div>
+<pre id="summary">No data loaded.</pre>
+<div id="downloads"></div>
+</section>
+
+<script>
+const status = document.getElementById("status");
+const summary = document.getElementById("summary");
+const downloads = document.getElementById("downloads");
+
+function getRecords(data) {
+  if (Array.isArray(data)) return data;
+  if (data && typeof data === "object") {
+    return Object.entries(data).map(([key, value]) => ({
+      ...value,
+      id: value.id || key
+    }));
+  }
+  throw new Error("Unexpected JSON format.");
+}
+
+function cleanGem(gem) {
+  const active = gem.active_skill || {};
+  const support = gem.support_gem || {};
+
+  return {
+    id: gem.id || "",
+    name: gem.display_name || gem.name || "",
+    is_support: gem.is_support === true,
+    release_state: gem.release_state || "unknown",
+    colour: gem.color || "",
+    tags: gem.tags || [],
+    active_skill: gem.active_skill ? {
+      description: active.description || "",
+      types: active.types || [],
+      weapon_restrictions: active.weapon_restrictions || [],
+      is_manually_casted: active.is_manually_casted ?? null,
+      is_skill_totem: active.is_skill_totem ?? null
+    } : null,
+    support_gem: gem.support_gem ? {
+      allowed_types: support.allowed_types || [],
+      excluded_types: support.excluded_types || [],
+      added_types: support.added_types || [],
+      supports_gems_only: support.supports_gems_only ?? null,
+      letter: support.letter || ""
+    } : null
+  };
+}
+
+function download(filename, data) {
+  const blob = new Blob(
+    [JSON.stringify(data, null, 2)],
+    {type:"application/json"}
+  );
+  const url = URL.createObjectURL(blob);
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = filename;
+  link.click();
+  URL.revokeObjectURL(url);
+}
+
+document.getElementById("process").addEventListener("click", async () => {
+  const file = document.getElementById("file").files[0];
+
+  if (!file) {
+    status.textContent = "Please select gems.min.json first.";
+    return;
+  }
+
+  try {
+    status.textContent = "Reading and processing...";
+    const data = JSON.parse(await file.text());
+    const records = getRecords(data);
+    const gems = records.map(cleanGem);
+
+    const skills = gems.filter(g =>
+      !g.is_support && g.active_skill
+    );
+
+    const supports = gems.filter(g =>
+      g.is_support && g.support_gem
+    );
+
+    const unknown = gems.filter(g =>
+      !g.active_skill && !g.support_gem
+    );
+
+    const metadata = {
+      game: "Path of Exile 1",
+      source: "RePoE",
+      source_file: file.name,
+      imported_at: new Date().toISOString(),
+      total_records: gems.length,
+      skill_count: skills.length,
+      support_count: supports.length,
+      other_count: unknown.length,
+      compatibility_status: "Not yet verified",
+      probability_status: "Not yet verified"
+    };
+
+    download("skill-gems.json", skills);
+    download("support-gems.json", supports);
+    download("import-metadata.json", metadata);
+
+    status.textContent = "Import complete! Three files downloaded.";
+
+    summary.textContent =
+      "Total records: " + gems.length +
+      "\nActive skill gems: " + skills.length +
+      "\nSupport gems: " + supports.length +
+      "\nOther records: " + unknown.length +
+      "\n\nSource: " + file.name +
+      "\n\nCompatibility has NOT been calculated yet.";
+  } catch (error) {
+    status.textContent = "Import failed.";
+    summary.textContent = error.message;
+  }
+});
+</script>
+</body>
+</html>
