@@ -1,9 +1,11 @@
 [
   {
     "id": "SupportAddedFireDamage",
+    "gem_id": "Metadata/Items/Gems/SupportGemAddedFireDamage",
     "name": "Added Fire Damage Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "fire",
@@ -25,9 +27,11 @@
   },
   {
     "id": "SupportFasterAttacks",
+    "gem_id": "Metadata/Items/Gems/SupportGemFasterAttack",
     "name": "Faster Attacks Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "attack",
@@ -48,9 +52,11 @@
   },
   {
     "id": "SupportGreaterMultipleProjectiles",
+    "gem_id": "Metadata/Items/Gems/SupportGemGreaterMultipleProjectiles",
     "name": "Greater Multiple Projectiles Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "dexterity",
@@ -75,9 +81,11 @@
   },
   {
     "id": "SupportLesserMultipleProjectiles",
+    "gem_id": "Metadata/Items/Gems/SupportGemLesserMultipleProjectiles",
     "name": "Multiple Projectiles Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "dexterity",
@@ -102,9 +110,11 @@
   },
   {
     "id": "SupportFasterProjectiles",
+    "gem_id": "Metadata/Items/Gems/SupportGemFasterProjectiles",
     "name": "Faster Projectiles Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "dexterity",
@@ -129,9 +139,11 @@
   },
   {
     "id": "SupportAddedColdDamage",
+    "gem_id": "Metadata/Items/Gems/SupportGemAddedColdDamage",
     "name": "Added Cold Damage Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "cold",
@@ -152,9 +164,11 @@
   },
   {
     "id": "SupportAdditionalAccuracy",
+    "gem_id": "Metadata/Items/Gems/SupportGemAdditionalAccuracy",
     "name": "Additional Accuracy Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "attack",
@@ -175,9 +189,11 @@
   },
   {
     "id": "SupportIncreasedAreaOfEffect",
+    "gem_id": "Metadata/Items/Gems/SupportGemIncreasedAreaOfEffect",
     "name": "Increased Area of Effect Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "intelligence",
@@ -199,9 +215,11 @@
   },
   {
     "id": "SupportAddedLightningDamage",
+    "gem_id": "Metadata/Items/Gems/SupportGemAddedLightningDamage",
     "name": "Added Lightning Damage Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "lightning",
@@ -222,9 +240,11 @@
   },
   {
     "id": "SupportInspiration",
+    "gem_id": "Metadata/Items/Gems/SupportGemReducedMana",
     "name": "Inspiration Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "critical",
@@ -242,9 +262,11 @@
   },
   {
     "id": "SupportIncreasedCriticalStrikes",
+    "gem_id": "Metadata/Items/Gems/SupportGemIncreasedCriticalStrikes",
     "name": "Increased Critical Strikes Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "critical",
@@ -265,9 +287,11 @@
   },
   {
     "id": "SupportIncreasedCriticalDamage",
+    "gem_id": "Metadata/Items/Gems/SupportGemIncreasedCriticalDamage",
     "name": "Increased Critical Damage Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "critical",
@@ -288,9 +312,11 @@
   },
   {
     "id": "SupportKnockback",
+    "gem_id": "Metadata/Items/Gems/SupportGemKnockback",
     "name": "Knockback Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "strength",
@@ -310,9 +336,11 @@
   },
   {
     "id": "SupportLifeLeech",
+    "gem_id": "Metadata/Items/Gems/SupportGemLifeLeech",
     "name": "Life Leech Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "strength",
@@ -332,9 +360,11 @@
   },
   {
     "id": "SupportManaLeech",
+    "gem_id": "Metadata/Items/Gems/SupportGemManaLeech",
     "name": "Mana Leech Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "dexterity",
@@ -353,9 +383,11 @@
   },
   {
     "id": "SupportAddedChaosDamage",
+    "gem_id": "Metadata/Items/Gems/SupportGemAddedChaosDamage",
     "name": "Added Chaos Damage Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "chaos",
@@ -376,9 +408,11 @@
   },
   {
     "id": "SupportCastLinkedCursesOnCurse",
+    "gem_id": "Metadata/Items/Gems/SupportGemCastLinkedCursesOnCurse",
     "name": "WIP Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "unreleased",
     "colour": "w",
     "tags": [
       "support",
@@ -403,9 +437,11 @@
   },
   {
     "id": "SupportStun",
+    "gem_id": "Metadata/Items/Gems/SupportGemStun",
     "name": "Stun Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "strength",
@@ -425,9 +461,11 @@
   },
   {
     "id": "SupportPierce",
+    "gem_id": "Metadata/Items/Gems/SupportGemPierce",
     "name": "Pierce Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "dexterity",
@@ -449,9 +487,11 @@
   },
   {
     "id": "SupportTrap",
+    "gem_id": "Metadata/Items/Gems/SupportGemTrap",
     "name": "Trap Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "dexterity",
@@ -483,9 +523,11 @@
   },
   {
     "id": "SupportMeleePhysicalDamage",
+    "gem_id": "Metadata/Items/Gems/SupportGemMeleePhysicalDamage",
     "name": "Melee Physical Damage Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "melee",
@@ -507,9 +549,11 @@
   },
   {
     "id": "SupportItemQuantity",
+    "gem_id": "Metadata/Items/Gems/SupportGemItemQuantity",
     "name": "Item Quantity Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "legacy",
     "colour": "r",
     "tags": [
       "strength",
@@ -531,9 +575,11 @@
   },
   {
     "id": "SupportItemRarity",
+    "gem_id": "Metadata/Items/Gems/SupportGemItemRarity",
     "name": "Item Rarity Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "intelligence",
@@ -555,9 +601,11 @@
   },
   {
     "id": "SupportFasterCasting",
+    "gem_id": "Metadata/Items/Gems/SupportGemFasterCast",
     "name": "Faster Casting Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "intelligence",
@@ -580,9 +628,11 @@
   },
   {
     "id": "SupportConcentratedEffect",
+    "gem_id": "Metadata/Items/Gems/SupportGemConcentratedEffect",
     "name": "Concentrated Effect Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "intelligence",
@@ -604,9 +654,11 @@
   },
   {
     "id": "SupportMinionDamage",
+    "gem_id": "Metadata/Items/Gems/SupportGemMinionDamage",
     "name": "Minion Damage Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "intelligence",
@@ -626,9 +678,11 @@
   },
   {
     "id": "SupportMoreDuration",
+    "gem_id": "Metadata/Items/Gems/SupportGemIncreasedDuration",
     "name": "More Duration Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "strength",
@@ -649,9 +703,11 @@
   },
   {
     "id": "SupportColdToFire",
+    "gem_id": "Metadata/Items/Gems/SupportGemColdToFire",
     "name": "Cold to Fire Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "cold",
@@ -673,9 +729,11 @@
   },
   {
     "id": "SupportCombustion",
+    "gem_id": "Metadata/Items/Gems/SupportGemChanceToIgnite",
     "name": "Combustion Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "fire",
@@ -696,9 +754,11 @@
   },
   {
     "id": "SupportMinionSpeed",
+    "gem_id": "Metadata/Items/Gems/SupportGemMinionSpeed",
     "name": "Minion Speed Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "movement",
@@ -719,9 +779,11 @@
   },
   {
     "id": "SupportMinionLife",
+    "gem_id": "Metadata/Items/Gems/SupportGemMinionLife",
     "name": "Minion Life Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "intelligence",
@@ -741,9 +803,11 @@
   },
   {
     "id": "SupportElementalDamageWithAttacks",
+    "gem_id": "Metadata/Items/Gems/SupportGemWeaponElementalDamage",
     "name": "Elemental Damage with Attacks Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "attack",
@@ -764,9 +828,11 @@
   },
   {
     "id": "SupportBloodlust",
+    "gem_id": "Metadata/Items/Gems/SupportGemBloodlust",
     "name": "Bloodlust Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "attack",
@@ -788,9 +854,11 @@
   },
   {
     "id": "SupportLifeGainOnHit",
+    "gem_id": "Metadata/Items/Gems/SupportGemLifeGainOnHit",
     "name": "Life Gain on Hit Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "attack",
@@ -811,9 +879,11 @@
   },
   {
     "id": "SupportElementalProliferation",
+    "gem_id": "Metadata/Items/Gems/SupportGemElementalProliferation",
     "name": "Elemental Proliferation Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "cold",
@@ -840,9 +910,11 @@
   },
   {
     "id": "SupportArrogance",
+    "gem_id": "Metadata/Items/Gems/SupportGemBloodMagic",
     "name": "Arrogance Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "aura",
@@ -864,9 +936,11 @@
   },
   {
     "id": "SupportCullingStrike",
+    "gem_id": "Metadata/Items/Gems/SupportGemCullingStrike",
     "name": "Culling Strike Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "dexterity",
@@ -886,9 +960,11 @@
   },
   {
     "id": "SupportPointBlank",
+    "gem_id": "Metadata/Items/Gems/SupportGemPointBlank",
     "name": "Point Blank Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "projectile",
@@ -910,9 +986,11 @@
   },
   {
     "id": "SupportIronGrip",
+    "gem_id": "Metadata/Items/Gems/SupportGemIronGrip",
     "name": "Iron Grip Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "projectile",
@@ -934,9 +1012,11 @@
   },
   {
     "id": "SupportIronWill",
+    "gem_id": "Metadata/Items/Gems/SupportGemIronWill",
     "name": "Iron Will Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "spell",
@@ -960,9 +1040,11 @@
   },
   {
     "id": "SupportDamageOnFullLife",
+    "gem_id": "Metadata/Items/Gems/SupportGemMeleeDamageOnFullLife",
     "name": "Damage on Full Life Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "attack",
@@ -982,9 +1064,11 @@
   },
   {
     "id": "SupportSpellTotem",
+    "gem_id": "Metadata/Items/Gems/SupportGemSpellTotem",
     "name": "Spell Totem Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "strength",
@@ -1016,9 +1100,11 @@
   },
   {
     "id": "SupportBlastchainMine",
+    "gem_id": "Metadata/Items/Gems/SupportGemRemoteMine",
     "name": "Blastchain Mine Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "intelligence",
@@ -1050,9 +1136,11 @@
   },
   {
     "id": "SupportChanceToFlee",
+    "gem_id": "Metadata/Items/Gems/SupportGemChanceToFlee",
     "name": "Chance to Flee Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "dexterity",
@@ -1072,9 +1160,11 @@
   },
   {
     "id": "SupportBlind",
+    "gem_id": "Metadata/Items/Gems/SupportGemBlind",
     "name": "Blind Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "dexterity",
@@ -1094,9 +1184,11 @@
   },
   {
     "id": "SupportBallistaTotem",
+    "gem_id": "Metadata/Items/Gems/SupportGemRangedAttackTotem",
     "name": "Ballista Totem Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "bow",
@@ -1128,9 +1220,11 @@
   },
   {
     "id": "SupportFirePenetration",
+    "gem_id": "Metadata/Items/Gems/SupportGemFirePenetration",
     "name": "Fire Penetration Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "fire",
@@ -1151,9 +1245,11 @@
   },
   {
     "id": "SupportColdPenetration",
+    "gem_id": "Metadata/Items/Gems/SupportGemColdPenetration",
     "name": "Cold Penetration Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "cold",
@@ -1174,9 +1270,11 @@
   },
   {
     "id": "SupportLightningPenetration",
+    "gem_id": "Metadata/Items/Gems/SupportGemLightningPenetration",
     "name": "Lightning Penetration Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "lightning",
@@ -1197,9 +1295,11 @@
   },
   {
     "id": "SupportElementalPenetration",
+    "gem_id": "Metadata/Items/Gems/SupportGemElementalPenetration",
     "name": "Elemental Penetration Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "intelligence",
@@ -1219,9 +1319,11 @@
   },
   {
     "id": "SupportChain",
+    "gem_id": "Metadata/Items/Gems/SupportGemChain",
     "name": "Chain Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "dexterity",
@@ -1246,9 +1348,11 @@
   },
   {
     "id": "SupportSplitProjectiles",
+    "gem_id": "Metadata/Items/Gems/SupportGemSplit",
     "name": "Split Projectiles Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "unreleased",
     "colour": "g",
     "tags": [
       "dexterity",
@@ -1270,9 +1374,11 @@
   },
   {
     "id": "SupportFork",
+    "gem_id": "Metadata/Items/Gems/SupportGemFork",
     "name": "Fork Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "dexterity",
@@ -1294,9 +1400,11 @@
   },
   {
     "id": "SupportReturningProjectiles",
+    "gem_id": "Metadata/Items/Gems/SupportGemReturningProjectiles",
     "name": "Returning Projectiles Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "dexterity",
@@ -1320,9 +1428,11 @@
   },
   {
     "id": "SupportMultistrike",
+    "gem_id": "Metadata/Items/Gems/SupportGemMultistrike",
     "name": "Multistrike Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "attack",
@@ -1351,9 +1461,11 @@
   },
   {
     "id": "SupportSpellEcho",
+    "gem_id": "Metadata/Items/Gems/SupportGemMulticast",
     "name": "Spell Echo Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "spell",
@@ -1382,9 +1494,11 @@
   },
   {
     "id": "SupportMeleeSplash",
+    "gem_id": "Metadata/Items/Gems/SupportGemMeleeSplash",
     "name": "Melee Splash Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "strength",
@@ -1409,9 +1523,11 @@
   },
   {
     "id": "SupportPowerChargeOnCritical",
+    "gem_id": "Metadata/Items/Gems/SupportGemPowerChargeOnCrit",
     "name": "Power Charge On Critical Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "critical",
@@ -1432,9 +1548,11 @@
   },
   {
     "id": "SupportBurningDamage",
+    "gem_id": "Metadata/Items/Gems/SupportGemIncreasedBurningDamage",
     "name": "Burning Damage Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "fire",
@@ -1456,9 +1574,11 @@
   },
   {
     "id": "SupportElementalArmy",
+    "gem_id": "Metadata/Items/Gems/SupportGemSummonElementalResistance",
     "name": "Elemental Army Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "intelligence",
@@ -1478,9 +1598,11 @@
   },
   {
     "id": "SupportHextouch",
+    "gem_id": "Metadata/Items/Gems/SupportGemCurseOnHit",
     "name": "Hextouch Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "intelligence",
@@ -1506,41 +1628,12 @@
     }
   },
   {
-    "id": "SupportCurseOnHitCurse",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "b",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "AppliesCurse",
-        "Hex",
-        "AND",
-        "Triggerable",
-        "AND"
-      ],
-      "excluded_types": [
-        "Trapped",
-        "RemoteMined",
-        "SummonsTotem",
-        "AuraAffectsEnemies",
-        "InbuiltTrigger",
-        "DisallowTriggerSupports"
-      ],
-      "added_types": [
-        "Triggered"
-      ],
-      "supports_gems_only": false,
-      "letter": "&"
-    }
-  },
-  {
     "id": "SupportCastOnCriticalStrike",
+    "gem_id": "Metadata/Items/Gems/SupportGemCastOnCrit",
     "name": "Cast On Critical Strike Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "critical",
@@ -1567,40 +1660,12 @@
     }
   },
   {
-    "id": "SupportCastOnCritTriggered",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "g",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Spell",
-        "Triggerable",
-        "AND"
-      ],
-      "excluded_types": [
-        "Trapped",
-        "RemoteMined",
-        "SummonsTotem",
-        "HasReservation",
-        "InbuiltTrigger",
-        "DisallowTriggerSupports"
-      ],
-      "added_types": [
-        "Triggered",
-        "Cooldown"
-      ],
-      "supports_gems_only": false,
-      "letter": "&"
-    }
-  },
-  {
     "id": "SupportCastOnMeleeKill",
+    "gem_id": "Metadata/Items/Gems/SupportGemCastOnKill",
     "name": "Cast on Melee Kill Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "strength",
@@ -1628,40 +1693,12 @@
     }
   },
   {
-    "id": "SupportCastOnMeleeKillTriggered",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "r",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Spell",
-        "Triggerable",
-        "AND"
-      ],
-      "excluded_types": [
-        "Trapped",
-        "RemoteMined",
-        "SummonsTotem",
-        "HasReservation",
-        "InbuiltTrigger",
-        "DisallowTriggerSupports"
-      ],
-      "added_types": [
-        "Triggered",
-        "Cooldown"
-      ],
-      "supports_gems_only": false,
-      "letter": "&"
-    }
-  },
-  {
     "id": "SupportMultipleTraps",
+    "gem_id": "Metadata/Items/Gems/SupportGemMultiTrap",
     "name": "Multiple Traps Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "dexterity",
@@ -1681,9 +1718,11 @@
   },
   {
     "id": "SupportEmpower",
+    "gem_id": "Metadata/Items/Gems/SupportGemAdditionalLevel",
     "name": "Empower Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "low_max_level",
@@ -1704,9 +1743,11 @@
   },
   {
     "id": "SupportEnduranceChargeOnMeleeStun",
+    "gem_id": "Metadata/Items/Gems/SupportGemEnduranceChargeOnMeleeStun",
     "name": "Endurance Charge on Melee Stun Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "strength",
@@ -1727,9 +1768,11 @@
   },
   {
     "id": "SupportSlowerProjectiles",
+    "gem_id": "Metadata/Items/Gems/SupportGemSlowerProjectiles",
     "name": "Slower Projectiles Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "dexterity",
@@ -1754,9 +1797,11 @@
   },
   {
     "id": "SupportLessDuration",
+    "gem_id": "Metadata/Items/Gems/SupportGemReducedDuration",
     "name": "Less Duration Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "strength",
@@ -1777,9 +1822,11 @@
   },
   {
     "id": "SupportCastOnDeath",
+    "gem_id": "Metadata/Items/Gems/SupportGemCastOnDeath",
     "name": "Cast on Death Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "dexterity",
@@ -1812,9 +1859,11 @@
   },
   {
     "id": "SupportCastWhenDamageTaken",
+    "gem_id": "Metadata/Items/Gems/SupportGemCastOnDamageTaken",
     "name": "Cast when Damage Taken Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "strength",
@@ -1847,9 +1896,11 @@
   },
   {
     "id": "SupportCastWhenStunned",
+    "gem_id": "Metadata/Items/Gems/SupportGemCastOnStunned",
     "name": "Cast when Stunned Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "intelligence",
@@ -1882,9 +1933,11 @@
   },
   {
     "id": "SupportEnhance",
+    "gem_id": "Metadata/Items/Gems/SupportGemAdditionalQuality",
     "name": "Enhance Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "low_max_level",
@@ -1905,9 +1958,11 @@
   },
   {
     "id": "SupportViciousProjectiles",
+    "gem_id": "Metadata/Items/Gems/SupportGemPhysicalProjectileAttackDamage",
     "name": "Vicious Projectiles Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "projectile",
@@ -1931,9 +1986,11 @@
   },
   {
     "id": "SupportEnlighten",
+    "gem_id": "Metadata/Items/Gems/SupportGemAdditionalXP",
     "name": "Enlighten Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "low_max_level",
@@ -1954,9 +2011,11 @@
   },
   {
     "id": "SupportBlockChanceReduction",
+    "gem_id": "Metadata/Items/Gems/SupportGemBlockChanceReduction",
     "name": "Block Chance Reduction Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "dexterity",
@@ -1979,9 +2038,11 @@
   },
   {
     "id": "SupportGenerosity",
+    "gem_id": "Metadata/Items/Gems/SupportGemGenerosity",
     "name": "Generosity Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "strength",
@@ -2005,9 +2066,11 @@
   },
   {
     "id": "SupportPhysicalToLightning",
+    "gem_id": "Metadata/Items/Gems/SupportGemPhysicalToLightning",
     "name": "Physical to Lightning Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "lightning",
@@ -2029,9 +2092,11 @@
   },
   {
     "id": "SupportBlasphemy",
+    "gem_id": "Metadata/Items/Gems/SupportGemBlasphemy",
     "name": "Blasphemy Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "intelligence",
@@ -2069,9 +2134,11 @@
   },
   {
     "id": "SupportFortify",
+    "gem_id": "Metadata/Items/Gems/SupportGemFortify",
     "name": "Fortify Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "attack",
@@ -2094,9 +2161,11 @@
   },
   {
     "id": "SupportIceBite",
+    "gem_id": "Metadata/Items/Gems/SupportGemFrenzyChargeOnSlayingFrozenEnemy",
     "name": "Ice Bite Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "cold",
@@ -2121,9 +2190,11 @@
   },
   {
     "id": "SupportHypothermia",
+    "gem_id": "Metadata/Items/Gems/SupportGemDamageAgainstChilled",
     "name": "Hypothermia Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "cold",
@@ -2145,9 +2216,11 @@
   },
   {
     "id": "SupportInnervate",
+    "gem_id": "Metadata/Items/Gems/SupportGemOnslaughtOnSlayingShockedEnemy",
     "name": "Innervate Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "lightning",
@@ -2175,9 +2248,11 @@
   },
   {
     "id": "SupportTrapAndMineDamage",
+    "gem_id": "Metadata/Items/Gems/SupportGemTrapAndMineDamage",
     "name": "Trap and Mine Damage Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "dexterity",
@@ -2199,9 +2274,11 @@
   },
   {
     "id": "SupportCriticalStrikeAffliction",
+    "gem_id": "Metadata/Items/Gems/SupportGemPoison",
     "name": "Critical Strike Affliction Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "critical",
@@ -2222,9 +2299,11 @@
   },
   {
     "id": "SupportVoidManipulation",
+    "gem_id": "Metadata/Items/Gems/SupportGemVoidManipulation",
     "name": "Void Manipulation Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "chaos",
@@ -2246,9 +2325,11 @@
   },
   {
     "id": "SupportControlledDestruction",
+    "gem_id": "Metadata/Items/Gems/SupportGemControlledDestruction",
     "name": "Controlled Destruction Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "spell",
@@ -2271,9 +2352,11 @@
   },
   {
     "id": "SupportSwiftAffliction",
+    "gem_id": "Metadata/Items/Gems/SupportGemRapidDecay",
     "name": "Swift Affliction Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "dexterity",
@@ -2296,9 +2379,11 @@
   },
   {
     "id": "SupportClusterTraps",
+    "gem_id": "Metadata/Items/Gems/SupportGemClusterTrap",
     "name": "Cluster Traps Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "trap",
@@ -2318,9 +2403,11 @@
   },
   {
     "id": "SupportElementalFocus",
+    "gem_id": "Metadata/Items/Gems/SupportGemElementalFocus",
     "name": "Elemental Focus Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "intelligence",
@@ -2342,9 +2429,11 @@
   },
   {
     "id": "SupportMinefield",
+    "gem_id": "Metadata/Items/Gems/SupportGemMinefield",
     "name": "Minefield Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "intelligence",
@@ -2364,9 +2453,11 @@
   },
   {
     "id": "SupportAdvancedTraps",
+    "gem_id": "Metadata/Items/Gems/SupportGemTrapCooldown",
     "name": "Advanced Traps Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "trap",
@@ -2386,9 +2477,11 @@
   },
   {
     "id": "SupportCastWhileChannelling",
+    "gem_id": "Metadata/Items/Gems/SupportGemCastWhileChannelling",
     "name": "Cast while Channelling Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "intelligence",
@@ -2412,36 +2505,12 @@
     }
   },
   {
-    "id": "SupportCastWhileChannellingTriggered",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "b",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Spell",
-        "Triggerable",
-        "AND"
-      ],
-      "excluded_types": [
-        "SummonsTotem",
-        "InbuiltTrigger",
-        "DisallowTriggerSupports"
-      ],
-      "added_types": [
-        "Triggered"
-      ],
-      "supports_gems_only": false,
-      "letter": "W"
-    }
-  },
-  {
     "id": "SupportVaalSoulHarvesting",
+    "gem_id": "Metadata/Items/Gems/SupportGemVaalSoulHarvesting",
     "name": "Vaal Soul Harvesting",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "unreleased",
     "colour": "w",
     "tags": [
       "support"
@@ -2462,9 +2531,11 @@
   },
   {
     "id": "SupportIgniteProliferation",
+    "gem_id": "Metadata/Items/Gems/SupportGemIgniteProliferation",
     "name": "Ignite Proliferation Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "fire",
@@ -2488,9 +2559,11 @@
   },
   {
     "id": "SupportChanceToBleed",
+    "gem_id": "Metadata/Items/Gems/SupportGemChanceToBleed",
     "name": "Chance to Bleed Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "attack",
@@ -2512,9 +2585,11 @@
   },
   {
     "id": "SupportChanceToPoison",
+    "gem_id": "Metadata/Items/Gems/SupportGemLesserPoison",
     "name": "Chance to Poison Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "chaos",
@@ -2535,9 +2610,11 @@
   },
   {
     "id": "SupportDeadlyAilments",
+    "gem_id": "Metadata/Items/Gems/SupportGemDeadlyAilments",
     "name": "Deadly Ailments Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "dexterity",
@@ -2557,9 +2634,11 @@
   },
   {
     "id": "SupportLesserReducedManaCost",
+    "gem_id": "Metadata/Items/Gems/SupportGemTemporaryForTutorial",
     "name": "Lesser Reduced Mana Cost Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "unreleased",
     "colour": "r",
     "tags": [
       "strength",
@@ -2576,9 +2655,11 @@
   },
   {
     "id": "SupportDecay",
+    "gem_id": "Metadata/Items/Gems/SupportGemDecay",
     "name": "Decay Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "chaos",
@@ -2599,9 +2680,11 @@
   },
   {
     "id": "SupportEfficacy",
+    "gem_id": "Metadata/Items/Gems/SupportGemEfficacy",
     "name": "Efficacy Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "intelligence",
@@ -2626,9 +2709,11 @@
   },
   {
     "id": "SupportVileToxins",
+    "gem_id": "Metadata/Items/Gems/SupportGemVileToxins",
     "name": "Vile Toxins Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "dexterity",
@@ -2648,9 +2733,11 @@
   },
   {
     "id": "SupportMaim",
+    "gem_id": "Metadata/Items/Gems/SupportGemMaim",
     "name": "Maim Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "attack",
@@ -2672,9 +2759,11 @@
   },
   {
     "id": "SupportImmolate",
+    "gem_id": "Metadata/Items/Gems/SupportGemImmolate",
     "name": "Immolate Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "fire",
@@ -2695,9 +2784,11 @@
   },
   {
     "id": "SupportUnboundAilments",
+    "gem_id": "Metadata/Items/Gems/SupportGemUnboundAilments",
     "name": "Unbound Ailments Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "intelligence",
@@ -2718,9 +2809,11 @@
   },
   {
     "id": "SupportBrutality",
+    "gem_id": "Metadata/Items/Gems/SupportGemBrutality",
     "name": "Brutality Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "physical",
@@ -2742,9 +2835,11 @@
   },
   {
     "id": "SupportRuthless",
+    "gem_id": "Metadata/Items/Gems/SupportGemRuthless",
     "name": "Ruthless Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "slam",
@@ -2772,9 +2867,11 @@
   },
   {
     "id": "SupportMomentum",
+    "gem_id": "Metadata/Items/Gems/SupportGemOnslaught",
     "name": "Momentum Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "attack",
@@ -2800,9 +2897,11 @@
   },
   {
     "id": "SupportArcaneSurge",
+    "gem_id": "Metadata/Items/Gems/SupportGemArcaneSurge",
     "name": "Arcane Surge Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "arcane",
@@ -2834,9 +2933,11 @@
   },
   {
     "id": "SupportInfusedChannelling",
+    "gem_id": "Metadata/Items/Gems/SupportGemStormBarrier",
     "name": "Infused Channelling Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "intelligence",
@@ -2856,9 +2957,11 @@
   },
   {
     "id": "SupportVolley",
+    "gem_id": "Metadata/Items/Gems/SupportGemParallelProjectiles",
     "name": "Volley Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "dexterity",
@@ -2884,9 +2987,11 @@
   },
   {
     "id": "SupportSpellCascade",
+    "gem_id": "Metadata/Items/Gems/SupportGemSpellCascade",
     "name": "Spell Cascade Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "area",
@@ -2913,9 +3018,11 @@
   },
   {
     "id": "SupportAncestralCall",
+    "gem_id": "Metadata/Items/Gems/SupportGemSpiritStrike",
     "name": "Ancestral Call Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "strength",
@@ -2941,9 +3048,11 @@
   },
   {
     "id": "SupportSummonPhantasm",
+    "gem_id": "Metadata/Items/Gems/SupportGemSummonGhostOnKill",
     "name": "Summon Phantasm Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "intelligence",
@@ -2970,9 +3079,11 @@
   },
   {
     "id": "SupportMirageArcher",
+    "gem_id": "Metadata/Items/Gems/SupportGemMirageArcher",
     "name": "Mirage Archer Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "bow",
@@ -3002,9 +3113,11 @@
   },
   {
     "id": "SupportChargedTraps",
+    "gem_id": "Metadata/Items/Gems/SupportGemFrenzyPowerOnTrapTrigger",
     "name": "Charged Traps Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "critical",
@@ -3025,9 +3138,11 @@
   },
   {
     "id": "SupportChargedMines",
+    "gem_id": "Metadata/Items/Gems/SupportGemChargedMines",
     "name": "Charged Mines Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "critical",
@@ -3048,9 +3163,11 @@
   },
   {
     "id": "SupportWitheringTouch",
+    "gem_id": "Metadata/Items/Gems/SupportGemChaosAttacks",
     "name": "Withering Touch Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "chaos",
@@ -3075,9 +3192,11 @@
   },
   {
     "id": "SupportBonechill",
+    "gem_id": "Metadata/Items/Gems/SupportGemBonechill",
     "name": "Bonechill Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "cold",
@@ -3100,9 +3219,11 @@
   },
   {
     "id": "SupportMultipleTotems",
+    "gem_id": "Metadata/Items/Gems/SupportGemMultiTotem",
     "name": "Multiple Totems Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "totem",
@@ -3121,68 +3242,12 @@
     }
   },
   {
-    "id": "SupportDarkRitual",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "b",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "AppliesCurse",
-        "Hex",
-        "AND"
-      ],
-      "excluded_types": [
-        "Trapped",
-        "RemoteMined",
-        "SummonsTotem",
-        "AuraAffectsEnemies",
-        "InbuiltTrigger"
-      ],
-      "added_types": [
-        "Triggered",
-        "SupportedByBane"
-      ],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportDarkRitualAltX",
-    "name": "Bane of Condemnation",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "b",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "AppliesCurse",
-        "Hex",
-        "AND"
-      ],
-      "excluded_types": [
-        "Trapped",
-        "RemoteMined",
-        "SummonsTotem",
-        "AuraAffectsEnemies",
-        "InbuiltTrigger"
-      ],
-      "added_types": [
-        "Triggered",
-        "SupportedByBane"
-      ],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
     "id": "SupportEnergyLeech",
+    "gem_id": "Metadata/Items/Gems/SupportGemEnergyShieldLeech",
     "name": "Energy Leech Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "intelligence",
@@ -3202,9 +3267,11 @@
   },
   {
     "id": "HandcastRapidFireSupport",
+    "gem_id": "Metadata/Items/Gems/SupportGemHandcastRapidFire",
     "name": "[UNUSED] Handcast Rapid Fire",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "unreleased",
     "colour": "b",
     "tags": [
       "intelligence",
@@ -3229,9 +3296,11 @@
   },
   {
     "id": "SupportIntensify",
+    "gem_id": "Metadata/Items/Gems/SupportGemHandcastSpellBoost",
     "name": "Intensify Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "area",
@@ -3266,9 +3335,11 @@
   },
   {
     "id": "SupportUnleash",
+    "gem_id": "Metadata/Items/Gems/SupportGemHandcastAnticipation",
     "name": "Unleash Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "spell",
@@ -3297,28 +3368,12 @@
     }
   },
   {
-    "id": "SupportReplicate",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "g",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Attack"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
     "id": "SupportCloseCombat",
+    "gem_id": "Metadata/Items/Gems/SupportGemCloseCombat",
     "name": "Close Combat Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "dexterity",
@@ -3345,9 +3400,11 @@
   },
   {
     "id": "SupportShockwave",
+    "gem_id": "Metadata/Items/Gems/SupportGemShockwave",
     "name": "Shockwave Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "strength",
@@ -3375,9 +3432,11 @@
   },
   {
     "id": "SupportImpale",
+    "gem_id": "Metadata/Items/Gems/SupportGemImpale",
     "name": "Impale Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "attack",
@@ -3398,9 +3457,11 @@
   },
   {
     "id": "SupportPulverise",
+    "gem_id": "Metadata/Items/Gems/SupportGemPulverise",
     "name": "Pulverise Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "area",
@@ -3422,9 +3483,11 @@
   },
   {
     "id": "SupportRage",
+    "gem_id": "Metadata/Items/Gems/SupportGemRage",
     "name": "Rage Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "strength",
@@ -3445,9 +3508,11 @@
   },
   {
     "id": "SupportFeedingFrenzy",
+    "gem_id": "Metadata/Items/Gems/SupportGemFeedingFrenzy",
     "name": "Feeding Frenzy Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "intelligence",
@@ -3470,9 +3535,11 @@
   },
   {
     "id": "SupportPredator",
+    "gem_id": "Metadata/Items/Gems/SupportGemDeathmark",
     "name": "Predator Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "intelligence",
@@ -3495,9 +3562,11 @@
   },
   {
     "id": "SupportNightblade",
+    "gem_id": "Metadata/Items/Gems/SupportGemNightblade",
     "name": "Nightblade Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "attack",
@@ -3520,9 +3589,11 @@
   },
   {
     "id": "SupportMeatShield",
+    "gem_id": "Metadata/Items/Gems/SupportGemMeatShield",
     "name": "Meat Shield Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "intelligence",
@@ -3542,9 +3613,11 @@
   },
   {
     "id": "SupportHighImpactMine",
+    "gem_id": "Metadata/Items/Gems/SupportGemHighImpactMineSupport",
     "name": "High-Impact Mine Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "mine",
@@ -3581,9 +3654,11 @@
   },
   {
     "id": "SupportInfernalLegion",
+    "gem_id": "Metadata/Items/Gems/SupportGemInfernalLegion",
     "name": "Infernal Legion Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "fire",
@@ -3608,9 +3683,11 @@
   },
   {
     "id": "SupportSwiftAssembly",
+    "gem_id": "Metadata/Items/Gems/SupportGemSwiftAssembly",
     "name": "Swift Assembly Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "dexterity",
@@ -3632,9 +3709,11 @@
   },
   {
     "id": "SupportArrowNova",
+    "gem_id": "Metadata/Items/Gems/SupportGemArrowNova",
     "name": "Arrow Nova Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "bow",
@@ -3671,9 +3750,11 @@
   },
   {
     "id": "SupportBarrage",
+    "gem_id": "Metadata/Items/Gems/SupportGemBarrage",
     "name": "Barrage Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "bow",
@@ -3709,9 +3790,11 @@
   },
   {
     "id": "SupportGreaterVolley",
+    "gem_id": "Metadata/Items/Gems/SupportGemGreaterVolley",
     "name": "Greater Volley Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "dexterity",
@@ -3737,9 +3820,11 @@
   },
   {
     "id": "SupportAwakenedAddedFireDamage",
+    "gem_id": "Metadata/Items/Gems/SupportGemAddedFireDamagePlus",
     "name": "Awakened Added Fire Damage Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "fire",
@@ -3762,9 +3847,11 @@
   },
   {
     "id": "SupportAwakenedAncestralCall",
+    "gem_id": "Metadata/Items/Gems/SupportGemAncestralCallPlus",
     "name": "Awakened Ancestral Call Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "awakened",
@@ -3791,9 +3878,11 @@
   },
   {
     "id": "SupportAwakenedBrutality",
+    "gem_id": "Metadata/Items/Gems/SupportGemBrutalityPlus",
     "name": "Awakened Brutality Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "physical",
@@ -3816,9 +3905,11 @@
   },
   {
     "id": "SupportAwakenedBurningDamage",
+    "gem_id": "Metadata/Items/Gems/SupportGemBurningDamagePlus",
     "name": "Awakened Burning Damage Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "fire",
@@ -3841,9 +3932,11 @@
   },
   {
     "id": "SupportAwakenedElementalDamageWithAttacks",
+    "gem_id": "Metadata/Items/Gems/SupportGemWeaponElementalDamagePlus",
     "name": "Awakened Elemental Damage with Attacks Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "attack",
@@ -3865,9 +3958,11 @@
   },
   {
     "id": "SupportAwakenedFirePenetration",
+    "gem_id": "Metadata/Items/Gems/SupportGemFirePenetrationPlus",
     "name": "Awakened Fire Penetration Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "fire",
@@ -3889,9 +3984,11 @@
   },
   {
     "id": "SupportAwakenedGenerosity",
+    "gem_id": "Metadata/Items/Gems/SupportGemGenerosityPlus",
     "name": "Awakened Generosity Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "awakened",
@@ -3916,9 +4013,11 @@
   },
   {
     "id": "SupportAwakenedMeleePhysicalDamage",
+    "gem_id": "Metadata/Items/Gems/SupportGemMeleePhysicalDamagePlus",
     "name": "Awakened Melee Physical Damage Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "melee",
@@ -3941,9 +4040,11 @@
   },
   {
     "id": "SupportAwakenedMeleeSplash",
+    "gem_id": "Metadata/Items/Gems/SupportGemMeleeSplashPlus",
     "name": "Awakened Melee Splash Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "awakened",
@@ -3969,9 +4070,11 @@
   },
   {
     "id": "SupportAwakenedMultistrike",
+    "gem_id": "Metadata/Items/Gems/SupportGemMultistrikePlus",
     "name": "Awakened Multistrike Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "attack",
@@ -4001,9 +4104,11 @@
   },
   {
     "id": "SupportAwakenedAddedColdDamage",
+    "gem_id": "Metadata/Items/Gems/SupportGemAddedColdDamagePlus",
     "name": "Awakened Added Cold Damage Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "cold",
@@ -4025,9 +4130,11 @@
   },
   {
     "id": "SupportAwakenedArrowNova",
+    "gem_id": "Metadata/Items/Gems/SupportGemArrowNovaPlus",
     "name": "Awakened Arrow Nova Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "bow",
@@ -4065,9 +4172,11 @@
   },
   {
     "id": "SupportAwakenedCastOnCriticalStrike",
+    "gem_id": "Metadata/Items/Gems/SupportGemCastOnCritPlus",
     "name": "Awakened Cast On Critical Strike Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "critical",
@@ -4095,40 +4204,12 @@
     }
   },
   {
-    "id": "SupportCastOnCritTriggeredPlus",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "g",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Spell",
-        "Triggerable",
-        "AND"
-      ],
-      "excluded_types": [
-        "Trapped",
-        "RemoteMined",
-        "SummonsTotem",
-        "HasReservation",
-        "InbuiltTrigger",
-        "DisallowTriggerSupports"
-      ],
-      "added_types": [
-        "Triggered",
-        "Cooldown"
-      ],
-      "supports_gems_only": false,
-      "letter": "&"
-    }
-  },
-  {
     "id": "SupportAwakenedChain",
+    "gem_id": "Metadata/Items/Gems/SupportGemChainPlus",
     "name": "Awakened Chain Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "awakened",
@@ -4154,9 +4235,11 @@
   },
   {
     "id": "SupportAwakenedColdPenetration",
+    "gem_id": "Metadata/Items/Gems/SupportGemColdPenetrationPlus",
     "name": "Awakened Cold Penetration Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "cold",
@@ -4178,9 +4261,11 @@
   },
   {
     "id": "SupportAwakenedDeadlyAilments",
+    "gem_id": "Metadata/Items/Gems/SupportGemDeadlyAilmentsPlus",
     "name": "Awakened Deadly Ailments Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "awakened",
@@ -4201,9 +4286,11 @@
   },
   {
     "id": "SupportAwakenedFork",
+    "gem_id": "Metadata/Items/Gems/SupportGemForkPlus",
     "name": "Awakened Fork Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "awakened",
@@ -4226,9 +4313,11 @@
   },
   {
     "id": "SupportAwakenedGreaterMultipleProjectiles",
+    "gem_id": "Metadata/Items/Gems/SupportGemGreaterMultipleProjectilesPlus",
     "name": "Awakened Greater Multiple Projectiles Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "awakened",
@@ -4254,9 +4343,11 @@
   },
   {
     "id": "SupportAwakenedSwiftAffliction",
+    "gem_id": "Metadata/Items/Gems/SupportGemSwiftAfflictionPlus",
     "name": "Awakened Swift Affliction Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "awakened",
@@ -4280,9 +4371,11 @@
   },
   {
     "id": "SupportAwakenedVoidManipulation",
+    "gem_id": "Metadata/Items/Gems/SupportGemVoidManipulationPlus",
     "name": "Awakened Void Manipulation Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "chaos",
@@ -4305,9 +4398,11 @@
   },
   {
     "id": "SupportAwakenedViciousProjectiles",
+    "gem_id": "Metadata/Items/Gems/SupportGemViciousProjectilesPlus",
     "name": "Awakened Vicious Projectiles Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "projectile",
@@ -4332,9 +4427,11 @@
   },
   {
     "id": "SupportAwakenedAddedChaosDamage",
+    "gem_id": "Metadata/Items/Gems/SupportGemAddedChaosDamagePlus",
     "name": "Awakened Added Chaos Damage Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "chaos",
@@ -4356,9 +4453,11 @@
   },
   {
     "id": "SupportAwakenedAddedLightningDamage",
+    "gem_id": "Metadata/Items/Gems/SupportGemAddedLightningDamagePlus",
     "name": "Awakened Added Lightning Damage Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "lightning",
@@ -4380,9 +4479,11 @@
   },
   {
     "id": "SupportAwakenedBlasphemy",
+    "gem_id": "Metadata/Items/Gems/SupportGemBlasphemyPlus",
     "name": "Awakened Blasphemy Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "awakened",
@@ -4420,9 +4521,11 @@
   },
   {
     "id": "SupportAwakenedCastWhileChannelling",
+    "gem_id": "Metadata/Items/Gems/SupportGemCastWhileChannellingPlus",
     "name": "Awakened Cast While Channelling Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "awakened",
@@ -4447,36 +4550,12 @@
     }
   },
   {
-    "id": "SupportCastWhileChannellingTriggeredPlus",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "b",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Spell",
-        "Triggerable",
-        "AND"
-      ],
-      "excluded_types": [
-        "SummonsTotem",
-        "InbuiltTrigger",
-        "DisallowTriggerSupports"
-      ],
-      "added_types": [
-        "Triggered"
-      ],
-      "supports_gems_only": false,
-      "letter": "W"
-    }
-  },
-  {
     "id": "SupportAwakenedControlledDestruction",
+    "gem_id": "Metadata/Items/Gems/SupportGemControlledDestructionPlus",
     "name": "Awakened Controlled Destruction Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "spell",
@@ -4500,9 +4579,11 @@
   },
   {
     "id": "SupportAwakenedHextouch",
+    "gem_id": "Metadata/Items/Gems/SupportGemCurseOnHitPlus",
     "name": "Awakened Hextouch Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "awakened",
@@ -4529,41 +4610,12 @@
     }
   },
   {
-    "id": "SupportCurseOnHitCursePlus",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "b",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "AppliesCurse",
-        "Hex",
-        "AND",
-        "Triggerable",
-        "AND"
-      ],
-      "excluded_types": [
-        "Trapped",
-        "RemoteMined",
-        "SummonsTotem",
-        "AuraAffectsEnemies",
-        "InbuiltTrigger",
-        "DisallowTriggerSupports"
-      ],
-      "added_types": [
-        "Triggered"
-      ],
-      "supports_gems_only": false,
-      "letter": "&"
-    }
-  },
-  {
     "id": "SupportAwakenedElementalFocus",
+    "gem_id": "Metadata/Items/Gems/SupportGemElementalFocusPlus",
     "name": "Awakened Elemental Focus Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "awakened",
@@ -4586,9 +4638,11 @@
   },
   {
     "id": "SupportAwakenedIncreasedAreaofEffect",
+    "gem_id": "Metadata/Items/Gems/SupportGemIncreasedAreaOfEffectPlus",
     "name": "Awakened Increased Area of Effect Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "awakened",
@@ -4611,9 +4665,11 @@
   },
   {
     "id": "SupportAwakenedLightningPenetration",
+    "gem_id": "Metadata/Items/Gems/SupportGemLightningPenetrationPlus",
     "name": "Awakened Lightning Penetration Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "lightning",
@@ -4635,9 +4691,11 @@
   },
   {
     "id": "SupportAwakenedMinionDamage",
+    "gem_id": "Metadata/Items/Gems/SupportGemMinionDamagePlus",
     "name": "Awakened Minion Damage Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "awakened",
@@ -4658,9 +4716,11 @@
   },
   {
     "id": "SupportAwakenedSpellCascade",
+    "gem_id": "Metadata/Items/Gems/SupportGemSpellCascadePlus",
     "name": "Awakened Spell Cascade Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "area",
@@ -4688,9 +4748,11 @@
   },
   {
     "id": "SupportAwakenedSpellEcho",
+    "gem_id": "Metadata/Items/Gems/SupportGemSpellEchoPlus",
     "name": "Awakened Spell Echo Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "spell",
@@ -4723,9 +4785,11 @@
   },
   {
     "id": "SupportAwakenedUnboundAilments",
+    "gem_id": "Metadata/Items/Gems/SupportGemUnboundAilmentsPlus",
     "name": "Awakened Unbound Ailments Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "awakened",
@@ -4747,9 +4811,11 @@
   },
   {
     "id": "SupportAwakenedUnleash",
+    "gem_id": "Metadata/Items/Gems/SupportGemUnleashPlus",
     "name": "Awakened Unleash Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "spell",
@@ -4780,9 +4846,11 @@
   },
   {
     "id": "SupportAwakenedEmpower",
+    "gem_id": "Metadata/Items/Gems/SupportGemEmpowerPlus",
     "name": "Awakened Empower Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "low_max_level",
@@ -4804,9 +4872,11 @@
   },
   {
     "id": "SupportAwakenedEnlighten",
+    "gem_id": "Metadata/Items/Gems/SupportGemEnlightenPlus",
     "name": "Awakened Enlighten Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "low_max_level",
@@ -4828,9 +4898,11 @@
   },
   {
     "id": "SupportAwakenedEnhance",
+    "gem_id": "Metadata/Items/Gems/SupportGemEnhancePlus",
     "name": "Awakened Enhance Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "low_max_level",
@@ -4851,43 +4923,12 @@
     }
   },
   {
-    "id": "SupportSpellslinger",
-    "name": "Spellslinger Support",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "b",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Triggerable",
-        "Spell",
-        "AND"
-      ],
-      "excluded_types": [
-        "Trapped",
-        "RemoteMined",
-        "SummonsTotem",
-        "HasReservation",
-        "Triggered",
-        "NOT",
-        "AND",
-        "InbuiltTrigger"
-      ],
-      "added_types": [
-        "Triggered",
-        "HasReservation",
-        "Cooldown"
-      ],
-      "supports_gems_only": true,
-      "letter": "w"
-    }
-  },
-  {
     "id": "SupportArchmage",
+    "gem_id": "Metadata/Items/Gems/SupportGemArchmage",
     "name": "Archmage Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "lightning",
@@ -4920,9 +4961,11 @@
   },
   {
     "id": "SupportSecondWind",
+    "gem_id": "Metadata/Items/Gems/SupportGemSecondWind",
     "name": "Second Wind Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "dexterity",
@@ -4942,73 +4985,12 @@
     }
   },
   {
-    "id": "SupportBrandSupport",
-    "name": "Arcanist Brand Support",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "b",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Triggerable",
-        "Spell",
-        "AND"
-      ],
-      "excluded_types": [
-        "Trapped",
-        "RemoteMined",
-        "SummonsTotem",
-        "HasReservation",
-        "InbuiltTrigger"
-      ],
-      "added_types": [
-        "Triggered"
-      ],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "GeneralsCrySupport",
-    "name": "General's Cry Support",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "r",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Melee",
-        "Attack",
-        "AND"
-      ],
-      "excluded_types": [
-        "SummonsTotem",
-        "Trapped",
-        "RemoteMined",
-        "HasReservation",
-        "Vaal",
-        "Instant",
-        "Spell",
-        "Triggered",
-        "InbuiltTrigger",
-        "OwnerCannotUse",
-        "Cooldown"
-      ],
-      "added_types": [
-        "NonRepeatable",
-        "OtherThingUsesSkill"
-      ],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
     "id": "SupportFistofWar",
+    "gem_id": "Metadata/Items/Gems/SupportGemFistOfWar",
     "name": "Fist of War Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "slam",
@@ -5038,9 +5020,11 @@
   },
   {
     "id": "SupportSwiftbrand",
+    "gem_id": "Metadata/Items/Gems/SupportGemSwiftbrand",
     "name": "Swiftbrand Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "brand",
@@ -5060,9 +5044,11 @@
   },
   {
     "id": "SupportUrgentOrders",
+    "gem_id": "Metadata/Items/Gems/SupportGemUrgentOrders",
     "name": "Urgent Orders Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "warcry",
@@ -5082,9 +5068,11 @@
   },
   {
     "id": "SupportImpendingDoom",
+    "gem_id": "Metadata/Items/Gems/SupportGemImpendingDoom",
     "name": "Impending Doom Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "intelligence",
@@ -5116,9 +5104,11 @@
   },
   {
     "id": "SupportPinpoint",
+    "gem_id": "Metadata/Items/Gems/SupportGemPinpoint",
     "name": "Pinpoint Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "intelligence",
@@ -5155,9 +5145,11 @@
   },
   {
     "id": "SupportTrinity",
+    "gem_id": "Metadata/Items/Gems/SupportGemTrinity",
     "name": "Trinity Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "intelligence",
@@ -5187,9 +5179,11 @@
   },
   {
     "id": "SupportBloodthirst",
+    "gem_id": "Metadata/Items/Gems/SupportGemBloodthirst",
     "name": "Bloodthirst Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "attack",
@@ -5217,9 +5211,11 @@
   },
   {
     "id": "SupportCruelty",
+    "gem_id": "Metadata/Items/Gems/SupportGemCruelty",
     "name": "Cruelty Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "strength",
@@ -5242,9 +5238,11 @@
   },
   {
     "id": "SupportLifetap",
+    "gem_id": "Metadata/Items/Gems/SupportGemLifetap",
     "name": "Lifetap Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "strength",
@@ -5265,45 +5263,12 @@
     }
   },
   {
-    "id": "GeneralsCrySupportRoyale",
-    "name": "General's Cry Support",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "r",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Melee",
-        "Attack",
-        "AND"
-      ],
-      "excluded_types": [
-        "SummonsTotem",
-        "Trapped",
-        "RemoteMined",
-        "HasReservation",
-        "Vaal",
-        "Instant",
-        "Spell",
-        "Triggered",
-        "InbuiltTrigger",
-        "OwnerCannotUse",
-        "Cooldown"
-      ],
-      "added_types": [
-        "NonRepeatable",
-        "OtherThingUsesSkill"
-      ],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
     "id": "SupportMultistrikeRoyale",
+    "gem_id": "Metadata/Items/Gems/SupportGemMultistrikeRoyale",
     "name": "Multistrike Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "attack",
@@ -5332,9 +5297,11 @@
   },
   {
     "id": "SupportSpellCascadeRoyale",
+    "gem_id": "Metadata/Items/Gems/SupportGemSpellCascadeRoyale",
     "name": "Spell Cascade Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "area",
@@ -5361,9 +5328,11 @@
   },
   {
     "id": "SupportUnleashRoyale",
+    "gem_id": "Metadata/Items/Gems/SupportGemHandcastAnticipationRoyale",
     "name": "Unleash Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "spell",
@@ -5393,9 +5362,11 @@
   },
   {
     "id": "SupportMultipleTotemsRoyale",
+    "gem_id": "Metadata/Items/Gems/SupportGemMultiTotemRoyale",
     "name": "Multiple Totems Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "totem",
@@ -5415,9 +5386,11 @@
   },
   {
     "id": "SupportAddedColdDamageRoyale",
+    "gem_id": "Metadata/Items/Gems/SupportGemAddedColdDamageRoyale",
     "name": "Added Cold Damage Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "cold",
@@ -5438,9 +5411,11 @@
   },
   {
     "id": "SupportAddedLightningDamageRoyale",
+    "gem_id": "Metadata/Items/Gems/SupportGemAddedLightningDamageRoyale",
     "name": "Added Lightning Damage Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "lightning",
@@ -5461,9 +5436,11 @@
   },
   {
     "id": "SupportRageRoyale",
+    "gem_id": "Metadata/Items/Gems/SupportGemRageRoyale",
     "name": "Rage Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "strength",
@@ -5484,9 +5461,11 @@
   },
   {
     "id": "SupportFasterAttacksRoyale",
+    "gem_id": "Metadata/Items/Gems/SupportGemFasterAttackRoyale",
     "name": "Faster Attacks Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "attack",
@@ -5507,9 +5486,11 @@
   },
   {
     "id": "SupportFasterCastingRoyale",
+    "gem_id": "Metadata/Items/Gems/SupportGemFasterCastRoyale",
     "name": "Faster Casting Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "intelligence",
@@ -5532,9 +5513,11 @@
   },
   {
     "id": "SupportBallistaTotemRoyale",
+    "gem_id": "Metadata/Items/Gems/SupportGemRangedAttackTotemRoyale",
     "name": "Ballista Totem Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "bow",
@@ -5566,9 +5549,11 @@
   },
   {
     "id": "SupportSpellTotemRoyale",
+    "gem_id": "Metadata/Items/Gems/SupportGemSpellTotemRoyale",
     "name": "Spell Totem Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "strength",
@@ -5598,9 +5583,11 @@
   },
   {
     "id": "SupportTrapRoyale",
+    "gem_id": "Metadata/Items/Gems/SupportGemTrapRoyale",
     "name": "Trap Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "dexterity",
@@ -5632,9 +5619,11 @@
   },
   {
     "id": "SupportAdvancedTrapsRoyale",
+    "gem_id": "Metadata/Items/Gems/SupportGemTrapCooldownRoyale",
     "name": "Advanced Traps Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "trap",
@@ -5654,9 +5643,11 @@
   },
   {
     "id": "SupportLesserMultipleProjectilesRoyale",
+    "gem_id": "Metadata/Items/Gems/SupportGemLesserMultipleProjectilesRoyale",
     "name": "Multiple Projectiles Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "dexterity",
@@ -5681,9 +5672,11 @@
   },
   {
     "id": "SupportVolleyRoyale",
+    "gem_id": "Metadata/Items/Gems/SupportGemParallelProjectilesRoyale",
     "name": "Volley Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "dexterity",
@@ -5709,9 +5702,11 @@
   },
   {
     "id": "SupportIncreasedAreaOfEffectRoyale",
+    "gem_id": "Metadata/Items/Gems/SupportGemIncreasedAreaOfEffectRoyale",
     "name": "Increased Area of Effect Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "intelligence",
@@ -5733,9 +5728,11 @@
   },
   {
     "id": "SupportBlindRoyale",
+    "gem_id": "Metadata/Items/Gems/SupportGemBlindRoyale",
     "name": "Blind Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "dexterity",
@@ -5755,9 +5752,11 @@
   },
   {
     "id": "SupportLifetapRoyale",
+    "gem_id": "Metadata/Items/Gems/SupportGemLifetapRoyale",
     "name": "Lifetap Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "strength",
@@ -5779,9 +5778,11 @@
   },
   {
     "id": "SupportMoreDurationRoyale",
+    "gem_id": "Metadata/Items/Gems/SupportGemIncreasedDurationRoyale",
     "name": "Increased Duration Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "strength",
@@ -5802,9 +5803,11 @@
   },
   {
     "id": "SupportLessDurationRoyale",
+    "gem_id": "Metadata/Items/Gems/SupportGemReducedDurationRoyale",
     "name": "Less Duration Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "strength",
@@ -5825,9 +5828,11 @@
   },
   {
     "id": "SupportCastWhileChannellingRoyale",
+    "gem_id": "Metadata/Items/Gems/SupportGemCastWhileChannellingRoyale",
     "name": "Cast while Channelling Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "intelligence",
@@ -5851,36 +5856,12 @@
     }
   },
   {
-    "id": "SupportCastWhileChannellingTriggeredRoyale",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "b",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Spell",
-        "Triggerable",
-        "AND"
-      ],
-      "excluded_types": [
-        "SummonsTotem",
-        "InbuiltTrigger",
-        "DisallowTriggerSupports"
-      ],
-      "added_types": [
-        "Triggered"
-      ],
-      "supports_gems_only": false,
-      "letter": "W"
-    }
-  },
-  {
     "id": "SupportImpendingDoomRoyale",
+    "gem_id": "Metadata/Items/Gems/SupportGemImpendingDoomRoyale",
     "name": "Impending Doom Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "intelligence",
@@ -5912,9 +5893,11 @@
   },
   {
     "id": "SupportAncestralCallRoyale",
+    "gem_id": "Metadata/Items/Gems/SupportGemSpiritStrikeRoyale",
     "name": "Ancestral Call Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "strength",
@@ -5939,38 +5922,12 @@
     }
   },
   {
-    "id": "BattlemagesCrySupport",
-    "name": "Battlemage's Cry Support",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "r",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Spell",
-        "Triggerable",
-        "AND"
-      ],
-      "excluded_types": [
-        "Trapped",
-        "RemoteMined",
-        "SummonsTotem",
-        "HasReservation",
-        "InbuiltTrigger"
-      ],
-      "added_types": [
-        "Triggered"
-      ],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
     "id": "SupportEarthbreaker",
+    "gem_id": "Metadata/Items/Gems/SupportGemEarthbreaker",
     "name": "Earthbreaker Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "attack",
@@ -6000,9 +5957,11 @@
   },
   {
     "id": "SupportArrowNovaRoyale",
+    "gem_id": "Metadata/Items/Gems/SupportGemArrowNovaRoyale",
     "name": "Arrow Nova Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "bow",
@@ -6039,9 +5998,11 @@
   },
   {
     "id": "SupportBlasphemyRoyale",
+    "gem_id": "Metadata/Items/Gems/SupportGemBlasphemyRoyale",
     "name": "Blasphemy Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "intelligence",
@@ -6079,9 +6040,11 @@
   },
   {
     "id": "SupportCastOnDeathRoyale",
+    "gem_id": "Metadata/Items/Gems/SupportGemCastOnDeathRoyale",
     "name": "Cast on Death Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "dexterity",
@@ -6114,9 +6077,11 @@
   },
   {
     "id": "SupportFistofWarRoyale",
+    "gem_id": "Metadata/Items/Gems/SupportGemFistOfWarRoyale",
     "name": "Fist of War Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "slam",
@@ -6146,9 +6111,11 @@
   },
   {
     "id": "SupportFortifyRoyale",
+    "gem_id": "Metadata/Items/Gems/SupportGemFortifyRoyale",
     "name": "Fortify Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "attack",
@@ -6171,9 +6138,11 @@
   },
   {
     "id": "SupportSecondWindRoyale",
+    "gem_id": "Metadata/Items/Gems/SupportGemSecondWindRoyale",
     "name": "Second Wind Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "dexterity",
@@ -6194,9 +6163,11 @@
   },
   {
     "id": "SupportSpellEchoRoyale",
+    "gem_id": "Metadata/Items/Gems/SupportGemMulticastRoyale",
     "name": "Spell Echo Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "spell",
@@ -6225,9 +6196,11 @@
   },
   {
     "id": "SupportSummonPhantasmRoyale",
+    "gem_id": "Metadata/Items/Gems/SupportGemSummonGhostOnKillRoyale",
     "name": "Summon Phantasm Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "intelligence",
@@ -6254,9 +6227,11 @@
   },
   {
     "id": "SupportFasterProjectilesRoyale",
+    "gem_id": "Metadata/Items/Gems/SupportGemFasterProjectilesRoyale",
     "name": "Faster Projectiles Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "dexterity",
@@ -6281,9 +6256,11 @@
   },
   {
     "id": "SupportPointBlankRoyale",
+    "gem_id": "Metadata/Items/Gems/SupportGemPointBlankRoyale",
     "name": "Point Blank Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "projectile",
@@ -6305,9 +6282,11 @@
   },
   {
     "id": "SupportChanceToBleedRoyale",
+    "gem_id": "Metadata/Items/Gems/SupportGemChanceToBleedRoyale",
     "name": "Chance to Bleed Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "attack",
@@ -6329,9 +6308,11 @@
   },
   {
     "id": "SupportKnockbackRoyale",
+    "gem_id": "Metadata/Items/Gems/SupportGemKnockbackRoyale",
     "name": "Knockback Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "strength",
@@ -6351,9 +6332,11 @@
   },
   {
     "id": "SupportMaimRoyale",
+    "gem_id": "Metadata/Items/Gems/SupportGemMaimRoyale",
     "name": "Maim Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "attack",
@@ -6375,9 +6358,11 @@
   },
   {
     "id": "SupportStunRoyale",
+    "gem_id": "Metadata/Items/Gems/SupportGemStunRoyale",
     "name": "Stun Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "strength",
@@ -6397,9 +6382,11 @@
   },
   {
     "id": "SupportConcentratedEffectRoyale",
+    "gem_id": "Metadata/Items/Gems/SupportGemConcentratedEffectRoyale",
     "name": "Concentrated Effect Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "intelligence",
@@ -6421,9 +6408,11 @@
   },
   {
     "id": "SupportIncreasedCriticalStrikesRoyale",
+    "gem_id": "Metadata/Items/Gems/SupportGemIncreasedCriticalStrikesRoyale",
     "name": "Increased Critical Strikes Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "critical",
@@ -6444,9 +6433,11 @@
   },
   {
     "id": "SupportMeleeSplashRoyale",
+    "gem_id": "Metadata/Items/Gems/SupportGemMeleeSplashRoyale",
     "name": "Melee Splash Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "strength",
@@ -6471,9 +6462,11 @@
   },
   {
     "id": "SupportFocusedBallista",
+    "gem_id": "Metadata/Items/Gems/SupportGemFocusedBallista",
     "name": "Focused Ballista Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "projectile",
@@ -6496,9 +6489,11 @@
   },
   {
     "id": "SupportBehead",
+    "gem_id": "Metadata/Items/Gems/SupportGemBehead",
     "name": "Behead Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "strength",
@@ -6519,39 +6514,12 @@
     }
   },
   {
-    "id": "SupportIntuitiveLink",
-    "name": "Intuitive Link Support",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "g",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Spell",
-        "Triggerable",
-        "AND"
-      ],
-      "excluded_types": [
-        "Trapped",
-        "RemoteMined",
-        "SummonsTotem",
-        "HasReservation",
-        "InbuiltTrigger"
-      ],
-      "added_types": [
-        "Triggered",
-        "Cooldown"
-      ],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
     "id": "SupportDivineBlessing",
+    "gem_id": "Metadata/Items/Gems/SupportGemDivineBlessing",
     "name": "Divine Blessing Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "strength",
@@ -6580,9 +6548,11 @@
   },
   {
     "id": "SupportMarkOnHit",
+    "gem_id": "Metadata/Items/Gems/SupportGemMarkOnHit",
     "name": "Mark On Hit Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "dexterity",
@@ -6617,9 +6587,11 @@
   },
   {
     "id": "SupportEternalBlessing",
+    "gem_id": "Metadata/Items/Gems/SupportGemEternalBlessing",
     "name": "Eternal Blessing Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "strength",
@@ -6648,9 +6620,11 @@
   },
   {
     "id": "SupportOvercharge",
+    "gem_id": "Metadata/Items/Gems/SupportGemOvercharge",
     "name": "Overcharge Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "lightning",
@@ -6671,9 +6645,11 @@
   },
   {
     "id": "SupportCursedGround",
+    "gem_id": "Metadata/Items/Gems/SupportGemCursedGround",
     "name": "Cursed Ground Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "area",
@@ -6702,9 +6678,11 @@
   },
   {
     "id": "SupportHexBloom",
+    "gem_id": "Metadata/Items/Gems/SupportGemHexBloom",
     "name": "Hex Bloom Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "intelligence",
@@ -6729,9 +6707,11 @@
   },
   {
     "id": "SupportManaforgedArrows",
+    "gem_id": "Metadata/Items/Gems/SupportGemManaforgedArrows",
     "name": "Manaforged Arrows Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "bow",
@@ -6764,9 +6744,11 @@
   },
   {
     "id": "SupportPrismaticBurst",
+    "gem_id": "Metadata/Items/Gems/SupportGemPrismaticBurst",
     "name": "Prismatic Burst Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "intelligence",
@@ -6797,44 +6779,12 @@
     }
   },
   {
-    "id": "ChannelledSnipeSupport",
-    "name": "Snipe Support",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "g",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "RangedAttack",
-        "ThresholdJewelRangedAttack",
-        "OR",
-        "Triggerable",
-        "AND"
-      ],
-      "excluded_types": [
-        "SummonsTotem",
-        "Trapped",
-        "RemoteMined",
-        "HasReservation",
-        "Vaal",
-        "Instant",
-        "Channel",
-        "InbuiltTrigger"
-      ],
-      "added_types": [
-        "Triggered",
-        "Cooldown"
-      ],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
     "id": "SupportTrauma",
+    "gem_id": "Metadata/Items/Gems/SupportGemTrauma",
     "name": "Trauma Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "physical",
@@ -6866,9 +6816,11 @@
   },
   {
     "id": "SupportSpellblade",
+    "gem_id": "Metadata/Items/Gems/SupportGemSpellblade",
     "name": "Spellblade Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "intelligence",
@@ -6890,9 +6842,11 @@
   },
   {
     "id": "SupportDevour",
+    "gem_id": "Metadata/Items/Gems/SupportGemDevour",
     "name": "Devour Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "intelligence",
@@ -6912,9 +6866,11 @@
   },
   {
     "id": "SupportFreshMeat",
+    "gem_id": "Metadata/Items/Gems/SupportGemFreshMeat",
     "name": "Fresh Meat Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "critical",
@@ -6937,9 +6893,11 @@
   },
   {
     "id": "SupportFlamewood",
+    "gem_id": "Metadata/Items/Gems/SupportGemFlamewood",
     "name": "Flamewood Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "strength",
@@ -6967,9 +6925,11 @@
   },
   {
     "id": "SupportCorruptingCry",
+    "gem_id": "Metadata/Items/Gems/SupportGemCorruptingCry",
     "name": "Corrupting Cry Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "area",
@@ -6995,9 +6955,11 @@
   },
   {
     "id": "SupportConflagration",
+    "gem_id": "Metadata/Items/Gems/SupportGemConflagration",
     "name": "[UNUSED] Conflagration Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "critical",
@@ -7020,9 +6982,11 @@
   },
   {
     "id": "SupportGuardiansBlessing",
+    "gem_id": "Metadata/Items/Gems/SupportGemGuardiansBlessing",
     "name": "Guardian's Blessing Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "strength",
@@ -7051,31 +7015,12 @@
     }
   },
   {
-    "id": "SupportGuardiansBlessingMinion",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "r",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "CreatesMinion"
-      ],
-      "excluded_types": [
-        "MinionsAreUndamagable",
-        "Triggered"
-      ],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": "g"
-    }
-  },
-  {
     "id": "SupportSacrifice",
+    "gem_id": "Metadata/Items/Gems/SupportGemSacrifice",
     "name": "Sacrifice Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "chaos",
@@ -7107,9 +7052,11 @@
   },
   {
     "id": "SupportFrigidBond",
+    "gem_id": "Metadata/Items/Gems/SupportGemFrigidBond",
     "name": "Frigid Bond Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "cold",
@@ -7136,9 +7083,11 @@
   },
   {
     "id": "SupportLocusMine",
+    "gem_id": "Metadata/Items/Gems/SupportGemLocusMine",
     "name": "Locus Mine Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "bow",
@@ -7184,9 +7133,11 @@
   },
   {
     "id": "SupportSadism",
+    "gem_id": "Metadata/Items/Gems/SupportGemSadism",
     "name": "Sadism Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "dexterity",
@@ -7206,9 +7157,11 @@
   },
   {
     "id": "SupportControlledBlaze",
+    "gem_id": "Metadata/Items/Gems/SupportGemControlledBlaze",
     "name": "Controlled Blaze Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "fire",
@@ -7230,9 +7183,11 @@
   },
   {
     "id": "SupportVolatility",
+    "gem_id": "Metadata/Items/Gems/SupportGemVolatility",
     "name": "Volatility Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "attack",
@@ -7251,73 +7206,12 @@
     }
   },
   {
-    "id": "SupportAutomation",
-    "name": "Automation Support",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "b",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Instant",
-        "Spell",
-        "AND"
-      ],
-      "excluded_types": [
-        "HasReservation",
-        "SummonsTotem",
-        "RemoteMined",
-        "Trapped",
-        "Vaal",
-        "InbuiltTrigger"
-      ],
-      "added_types": [
-        "Triggered"
-      ],
-      "supports_gems_only": true,
-      "letter": "&"
-    }
-  },
-  {
-    "id": "SupportAutoexertion",
-    "name": "Autoexertion Support",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "r",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Warcry"
-      ],
-      "excluded_types": [
-        "SummonsTotem",
-        "RemoteMined",
-        "Trapped",
-        "Vaal",
-        "InbuiltTrigger",
-        "Retaliation",
-        "SupportedByAutoExertion",
-        "NOT",
-        "HasReservation",
-        "AND"
-      ],
-      "added_types": [
-        "Triggered",
-        "Cooldown",
-        "HasReservation",
-        "SupportedByAutoExertion"
-      ],
-      "supports_gems_only": true,
-      "letter": "&"
-    }
-  },
-  {
     "id": "SupportSacredWisps",
+    "gem_id": "Metadata/Items/Gems/SupportGemSacredWisps",
     "name": "Sacred Wisps Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "attack",
@@ -7348,9 +7242,11 @@
   },
   {
     "id": "SupportOverexertion",
+    "gem_id": "Metadata/Items/Gems/SupportGemOverexertion",
     "name": "Overexertion Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "warcry",
@@ -7376,9 +7272,11 @@
   },
   {
     "id": "SupportExpertRetaliation",
+    "gem_id": "Metadata/Items/Gems/SupportGemExpertRetaliation",
     "name": "Expert Retaliation Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "retaliation",
@@ -7398,9 +7296,11 @@
   },
   {
     "id": "SupportRupture",
+    "gem_id": "Metadata/Items/Gems/SupportGemRupture",
     "name": "Rupture Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "attack",
@@ -7423,9 +7323,11 @@
   },
   {
     "id": "SupportGreaterSpellCascade",
+    "gem_id": "Metadata/Items/Gems/SupportGemGreaterSpellCascade",
     "name": "Greater Spell Cascade Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "area",
@@ -7454,9 +7356,11 @@
   },
   {
     "id": "SupportEclipse",
+    "gem_id": "Metadata/Items/Gems/SupportGemEclipse",
     "name": "Eclipse Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "w",
     "tags": [
       "low_max_level",
@@ -7476,9 +7380,11 @@
   },
   {
     "id": "SupportInvertTheRules",
+    "gem_id": "Metadata/Items/Gems/SupportGemInvertTheRules",
     "name": "Invert the Rules Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "low_max_level",
@@ -7500,9 +7406,11 @@
   },
   {
     "id": "SupportCastOnWardBreak",
+    "gem_id": "Metadata/Items/Gems/SupportGemCastOnWardBreak",
     "name": "Cast on Ward Break Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "low_max_level",
@@ -7537,9 +7445,11 @@
   },
   {
     "id": "SupportWard",
+    "gem_id": "Metadata/Items/Gems/SupportGemWard",
     "name": "Ward Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "low_max_level",
@@ -7558,9 +7468,11 @@
   },
   {
     "id": "SupportVaalSacrifice",
+    "gem_id": "Metadata/Items/Gems/SupportGemVaalSacrifice",
     "name": "Vaal Sacrifice Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "low_max_level",
@@ -7596,9 +7508,11 @@
   },
   {
     "id": "SupportGreaterSpellEcho",
+    "gem_id": "Metadata/Items/Gems/SupportGemGreaterSpellEcho",
     "name": "Greater Spell Echo Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "low_max_level",
@@ -7634,9 +7548,11 @@
   },
   {
     "id": "SupportVaalTemptation",
+    "gem_id": "Metadata/Items/Gems/SupportGemVaalTemptation",
     "name": "Vaal Temptation Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "low_max_level",
@@ -7658,9 +7574,11 @@
   },
   {
     "id": "SupportMachinations",
+    "gem_id": "Metadata/Items/Gems/SupportGemMachinations",
     "name": "Machinations Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "low_max_level",
@@ -7684,9 +7602,11 @@
   },
   {
     "id": "SupportPyre",
+    "gem_id": "Metadata/Items/Gems/SupportGemPyre",
     "name": "Pyre Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "low_max_level",
@@ -7719,9 +7639,11 @@
   },
   {
     "id": "SupportBonespire",
+    "gem_id": "Metadata/Items/Gems/SupportGemBonespire",
     "name": "Bonespire Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "low_max_level",
@@ -7755,9 +7677,11 @@
   },
   {
     "id": "SupportFoulgrasp",
+    "gem_id": "Metadata/Items/Gems/SupportGemFoulgrasp",
     "name": "Foulgrasp Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "low_max_level",
@@ -7790,9 +7714,11 @@
   },
   {
     "id": "SupportHiveborn",
+    "gem_id": "Metadata/Items/Gems/SupportGemHiveborn",
     "name": "Hiveborn Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "low_max_level",
@@ -7824,9 +7750,11 @@
   },
   {
     "id": "SupportScornfulHerald",
+    "gem_id": "Metadata/Items/Gems/SupportGemScornfulHerald",
     "name": "Scornful Herald Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "low_max_level",
@@ -7849,9 +7777,11 @@
   },
   {
     "id": "SupportCullTheWeak",
+    "gem_id": "Metadata/Items/Gems/SupportGemCullTheWeak",
     "name": "Cull the Weak Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "low_max_level",
@@ -7873,9 +7803,11 @@
   },
   {
     "id": "SupportGreaterAncestralCall",
+    "gem_id": "Metadata/Items/Gems/SupportGemGreaterAncestralCall",
     "name": "Greater Ancestral Call Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "low_max_level",
@@ -7903,9 +7835,11 @@
   },
   {
     "id": "SupportFissure",
+    "gem_id": "Metadata/Items/Gems/SupportGemFissure",
     "name": "Fissure Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "low_max_level",
@@ -7940,9 +7874,11 @@
   },
   {
     "id": "SupportHextoad",
+    "gem_id": "Metadata/Items/Gems/SupportGemHextoad",
     "name": "Hextoad Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "low_max_level",
@@ -7980,9 +7916,11 @@
   },
   {
     "id": "SupportHexpass",
+    "gem_id": "Metadata/Items/Gems/SupportGemHexpass",
     "name": "Hexpass Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "low_max_level",
@@ -8006,9 +7944,11 @@
   },
   {
     "id": "SupportGreaterFork",
+    "gem_id": "Metadata/Items/Gems/SupportGemGreaterFork",
     "name": "Greater Fork Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "low_max_level",
@@ -8032,9 +7972,11 @@
   },
   {
     "id": "SupportGreaterChain",
+    "gem_id": "Metadata/Items/Gems/SupportGemGreaterChain",
     "name": "Greater Chain Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "low_max_level",
@@ -8061,9 +8003,11 @@
   },
   {
     "id": "SupportLethalDose",
+    "gem_id": "Metadata/Items/Gems/SupportGemLethalDose",
     "name": "Lethal Dose Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "low_max_level",
@@ -8086,9 +8030,11 @@
   },
   {
     "id": "SupportCompanionship",
+    "gem_id": "Metadata/Items/Gems/SupportGemCompanionship",
     "name": "Companionship Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "low_max_level",
@@ -8113,9 +8059,11 @@
   },
   {
     "id": "SupportDivineSentinel",
+    "gem_id": "Metadata/Items/Gems/SupportGemDivineSentinel",
     "name": "Divine Sentinel Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "low_max_level",
@@ -8139,9 +8087,11 @@
   },
   {
     "id": "SupportAnnhilation",
+    "gem_id": "Metadata/Items/Gems/SupportGemAnnihilation",
     "name": "Annihilation Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "low_max_level",
@@ -8164,9 +8114,11 @@
   },
   {
     "id": "SupportEdify",
+    "gem_id": "Metadata/Items/Gems/SupportGemEdify",
     "name": "Edify Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "low_max_level",
@@ -8185,9 +8137,11 @@
   },
   {
     "id": "SupportInvention",
+    "gem_id": "Metadata/Items/Gems/SupportGemInvention",
     "name": "Invention Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "low_max_level",
@@ -8211,9 +8165,11 @@
   },
   {
     "id": "SupportGreaterKineticInstability",
+    "gem_id": "Metadata/Items/Gems/SupportGemGreaterKineticInstability",
     "name": "Greater Kinetic Instability Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "low_max_level",
@@ -8247,9 +8203,11 @@
   },
   {
     "id": "SupportCooldownRecovery",
+    "gem_id": "Metadata/Items/Gems/SupportGemCooldownRecovery",
     "name": "Cooldown Recovery Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "low_max_level",
@@ -8270,9 +8228,11 @@
   },
   {
     "id": "SupportVoidstorm",
+    "gem_id": "Metadata/Items/Gems/SupportGemVoidstorm",
     "name": "Voidstorm Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "low_max_level",
@@ -8305,9 +8265,11 @@
   },
   {
     "id": "SupportVoidShockwave",
+    "gem_id": "Metadata/Items/Gems/SupportGemVoidShockwave",
     "name": "Void Shockwave Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "low_max_level",
@@ -8337,9 +8299,11 @@
   },
   {
     "id": "SupportEldritchBlasphemy",
+    "gem_id": "Metadata/Items/Gems/SupportGemEldritchBlasphemy",
     "name": "Eldritch Blasphemy Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "low_max_level",
@@ -8378,9 +8342,11 @@
   },
   {
     "id": "SupportGluttony",
+    "gem_id": "Metadata/Items/Gems/SupportGemGluttony",
     "name": "Gluttony Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "low_max_level",
@@ -8421,9 +8387,11 @@
   },
   {
     "id": "SupportOverheat",
+    "gem_id": "Metadata/Items/Gems/SupportGemOverheat",
     "name": "Overheat Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "low_max_level",
@@ -8451,9 +8419,11 @@
   },
   {
     "id": "SupportGreaterMultistrike",
+    "gem_id": "Metadata/Items/Gems/SupportGemGreaterMultistrike",
     "name": "Greater Multistrike Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "low_max_level",
@@ -8484,9 +8454,11 @@
   },
   {
     "id": "SupportCongregation",
+    "gem_id": "Metadata/Items/Gems/SupportGemCongregation",
     "name": "Congregation Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "low_max_level",
@@ -8508,9 +8480,11 @@
   },
   {
     "id": "SupportFrostmage",
+    "gem_id": "Metadata/Items/Gems/SupportGemFrostmage",
     "name": "Frostmage Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "low_max_level",
@@ -8545,9 +8519,11 @@
   },
   {
     "id": "SupportGreaterDevour",
+    "gem_id": "Metadata/Items/Gems/SupportGemGreaterDevour",
     "name": "Greater Devour Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "low_max_level",
@@ -8569,9 +8545,11 @@
   },
   {
     "id": "SupportMagnetism",
+    "gem_id": "Metadata/Items/Gems/SupportGemMagnetism",
     "name": "Magnetism Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "low_max_level",
@@ -8590,9 +8568,11 @@
   },
   {
     "id": "SupportGreaterUnleash",
+    "gem_id": "Metadata/Items/Gems/SupportGemGreaterUnleash",
     "name": "Greater Unleash Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "low_max_level",
@@ -8624,9 +8604,11 @@
   },
   {
     "id": "SupportPacifism",
+    "gem_id": "Metadata/Items/Gems/SupportGemPacifism",
     "name": "Pacifism Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "low_max_level",
@@ -8645,9 +8627,11 @@
   },
   {
     "id": "SupportBloodsoakedBanner",
+    "gem_id": "Metadata/Items/Gems/SupportGemBloodsoakedBanner",
     "name": "Bloodsoaked Banner Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "low_max_level",
@@ -8674,9 +8658,11 @@
   },
   {
     "id": "SupportMinionPact",
+    "gem_id": "Metadata/Items/Gems/SupportGemMinionPact",
     "name": "Communion Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "low_max_level",
@@ -8702,9 +8688,11 @@
   },
   {
     "id": "SupportHarrowingThrong",
+    "gem_id": "Metadata/Items/Gems/SupportGemHarrowingThrong",
     "name": "Harrowing Throng Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "low_max_level",
@@ -8723,9 +8711,11 @@
   },
   {
     "id": "SupportUnholyTrinity",
+    "gem_id": "Metadata/Items/Gems/SupportGemUnholyTrinity",
     "name": "Unholy Trinity Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "low_max_level",
@@ -8760,9 +8750,11 @@
   },
   {
     "id": "SupportOverloadedIntensity",
+    "gem_id": "Metadata/Items/Gems/SupportGemOverloadedIntensity",
     "name": "Overloaded Intensity Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "low_max_level",
@@ -8797,9 +8789,11 @@
   },
   {
     "id": "SupportTransfusion",
+    "gem_id": "Metadata/Items/Gems/SupportGemTransfusion",
     "name": "Transfusion Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "low_max_level",
@@ -8825,9 +8819,11 @@
   },
   {
     "id": "SupportCrustaceousGrasp",
+    "gem_id": "Metadata/Items/Gems/SupportGemCrustaceousGrasp",
     "name": "Coursing Current Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "low_max_level",
@@ -8851,9 +8847,11 @@
   },
   {
     "id": "SupportCrystalfall",
+    "gem_id": "Metadata/Items/Gems/SupportGemCrystalfall",
     "name": "Crystalfall Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "low_max_level",
@@ -8885,9 +8883,11 @@
   },
   {
     "id": "SupportEncumbrance",
+    "gem_id": "Metadata/Items/Gems/SupportGemEncumbrance",
     "name": "Encumbrance Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "w",
     "tags": [
       "low_max_level",
@@ -8906,9 +8906,11 @@
   },
   {
     "id": "SupportConstriction",
+    "gem_id": "Metadata/Items/Gems/SupportGemConstriction",
     "name": "Constriction Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "w",
     "tags": [
       "low_max_level",
@@ -8927,9 +8929,11 @@
   },
   {
     "id": "SupportTaxation",
+    "gem_id": "Metadata/Items/Gems/SupportGemTaxation",
     "name": "Taxation Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "w",
     "tags": [
       "low_max_level",
@@ -8948,9 +8952,11 @@
   },
   {
     "id": "SupportDiminishment",
+    "gem_id": "Metadata/Items/Gems/SupportGemDiminishment",
     "name": "Diminishment Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "w",
     "tags": [
       "low_max_level",
@@ -8969,9 +8975,11 @@
   },
   {
     "id": "SupportDisempower",
+    "gem_id": "Metadata/Items/Gems/SupportGemDisempower",
     "name": "Disempower Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "w",
     "tags": [
       "low_max_level",
@@ -8990,9 +8998,11 @@
   },
   {
     "id": "SupportLethargy",
+    "gem_id": "Metadata/Items/Gems/SupportGemLethargy",
     "name": "Lethargy Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "w",
     "tags": [
       "low_max_level",
@@ -9009,9 +9019,11 @@
   },
   {
     "id": "SupportPenance",
+    "gem_id": "Metadata/Items/Gems/SupportGemPenance",
     "name": "Penance Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "w",
     "tags": [
       "low_max_level",
@@ -9028,9 +9040,11 @@
   },
   {
     "id": "SupportNullification",
+    "gem_id": "Metadata/Items/Gems/SupportGemNullification",
     "name": "Nullification Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "w",
     "tags": [
       "low_max_level",
@@ -9051,9 +9065,11 @@
   },
   {
     "id": "SupportMediocrity",
+    "gem_id": "Metadata/Items/Gems/SupportGemMediocrity",
     "name": "Mediocrity Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "w",
     "tags": [
       "low_max_level",
@@ -9073,9 +9089,11 @@
   },
   {
     "id": "SupportImpotence",
+    "gem_id": "Metadata/Items/Gems/SupportGemImpotence",
     "name": "Impotence Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "w",
     "tags": [
       "low_max_level",
@@ -9096,9 +9114,11 @@
   },
   {
     "id": "SupportDestitution",
+    "gem_id": "Metadata/Items/Gems/SupportGemDestitution",
     "name": "Destitution Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "w",
     "tags": [
       "low_max_level",
@@ -9120,9 +9140,11 @@
   },
   {
     "id": "SupportPoverty",
+    "gem_id": "Metadata/Items/Gems/SupportGemPoverty",
     "name": "Poverty Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "w",
     "tags": [
       "low_max_level",
@@ -9144,9 +9166,11 @@
   },
   {
     "id": "SupportFocusedChannelling",
+    "gem_id": "Metadata/Items/Gems/SupportGemFocusedChannelling",
     "name": "Focused Channelling Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "channelling",
@@ -9173,9 +9197,11 @@
   },
   {
     "id": "SupportWindburst",
+    "gem_id": "Metadata/Items/Gems/SupportGemWindburst",
     "name": "Windburst Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "g",
     "tags": [
       "dexterity",
@@ -9208,9 +9234,11 @@
   },
   {
     "id": "SupportKineticInstability",
+    "gem_id": "Metadata/Items/Gems/SupportGemKineticInstability",
     "name": "Kinetic Instability Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "intelligence",
@@ -9241,9 +9269,11 @@
   },
   {
     "id": "SupportLivingLightning",
+    "gem_id": "Metadata/Items/Gems/SupportGemLivingLightning",
     "name": "Living Lightning Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "lightning",
@@ -9277,9 +9307,11 @@
   },
   {
     "id": "SupportExcommunicate",
+    "gem_id": "Metadata/Items/Gems/SupportGemExcommunicate",
     "name": "Excommunicate Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "lightning",
@@ -9306,9 +9338,11 @@
   },
   {
     "id": "SupportExemplar",
+    "gem_id": "Metadata/Items/Gems/SupportGemExemplar",
     "name": "Exemplar Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "b",
     "tags": [
       "critical",
@@ -9329,9 +9363,11 @@
   },
   {
     "id": "SupportBlessedCall",
+    "gem_id": "Metadata/Items/Gems/SupportGemBlessedCall",
     "name": "Blessed Call Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "strength",
@@ -9356,9 +9392,11 @@
   },
   {
     "id": "SupportHallow",
+    "gem_id": "Metadata/Items/Gems/SupportGemHallow",
     "name": "Hallow Support",
+    "has_gem_item": true,
     "is_support": true,
-    "release_state": "unknown",
+    "release_state": "released",
     "colour": "r",
     "tags": [
       "physical",
@@ -9382,2421 +9420,6 @@
       "added_types": [],
       "supports_gems_only": false,
       "letter": "★"
-    }
-  },
-  {
-    "id": "SupportUniqueSuspendInTimeCanUse",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Spell",
-        "Triggerable",
-        "AND"
-      ],
-      "excluded_types": [
-        "Trapped",
-        "RemoteMined",
-        "SummonsTotem",
-        "Aura",
-        "InbuiltTrigger",
-        "Channel",
-        "CreatesMinion",
-        "Vaal",
-        "HasReservation",
-        "Microtransaction",
-        "Link",
-        "Cooldown"
-      ],
-      "added_types": [
-        "Triggered"
-      ],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "DamagePerSocketedGemInBodyFinal",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": "d"
-    }
-  },
-  {
-    "id": "SupportReducedManaUnique",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "r",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportBloodMagicUniquePrismGuardian",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "r",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": "B"
-    }
-  },
-  {
-    "id": "SupportChanceToFleeUniqueAlDhih",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportReducedReservationUniquePrismGuardian",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportReducedReservationUniqueVictariosInfluence",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportReducedReservationUniqueFeast",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportIncreasedReservationUniqueExperimentation",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportReflectCursesOnSelfUnique",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "AppliesCurse",
-        "Hex",
-        "AND"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportUniqueMjolnerLightningSpellsCastOnHit",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Spell",
-        "Lightning",
-        "Triggerable",
-        "AND",
-        "AND"
-      ],
-      "excluded_types": [
-        "Trapped",
-        "RemoteMined",
-        "SummonsTotem",
-        "Aura",
-        "InbuiltTrigger"
-      ],
-      "added_types": [
-        "Triggered",
-        "Cooldown"
-      ],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "UniqueSupportChain",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Chains",
-        "Projectile",
-        "ThresholdJewelProjectile",
-        "ThresholdJewelRangedAttack",
-        "ThresholdJewelChaining"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "ReducedManaCorrupted",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "ReducedManaCorruptedV2",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "ReducedManaCorruptedSpecial",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "UniqueElementalEquilibrium",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "UniqueSecretsOfSuffering",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "UniqueItemQuantity",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "r",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Damage",
-        "Attack",
-        "DamageOverTime",
-        "KillNoDamageModifiers"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": "Q"
-    }
-  },
-  {
-    "id": "UniquePhysicalAddedAsFire",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "UniqueAreaOfEffect",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Melee"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportUniqueBowMinionSpellsCastOnKill",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Spell",
-        "Minion",
-        "Triggerable",
-        "AND",
-        "AND"
-      ],
-      "excluded_types": [
-        "Trapped",
-        "RemoteMined",
-        "SummonsTotem",
-        "Aura",
-        "InbuiltTrigger"
-      ],
-      "added_types": [
-        "Triggered",
-        "Cooldown"
-      ],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "UniqueSupportCastOnShockedKill",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Spell",
-        "Triggerable",
-        "AND"
-      ],
-      "excluded_types": [
-        "Trapped",
-        "RemoteMined",
-        "SummonsTotem",
-        "Aura",
-        "InbuiltTrigger"
-      ],
-      "added_types": [
-        "Triggered"
-      ],
-      "supports_gems_only": false,
-      "letter": "^"
-    }
-  },
-  {
-    "id": "SupportProjectileNovaUnique",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Projectile",
-        "ThresholdJewelProjectile"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportSpellsProjectilesNovaUnique",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Projectile",
-        "ThresholdJewelProjectile",
-        "OR",
-        "Spell",
-        "AND"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportAdditionalProjectilesUnique",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "g",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Projectile",
-        "ThresholdJewelProjectile",
-        "ThresholdJewelRangedAttack",
-        "ProjectileNumber"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportSpellsAdditionalProjectilesUnique",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Projectile",
-        "ThresholdJewelProjectile",
-        "OR",
-        "ProjectileNumber",
-        "OR",
-        "Spell",
-        "AND"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportReducedDurationUnique",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "r",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Duration",
-        "ThresholdJewelDuration"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportSmokeCloudTrapUnique",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportAurasReserveNoManaUnique",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportReducedReservationOfCursesUnique",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "AppliesCurse"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "UniqueSupportLifeLeech",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "r",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Minion"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": "l"
-    }
-  },
-  {
-    "id": "SupportCastOnManaSpent",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "b",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Spell",
-        "Triggerable",
-        "AND"
-      ],
-      "excluded_types": [
-        "Trapped",
-        "RemoteMined",
-        "SummonsTotem",
-        "Aura",
-        "InbuiltTrigger"
-      ],
-      "added_types": [
-        "Triggered",
-        "Cooldown"
-      ],
-      "supports_gems_only": false,
-      "letter": "&"
-    }
-  },
-  {
-    "id": "SupportSummonMaximumNumberOfSocketedTotems",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "SummonsTotem"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": "~"
-    }
-  },
-  {
-    "id": "SupportAddedFireDamageEssence1",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Damage",
-        "Attack"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportAttackAndCastSpeedFinalEssence1",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Attack",
-        "Spell"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportAttackAndCastSpeedFinalEssenceNew1",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Attack",
-        "Spell"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportPhysicalDamageToAddAsLightningEssence1",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Damage",
-        "Attack"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportElementalDamageFinalEssence1",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Damage",
-        "Attack",
-        "DamageOverTime"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportCriticalStrikeChanceEssence1",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Damage",
-        "Attack"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportChanceToIgniteEssence1",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Damage",
-        "Attack"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportDamageOnLowLifeEssence1",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Damage",
-        "Attack",
-        "DamageOverTime"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportAuraEffectEssence1",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Aura"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportDamageOverTime",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Damage",
-        "Attack",
-        "DamageOverTime"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportUniqueCosprisMaliceColdSpellsCastOnMeleeCriticalStrike",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Spell",
-        "Cold",
-        "Triggerable",
-        "AND",
-        "AND"
-      ],
-      "excluded_types": [
-        "Trapped",
-        "RemoteMined",
-        "SummonsTotem",
-        "Aura",
-        "InbuiltTrigger"
-      ],
-      "added_types": [
-        "Triggered",
-        "Cooldown"
-      ],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "UniqueSupportFlatAddedFireDamage",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Damage",
-        "Attack"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "UniqueSupportLocalGolemBuffEffect",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Golem"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "UniqueSupportLocalGolemLifeAddedAsES",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Golem"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "UniqueSupportLocalGolemIncreasedAttackAndCastSpeed",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Golem"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "UniqueSupportLocalGolemGrantsOnslaughtOnSummon",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Golem"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "UniqueSupportLocalGolemTauntOnHit",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Golem"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "UniqueSupportLocalGolemLifeRegeneration",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Golem"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "UniqueSupportLocalVaalDamage",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Vaal"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "UniqueSupportLocalVaalSoulRequirement",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Vaal"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "UniqueSupportLocalVaalChanceToRefundSouls",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Vaal"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "UniqueSupportLocalVaalIgnoreMonsterResistances",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Vaal"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "UniqueSupportLocalVaalIgnoreMonsterPhysicalReduction",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Vaal"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "UniqueSupportLocalVaalElusiveOnUse",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Vaal"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "UniqueSupportLocalVaalTailwindIfUsedRecently",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Vaal"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "UniqueSupportLocalVaalAreaOfEffect",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Vaal"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "UniqueSupportLocalVaalProjectileSpeed",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Vaal"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "UniqueSupportLocalVaalSkillEffectDuration",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Vaal"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "UniqueSupportLocalVaalSoulGainPrevention",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Vaal"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "UniqueSupportLocalVaalLuckyDamage",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Vaal"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "UniqueSupportLocalVaalAuraEffect",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Vaal"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportTriggerSpellOnAttack",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Spell",
-        "Triggerable",
-        "AND"
-      ],
-      "excluded_types": [
-        "Trapped",
-        "RemoteMined",
-        "SummonsTotem",
-        "Aura",
-        "InbuiltTrigger"
-      ],
-      "added_types": [
-        "Triggered",
-        "Cooldown"
-      ],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportCursePillarTriggerCursesLessCurseEffect",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "AppliesCurse",
-        "Hex",
-        "AND"
-      ],
-      "excluded_types": [
-        "SummonsTotem",
-        "RemoteMined",
-        "Trapped"
-      ],
-      "added_types": [
-        "InbuiltTrigger",
-        "Area",
-        "Aura",
-        "AuraAffectsEnemies"
-      ],
-      "supports_gems_only": false,
-      "letter": "!"
-    }
-  },
-  {
-    "id": "SupportCursePillarTriggerCurses",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "AppliesCurse",
-        "Hex",
-        "AND"
-      ],
-      "excluded_types": [
-        "SummonsTotem",
-        "RemoteMined",
-        "Trapped"
-      ],
-      "added_types": [
-        "InbuiltTrigger",
-        "Area",
-        "Aura",
-        "AuraAffectsEnemies"
-      ],
-      "supports_gems_only": false,
-      "letter": "!"
-    }
-  },
-  {
-    "id": "ModSupportSocketedSpellsCriticalStrikeMultiplier",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "b",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Spell"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "ModSupportSocketedAttacksCriticalStrikeMultiplier",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "r",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Attack"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "ModSupportSocketedSpellsCriticalStrikeChance",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "b",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Spell"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "ModSupportSocketedAttacksCriticalStrikeChance",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "r",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Attack"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "ModSupportReducedManaReserved",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "r",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "DelveModSocketedAttackDamageFinal1h",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": "d"
-    }
-  },
-  {
-    "id": "DelveModSocketedAttackDamageFinal2h",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": "d"
-    }
-  },
-  {
-    "id": "DelveModSocketedSpellDamageFinal1h",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": "d"
-    }
-  },
-  {
-    "id": "DelveModSocketedSpellDamageFinal2h",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": "d"
-    }
-  },
-  {
-    "id": "ModSupportChain",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "g",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Chains",
-        "Projectile",
-        "ThresholdJewelProjectile",
-        "ThresholdJewelRangedAttack",
-        "ThresholdJewelChaining"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "ModSupportMovementSkillsCostNoMana",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "b",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Movement"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportTriggerSpellOnBowAttack",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Spell",
-        "Triggerable",
-        "AND"
-      ],
-      "excluded_types": [
-        "Trapped",
-        "RemoteMined",
-        "SummonsTotem",
-        "Aura",
-        "InbuiltTrigger"
-      ],
-      "added_types": [
-        "Triggered",
-        "Cooldown"
-      ],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportUniqueTriggerWarcryFromEnduranceChargeLost",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Warcry"
-      ],
-      "excluded_types": [
-        "Trapped",
-        "RemoteMined",
-        "SummonsTotem",
-        "Aura",
-        "InbuiltTrigger"
-      ],
-      "added_types": [
-        "Triggered",
-        "Cooldown"
-      ],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportUniqueCurseOnHit",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "AppliesCurse",
-        "Hex",
-        "AND"
-      ],
-      "excluded_types": [
-        "Trapped",
-        "RemoteMined",
-        "HasReservation",
-        "SummonsTotem",
-        "InbuiltTrigger"
-      ],
-      "added_types": [
-        "Triggered"
-      ],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "DelveModSocketedCastSpeed",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": "d"
-    }
-  },
-  {
-    "id": "DelveModSocketedSpellManaCost",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Spell"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": "d"
-    }
-  },
-  {
-    "id": "DelveModSocketedAttackSpeed",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": "d"
-    }
-  },
-  {
-    "id": "DelveModSocketedAttackFlatManaCost",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Attack"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": "d"
-    }
-  },
-  {
-    "id": "SupportTriggerSpellFromHelmet",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Spell",
-        "Triggerable",
-        "AND"
-      ],
-      "excluded_types": [
-        "Trapped",
-        "RemoteMined",
-        "SummonsTotem",
-        "Aura",
-        "InbuiltTrigger"
-      ],
-      "added_types": [
-        "Triggered",
-        "Cooldown"
-      ],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportTriggerSpellOnSkillUse",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Spell",
-        "Triggerable",
-        "AND"
-      ],
-      "excluded_types": [
-        "Trapped",
-        "RemoteMined",
-        "SummonsTotem",
-        "Aura",
-        "InbuiltTrigger"
-      ],
-      "added_types": [
-        "Triggered",
-        "Cooldown"
-      ],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "ImplicitSupportReducedManaReserved",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "r",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "ImplicitSupportManaMultiplier",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "r",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportUniqueCastCurseOnCurse",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "AppliesCurse"
-      ],
-      "excluded_types": [
-        "Trapped",
-        "RemoteMined",
-        "SummonsTotem",
-        "AuraAffectsEnemies",
-        "InbuiltTrigger"
-      ],
-      "added_types": [
-        "Triggered",
-        "Cooldown"
-      ],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportCurseOnTrapTriggered",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "AppliesCurse",
-        "Hex",
-        "AND",
-        "Triggerable",
-        "AND"
-      ],
-      "excluded_types": [
-        "Trapped",
-        "RemoteMined",
-        "SummonsTotem",
-        "AuraAffectsEnemies",
-        "InbuiltTrigger",
-        "DisallowTriggerSupports"
-      ],
-      "added_types": [
-        "Triggered"
-      ],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportTriggerBowSkillOnBowAttack",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "RangedAttack",
-        "Triggerable",
-        "AND"
-      ],
-      "excluded_types": [
-        "SummonsTotem",
-        "Trapped",
-        "RemoteMined",
-        "Vaal",
-        "InbuiltTrigger"
-      ],
-      "added_types": [
-        "Triggered",
-        "Cooldown"
-      ],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "ModSupportFork",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "g",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Projectile",
-        "ThresholdJewelProjectile",
-        "ThresholdJewelRangedAttack"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportSkitterBotAilmentAuraReplaceWithCurse",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "AppliesCurse",
-        "Hex",
-        "AND"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportUniqueVirulenceSpellsCastOnBlock",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Spell",
-        "Triggerable",
-        "AND"
-      ],
-      "excluded_types": [
-        "Trapped",
-        "RemoteMined",
-        "SummonsTotem",
-        "Aura",
-        "InbuiltTrigger"
-      ],
-      "added_types": [
-        "Triggered",
-        "Cooldown"
-      ],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportDoubleDamage",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Damage",
-        "Attack",
-        "RangedAttack",
-        "OR",
-        "OR"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "ModSocketedSkillsTriggerGrantedSkill",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "ModSocketedSkillsSpendEnergyShieldBeforeMana",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "ModTravelSkillsDealMoreDamage",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Travel"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportTriggerSpellOnBowAttackFreezeHit",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Spell",
-        "Triggerable",
-        "AND"
-      ],
-      "excluded_types": [
-        "Trapped",
-        "RemoteMined",
-        "SummonsTotem",
-        "Aura",
-        "InbuiltTrigger"
-      ],
-      "added_types": [
-        "Triggered",
-        "Cooldown"
-      ],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportedSkillsApplyElementalExposuresOnHit",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportCurseAurasAffectYouUnique",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "AppliesCurse"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportMoreDamagePerSpellsCastUnique",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Projectile",
-        "ThresholdJewelProjectile",
-        "OR",
-        "ProjectileNumber",
-        "OR",
-        "Spell",
-        "AND"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportProjectileSpellsCooldownUnique",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Projectile",
-        "ThresholdJewelProjectile",
-        "OR",
-        "ProjectileNumber",
-        "OR",
-        "Spell",
-        "AND"
-      ],
-      "excluded_types": [],
-      "added_types": [
-        "Cooldown"
-      ],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportProjectileSpellsDurationUnique",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Projectile",
-        "ThresholdJewelProjectile",
-        "OR",
-        "ProjectileNumber",
-        "OR",
-        "Spell",
-        "AND"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportWarcryCooldownCount",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Warcry"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "ModSupportTriggeredSkillsDoubleDamage",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "r",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Triggered"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportCastWhileChannelingBladeFlurryOrChargedDash",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "b",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Spell",
-        "Triggerable",
-        "AND"
-      ],
-      "excluded_types": [
-        "Trapped",
-        "RemoteMined",
-        "SummonsTotem",
-        "Aura",
-        "InbuiltTrigger"
-      ],
-      "added_types": [
-        "Triggered",
-        "Cooldown"
-      ],
-      "supports_gems_only": false,
-      "letter": "&"
-    }
-  },
-  {
-    "id": "SupportLocalNoVaalSoulGainPrevention",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Vaal"
-      ],
-      "excluded_types": [],
-      "added_types": [],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportTriggerFireSpellOnHit",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Spell",
-        "Triggerable",
-        "AND",
-        "Fire",
-        "AND"
-      ],
-      "excluded_types": [
-        "Trapped",
-        "RemoteMined",
-        "SummonsTotem",
-        "Aura",
-        "InbuiltTrigger"
-      ],
-      "added_types": [
-        "Triggered",
-        "Cooldown"
-      ],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportTriggerElementalSpellOnBlock",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Spell",
-        "Triggerable",
-        "AND",
-        "Fire",
-        "Cold",
-        "OR",
-        "Lightning",
-        "OR",
-        "AND"
-      ],
-      "excluded_types": [
-        "Trapped",
-        "RemoteMined",
-        "SummonsTotem",
-        "Aura",
-        "InbuiltTrigger"
-      ],
-      "added_types": [
-        "Triggered",
-        "Cooldown"
-      ],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportTriggerSpellOnUnarmedMeleeCriticalHit",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Spell",
-        "Triggerable",
-        "AND"
-      ],
-      "excluded_types": [
-        "Trapped",
-        "RemoteMined",
-        "SummonsTotem",
-        "Aura",
-        "InbuiltTrigger"
-      ],
-      "added_types": [
-        "Triggered",
-        "Cooldown"
-      ],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "UnleashPowerTriggered",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "g",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Spell",
-        "Triggerable",
-        "AND"
-      ],
-      "excluded_types": [
-        "Trapped",
-        "RemoteMined",
-        "SummonsTotem",
-        "HasReservation",
-        "InbuiltTrigger"
-      ],
-      "added_types": [
-        "Triggered",
-        "Cooldown"
-      ],
-      "supports_gems_only": false,
-      "letter": "&"
-    }
-  },
-  {
-    "id": "SupportTriggerSpellOnKill",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "w",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Spell",
-        "Triggerable",
-        "AND"
-      ],
-      "excluded_types": [
-        "Trapped",
-        "RemoteMined",
-        "SummonsTotem",
-        "Aura",
-        "InbuiltTrigger"
-      ],
-      "added_types": [
-        "Triggered",
-        "Cooldown"
-      ],
-      "supports_gems_only": false,
-      "letter": ""
-    }
-  },
-  {
-    "id": "SupportCastOnLifeSpent",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "b",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Spell",
-        "Triggerable",
-        "AND"
-      ],
-      "excluded_types": [
-        "Trapped",
-        "RemoteMined",
-        "SummonsTotem",
-        "Aura",
-        "InbuiltTrigger"
-      ],
-      "added_types": [
-        "Triggered",
-        "Cooldown"
-      ],
-      "supports_gems_only": false,
-      "letter": "&"
-    }
-  },
-  {
-    "id": "SupportCrabTotem",
-    "name": "",
-    "is_support": true,
-    "release_state": "unknown",
-    "colour": "r",
-    "tags": [],
-    "active_skill": null,
-    "support_gem": {
-      "allowed_types": [
-        "Spell",
-        "Totemable",
-        "AND"
-      ],
-      "excluded_types": [
-        "InbuiltTrigger",
-        "Channel",
-        "SupportedBySpellTotem"
-      ],
-      "added_types": [
-        "Trappable",
-        "Mineable",
-        "SummonsTotem",
-        "ReservationBecomesCost",
-        "SupportedByCrabTotem"
-      ],
-      "supports_gems_only": false,
-      "letter": "T"
     }
   }
 ]
