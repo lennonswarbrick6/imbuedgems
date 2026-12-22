@@ -123,13 +123,17 @@ document.getElementById("process").addEventListener("click", async () => {
     const records = getRecords(data);
     const gems = records.map(cleanGem);
 
-    const skills = gems.filter(g =>
-      !g.is_support && g.active_skill
-    );
+  const skills = gems.filter(g =>
+    g.has_gem_item &&
+    !g.is_support &&
+    g.active_skill
+  );
 
-    const supports = gems.filter(g =>
-      g.is_support && g.support_gem
-    );
+  const supports = gems.filter(g =>
+    g.has_gem_item &&
+    g.is_support &&
+    g.support_gem
+  );
 
     const unknown = gems.filter(g =>
       !g.active_skill && !g.support_gem
