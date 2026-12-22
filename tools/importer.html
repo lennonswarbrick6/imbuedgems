@@ -148,6 +148,12 @@ document.getElementById("process").addEventListener("click", async () => {
       skill_count: skills.length,
       support_count: supports.length,
       other_count: unknown.length,
+
+      skill_base_items: skills.filter(g => g.gem_id).length,
+      support_base_items: supports.filter(g => g.gem_id).length,
+
+      missing_skill_ids: skills.filter(g => !g.gem_id).length,
+      missing_support_ids: supports.filter(g => !g.gem_id).length
       compatibility_status: "Not yet verified",
       probability_status: "Not yet verified"
     };
