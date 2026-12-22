@@ -1,0 +1,38 @@
+{
+  "game": "Path of Exile 1",
+  "source": "RePoE",
+  "schema_version": 1,
+  "data_status": "initial",
+  "skill_gems": {
+    "source": "gems.json",
+    "filter": "is_support = false",
+    "fields": [
+      "id",
+      "display_name",
+      "tags",
+      "release_state",
+      "types"
+    ]
+  },
+  "support_gems": {
+    "source": "gems.json",
+    "filter": "is_support = true",
+    "fields": [
+      "id",
+      "display_name",
+      "support_gem.allowed_types",
+      "support_gem.excluded_types",
+      "support_gem.supports_gems_only"
+    ]
+  },
+  "compatibility": {
+    "status": "requires_validation",
+    "method": "skill and support type rules"
+  },
+  "imbue_rules": {
+    "power": "red",
+    "skill": "green",
+    "knowledge": "blue",
+    "weighting": "unverified"
+  }
+}
