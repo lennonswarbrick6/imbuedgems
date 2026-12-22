@@ -6,52 +6,301 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Imbue Lab - Compatibility Builder</title>
 <style>
-body{background:#11131a;color:#eee;font:15px Arial;max-width:850px;margin:35px auto;padding:20px}
-h1{color:#c5a66b}
-.panel{background:#1c202a;padding:22px;border-radius:9px;margin:18px 0}
+:root {
+  --bg:#101116;
+  --panel:#1c202a;
+  --text:#eee;
+  --muted:#999eae;
+  --gold:#c5a66b;
+  --border:#30333e;
+}
+*{box-sizing:border-box}
+body {
+  margin:0;
+  padding:30px 20px;
+  background:var(--bg);
+  color:var(--text);
+  font-family:Arial,sans-serif;
+}
+main{max-width:850px;margin:auto}
+h1{color:var(--gold);letter-spacing:3px}
+p{color:var(--muted);line-height:1.6}
+.panel {
+  background:var(--panel);
+  border:1px solid var(--border);
+  border-radius:9px;
+  padding:22px;
+  margin:20px 0;
+}
 input{display:block;margin:15px 0;max-width:100%}
-button{background:#c5a66b;color:#17130c;border:0;padding:13px 18px;border-radius:5px;font-weight:bold;cursor:pointer}
-pre{background:#101116;padding:15px;border-radius:6px;white-space:pre-wrap;overflow-wrap:anywhere;color:#a9d5b5}
-small{color:#aaa}
-.stat{display:inline-block;background:#29251e;padding:12px;border-radius:6px;margin:5px}
+button {
+  background:var(--gold);
+  color:#17130c;
+  border:0;
+  border-radius:5px;
+  padding:13px 18px;
+  font-weight:bold;
+  cursor:pointer;
+  margin:5px;
+}
+button:disabled{opacity:.5}
+pre {
+  background:var(--bg);
+  padding:15px;
+  border-radius:6px;
+  white-space:pre-wrap;
+  overflow-wrap:anywhere;
+  color:#a9d5b5;
+  font-size:12px;
+  line-height:1.6;
+}
+.stat {
+  display:inline-block;
+  background:#29251e;
+  border:1px solid #5c4c31;
+  border-radius:6px;
+  padding:12px;
+  margin:5px;
+}
+.stat strong{display:block;font-size:23px;color:var(--gold)}
+.stat span{font-size:11px;color:var(--muted)}
+.warning {
+  border-left:3px solid var(--gold);
+  background:#29251e;
+  padding:13px;
+  font-size:12px;
+  line-height:1.6;
+  color:#d4c5a6;
+}
 </style>
 </head>
+
 <body>
+<main>
+
 <h1>IMBUE LAB</h1>
-<h2>Compatibility Database Builder</h2>
-<p>Path of Exile 1 · Provisional compatibility analysis</p>
+<p>Path of Exile 1 · Compatibility Database Builder</p>
 
 <div class="panel">
-<h3>01 / Upload skill gems</h3>
+<h2>01 / Upload databases</h2>
+
+<label>Skill gems JSON</label>
 <input type="file" id="skills" accept=".json">
-<h3>02 / Upload support gems</h3>
+
+<label>Support gems JSON</label>
 <input type="file" id="supports" accept=".json">
+
 <button id="build">Build compatibility database</button>
 </div>
 
 <div class="panel">
-<h3>03 / Results</h3>
-<div id="stats">Waiting for files...</div>
+<h2>02 / Results</h2>
+<div id="status">Waiting for files.</div>
+<div id="stats"></div>
 <pre id="output">No database generated.</pre>
-<button id="download" hidden>Download compatibility.json</button>
+<div id="downloads"></div>
 </div>
 
-<script>
-let result = null;
+<div class="panel">
+<h2>03 / Database rules</h2>
+<div class="warning">
+Target version: PoE 1, 3.30.
 
+<br><br>
+
+Excluded skills: Vaal and unreleased/legacy records.
+
+<br>
+Included skills: basic and transfigured.
+
+<br><br>
+
+Excluded supports: Awakened, Exceptional and Greater,
+except Greater Multiple Projectiles and Greater Volley.
+
+<br><br>
+
+Compatibility is provisional. Complex rules are flagged
+for review. Compatibility does not prove Soul Core eligibility.
+</div>
+</div>
+
+</main>
+
+<script>
 const $ = id => document.getElementById(id);
 
-async function readJSON(id) {
+const GAME_VERSION = "3.30";
+
+// Explicit exceptions to the Greater support exclusion.
+const GREATER_EXCEPTIONS = [
+  "greatermultipleprojectilessupport",
+  "greatervolley",
+  "greatervolleysupport"
+];
+
+// Optional manual classification overrides.
+// Use exact RePoE record IDs.
+// Add IDs here only after verifying them against the game.
+const FORCE_BASIC = [];
+const FORCE_TRANSFIGURED = [];
+
+// Optional manual exclusions.
+const FORCE_EXCLUDED = [];
+
+function normalise(value) {
+  return String(value || "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]/g,"");
+}
+
+function getRecords(data) {
+  if (Array.isArray(data)) return data;
+
+  if (data && typeof data === "object") {
+    return Object.entries(data).map(([key,value]) => ({
+      ...value,
+      id:value.id || key
+    }));
+  }
+
+  throw new Error("JSON must contain an array or object.");
+}
+
+async function readFile(id) {
   const file = $(id).files[0];
-  if (!file) throw new Error("Please upload both JSON files.");
+
+  if (!file) {
+    throw new Error("Please upload both JSON files.");
+  }
+
   return JSON.parse(await file.text());
 }
 
-function intersects(a,b) {
-  return a.some(x => b.includes(x));
+function getTags(gem) {
+  const tags = gem.tags || [];
+
+  if (Array.isArray(tags)) {
+    return tags.map(t =>
+      normalise(typeof t === "string" ? t : t.name || t.id)
+    );
+  }
+
+  return [];
 }
 
-function analyse(skill,support) {
+function containsTag(gem, tag) {
+  return getTags(gem).some(t =>
+    t === normalise(tag) ||
+    t.includes(normalise(tag))
+  );
+}
+
+function getName(gem) {
+  return String(gem.name || gem.display_name || "");
+}
+
+function getReleaseState(gem) {
+  return normalise(gem.release_state || "");
+}
+
+function isVaal(gem) {
+  const name = getName(gem).toLowerCase();
+
+  return name.startsWith("vaal ") ||
+    containsTag(gem,"vaal");
+}
+
+function isTransfigured(gem) {
+  const id = String(gem.id || "");
+
+  if (FORCE_TRANSFIGURED.includes(id)) return true;
+  if (FORCE_BASIC.includes(id)) return false;
+
+  return containsTag(gem,"transfigured") ||
+    containsTag(gem,"alternate skill");
+}
+
+function classifySkill(gem) {
+  const id = String(gem.id || "");
+  const release = getReleaseState(gem);
+
+  if (FORCE_EXCLUDED.includes(id)) {
+    return {include:false,reason:"Manual exclusion"};
+  }
+
+  if (isVaal(gem)) {
+    return {include:false,reason:"Vaal skill"};
+  }
+
+  if (release === "unreleased") {
+    return {include:false,reason:"Unreleased skill"};
+  }
+
+  if (release === "legacy") {
+    return {include:false,reason:"Legacy skill"};
+  }
+
+  if (!gem.active_skill) {
+    return {include:false,reason:"Missing active skill data"};
+  }
+
+  return {
+    include:true,
+    category:isTransfigured(gem)
+      ? "transfigured"
+      : "basic",
+    classification_status:
+      isTransfigured(gem)
+        ? "metadata_detected"
+        : "provisional"
+  };
+}
+
+function classifySupport(gem) {
+  const name = getName(gem);
+  const normalized = normalise(name);
+  const release = getReleaseState(gem);
+
+  if (release === "unreleased") {
+    return {include:false,reason:"Unreleased support"};
+  }
+
+  if (release === "legacy") {
+    return {include:false,reason:"Legacy support"};
+  }
+
+  if (containsTag(gem,"awakened") ||
+      normalized.includes("awakened")) {
+    return {include:false,reason:"Awakened support"};
+  }
+
+  if (containsTag(gem,"exceptional") ||
+      normalized.includes("exceptional")) {
+    return {include:false,reason:"Exceptional support"};
+  }
+
+  const greaterException =
+    GREATER_EXCEPTIONS.includes(normalized);
+
+  if (!greaterException &&
+      (containsTag(gem,"greater") ||
+       normalized.includes("greater"))) {
+    return {include:false,reason:"Greater support"};
+  }
+
+  return {
+    include:true,
+    reason:greaterException
+      ? "Explicit Greater exception"
+      : "Standard support"
+  };
+}
+
+// Conservative compatibility evaluator.
+// It only makes a positive determination when
+// the supplied type rules are simple and understood.
+function analyseCompatibility(skill,support) {
   const active = skill.active_skill || {};
   const rules = support.support_gem || {};
 
@@ -60,160 +309,299 @@ function analyse(skill,support) {
     ...(active.minion_types || [])
   ];
 
-  const allowed = rules.allowed_types || [];
-  const excluded = rules.excluded_types || [];
+  const allowed = rules.allowed_types;
+  const excluded = rules.excluded_types;
 
-  const blocked = intersects(skillTypes,excluded);
+  if (!Array.isArray(allowed) ||
+      !Array.isArray(excluded)) {
+    return {
+      status:"requires_review",
+      reason:"Missing or unsupported type-rule structure"
+    };
+  }
 
-  // An empty allowed_types list is treated as
-  // unrestricted by this particular type rule.
-  const allowedMatch =
-    allowed.length === 0 || intersects(skillTypes,allowed);
+  // Complex operator structures are not guessed.
+  const simple = [...allowed,...excluded].every(
+    item => typeof item === "string"
+  );
 
-  const compatible = !blocked && allowedMatch;
+  if (!simple) {
+    return {
+      status:"requires_review",
+      reason:"Complex compatibility operators detected"
+    };
+  }
 
-  let reason = "Compatible by available type rules";
+  if (allowed.length === 0) {
+    return {
+      status:"requires_review",
+      reason:"No allowed types supplied; unrestricted status unverified"
+    };
+  }
 
-  if (blocked) reason = "Excluded type detected";
-  else if (!allowedMatch) reason = "No allowed type matched";
-  else if (allowed.length === 0) reason = "No allowed-type restriction listed";
+  const excludedMatches = skillTypes.filter(t =>
+    excluded.includes(t)
+  );
+
+  if (excludedMatches.length > 0) {
+    return {
+      status:"incompatible",
+      reason:"Excluded skill type",
+      excluded_types:excludedMatches
+    };
+  }
+
+  const matched = skillTypes.filter(t =>
+    allowed.includes(t)
+  );
+
+  if (matched.length === 0) {
+    return {
+      status:"incompatible",
+      reason:"No allowed type matched"
+    };
+  }
 
   return {
-    compatible,
-    reason,
-    matched_types: skillTypes.filter(t => allowed.includes(t)),
-    blocked_types: skillTypes.filter(t => excluded.includes(t))
+    status:"compatible",
+    reason:"Allowed type matched; no excluded type matched",
+    matched_types:matched
   };
 }
 
-function build() {
-  const skills = null;
-  return skills;
-}
-
-$("build").addEventListener("click", async () => {
-  try {
-    $("stats").textContent = "Analysing gem compatibility...";
-
-    const skills = await readJSON("skills");
-    const supports = await readJSON("supports");
-
-    if (!Array.isArray(skills) || !Array.isArray(supports)) {
-      throw new Error("Expected both files to contain JSON arrays.");
-    }
-
-    const output = [];
-    let compatiblePairs = 0;
-
-    for (const skill of skills) {
-      const pools = {
-        power: [],
-        skill: [],
-        knowledge: []
-      };
-
-      for (const support of supports) {
-        const colour = support.colour;
-        const poolName = {
-          r: "power",
-          g: "skill",
-          b: "knowledge"
-        }[colour];
-
-        // White and unrecognised support colours
-        // are not included in the three coin pools.
-        if (!poolName || !support.support_gem) continue;
-
-        const check = analyse(skill,support);
-
-        if (check.compatible) {
-          compatiblePairs++;
-
-          pools[poolName].push({
-            support_id: support.id,
-            support_name: support.name,
-            support_colour: colour,
-            matched_types: check.matched_types,
-            compatibility_reason: check.reason,
-            compatibility_status: "provisional"
-          });
-        }
-      }
-
-      for (const pool of Object.values(pools)) {
-        pool.sort((a,b) =>
-          a.support_name.localeCompare(b.support_name)
-        );
-      }
-
-      output.push({
-        skill_id: skill.id,
-        skill_name: skill.name,
-        skill_colour: skill.colour,
-        skill_types: skill.active_skill?.types || [],
-        minion_types: skill.active_skill?.minion_types || [],
-        pools,
-        counts: {
-          power: pools.power.length,
-          skill: pools.skill.length,
-          knowledge: pools.knowledge.length
-        }
-      });
-    }
-
-    result = {
-      metadata: {
-        game: "Path of Exile 1",
-        generator: "Imbue Lab Compatibility Builder",
-        generated_at: new Date().toISOString(),
-        skill_count: skills.length,
-        support_count: supports.length,
-        compatible_pairs: compatiblePairs,
-        method: "RePoE type-rule comparison",
-        compatibility_status: "Provisional",
-        imbue_eligibility_status: "Not verified",
-        probability_weights_status: "Not verified",
-        warnings: [
-          "This is not the final imbue-eligible pool.",
-          "Hybrid and drop-restricted exclusions require separate verification.",
-          "Empty allowed_types is treated as unrestricted.",
-          "Minion types are included as possible compatibility types.",
-          "No probability weighting is assumed."
-        ]
-      },
-      skills: output
-    };
-
-    $("stats").innerHTML =
-      '<span class="stat">Skills: '+skills.length+'</span>'+
-      '<span class="stat">Supports: '+supports.length+'</span>'+
-      '<span class="stat">Compatible pairs: '+compatiblePairs+'</span>';
-
-    $("output").textContent =
-      JSON.stringify(result.metadata,null,2);
-
-    $("download").hidden = false;
-
-  } catch (error) {
-    $("stats").textContent = "Error";
-    $("output").textContent = error.message;
-  }
-});
-
-$("download").addEventListener("click", () => {
-  if (!result) return;
-
+function download(filename,data) {
   const blob = new Blob(
-    [JSON.stringify(result,null,2)],
+    [JSON.stringify(data,null,2)],
     {type:"application/json"}
   );
 
   const url = URL.createObjectURL(blob);
   const a = document.createElement("a");
+
   a.href = url;
-  a.download = "compatibility.json";
+  a.download = filename;
+  document.body.appendChild(a);
   a.click();
-  URL.revokeObjectURL(url);
+  a.remove();
+
+  setTimeout(() => URL.revokeObjectURL(url),1000);
+}
+
+let generatedFiles = [];
+
+$("build").addEventListener("click",async () => {
+  $("build").disabled = true;
+
+  try {
+    $("status").textContent = "Reading databases...";
+
+    const rawSkills = getRecords(await readFile("skills"));
+    const rawSupports = getRecords(await readFile("supports"));
+
+    const basic = [];
+    const transfigured = [];
+    const excludedSkills = [];
+    const excludedSupports = [];
+
+    // Classify skills.
+    for (const skill of rawSkills) {
+      const classification = classifySkill(skill);
+
+      if (!classification.include) {
+        excludedSkills.push({
+          id:skill.id,
+          name:getName(skill),
+          reason:classification.reason
+        });
+        continue;
+      }
+
+      if (classification.category === "transfigured") {
+        transfigured.push(skill);
+      } else {
+        basic.push(skill);
+      }
+    }
+
+    // Classify supports.
+    const eligibleSupports = [];
+
+    for (const support of rawSupports) {
+      const classification = classifySupport(support);
+
+      if (!classification.include) {
+        excludedSupports.push({
+          id:support.id,
+          name:getName(support),
+          reason:classification.reason
+        });
+      } else {
+        eligibleSupports.push(support);
+      }
+    }
+
+    const supportIndex = {};
+
+    for (const support of eligibleSupports) {
+      supportIndex[support.id] = {
+        id:support.id,
+        name:getName(support),
+        colour:support.colour || null
+      };
+    }
+
+    let compatibleCount = 0;
+    let reviewCount = 0;
+
+    function buildSkillRecord(skill) {
+      const compatible = [];
+      const review = [];
+
+      for (const support of eligibleSupports) {
+        const analysis = analyseCompatibility(skill,support);
+
+        if (analysis.status === "compatible") {
+          compatible.push({
+            support_id:support.id,
+            matched_types:analysis.matched_types
+          });
+          compatibleCount++;
+        } else if (analysis.status === "requires_review") {
+          review.push({
+            support_id:support.id,
+            reason:analysis.reason
+          });
+          reviewCount++;
+        }
+      }
+
+      return {
+        skill_id:skill.id,
+        gem_id:skill.gem_id || null,
+        name:getName(skill),
+        skill_types:skill.active_skill?.types || [],
+        minion_types:skill.active_skill?.minion_types || [],
+        compatibility:{
+          confirmed_by_simple_rules:compatible,
+          requires_review:review
+        },
+        compatibility_status:
+          review.length > 0
+            ? "partial_requires_review"
+            : "provisional"
+      };
+    }
+
+    const basicRecords = basic.map(buildSkillRecord);
+    const transfiguredRecords =
+      transfigured.map(buildSkillRecord);
+
+    const metadata = {
+      game:"Path of Exile 1",
+      game_version:GAME_VERSION,
+      generated_at:new Date().toISOString(),
+      generator:"Imbue Lab Compatibility Builder",
+
+      skill_counts:{
+        basic:basic.length,
+        transfigured:transfigured.length,
+        excluded:excludedSkills.length
+      },
+
+      support_counts:{
+        supplied:rawSupports.length,
+        included:eligibleSupports.length,
+        excluded:excludedSupports.length
+      },
+
+      compatibility_counts:{
+        confirmed_by_simple_rules:compatibleCount,
+        requires_review:reviewCount
+      },
+
+      support_ids:Object.keys(supportIndex),
+
+      policy:{
+        vaal_skills:"excluded",
+        unreleased_skills:"excluded",
+        legacy_skills:"excluded",
+        awakened_supports:"excluded",
+        exceptional_supports:"excluded",
+        greater_supports:"excluded",
+        greater_multiple_projectiles:"included",
+        greater_volley:"included"
+      },
+
+      limitations:[
+        "Transfigured detection depends on source tags or manual overrides.",
+        "Basic classification is provisional until manually audited.",
+        "Complex compatibility operators are not evaluated.",
+        "Compatibility does not prove Soul Core eligibility.",
+        "No probability weighting has been calculated.",
+        "Instability outcomes are not included in this dataset."
+      ]
+    };
+
+    generatedFiles = [
+      ["basic-gems.json",basicRecords],
+      ["transfigured-gems.json",transfiguredRecords],
+      ["metadata.json",metadata],
+      ["excluded-gems.json",{
+        skills:excludedSkills,
+        supports:excludedSupports
+      }]
+    ];
+
+    $("status").textContent =
+      "Compatibility generation complete.";
+
+    $("stats").innerHTML = `
+      <div class="stat">
+        <strong>${basic.length}</strong>
+        <span>Basic skills</span>
+      </div>
+      <div class="stat">
+        <strong>${transfigured.length}</strong>
+        <span>Transfigured skills</span>
+      </div>
+      <div class="stat">
+        <strong>${eligibleSupports.length}</strong>
+        <span>Included supports</span>
+      </div>
+      <div class="stat">
+        <strong>${compatibleCount}</strong>
+        <span>Provisional matches</span>
+      </div>
+      <div class="stat">
+        <strong>${reviewCount}</strong>
+        <span>Needs review</span>
+      </div>
+    `;
+
+    $("output").textContent =
+      JSON.stringify(metadata,null,2);
+
+    $("downloads").innerHTML = "";
+
+    generatedFiles.forEach(([filename,data]) => {
+      const button = document.createElement("button");
+
+      button.textContent = "Download " + filename;
+
+      button.addEventListener("click",() =>
+        download(filename,data)
+      );
+
+      $("downloads").appendChild(button);
+    });
+
+  } catch(error) {
+    $("status").textContent = "Generation failed.";
+    $("output").textContent =
+      error.stack || error.message;
+  } finally {
+    $("build").disabled = false;
+  }
 });
 </script>
 </body>
