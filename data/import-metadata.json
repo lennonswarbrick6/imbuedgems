@@ -1,0 +1,40 @@
+{
+  "game": "Path of Exile 1",
+  "game_version": "3.30",
+  "source": "RePoE",
+  "source_file": "gems.min.json",
+  "imported_at": "2026-12-22T21:24:50.265Z",
+  "raw_record_count": 1479,
+  "item_record_count": 1073,
+  "skill_count": 748,
+  "support_count": 229,
+  "excluded_support_count": 96,
+  "skill_discriminators": {
+    "alt_x": 155,
+    "alt_y": 60,
+    "missing": 533,
+    "other": 0
+  },
+  "vaal_skill_count": 59,
+  "damage_effectiveness": {
+    "available": 141,
+    "missing": 607
+  },
+  "filtering_policy": {
+    "vaal_skills": "Retained in skill source; excluded by compatibility builder",
+    "awakened": "excluded",
+    "exceptional": "excluded",
+    "greater": "excluded",
+    "greater_multiple_projectiles": "included",
+    "greater_volley": "included"
+  },
+  "compatibility_status": "Not calculated",
+  "probability_status": "Not verified",
+  "warnings": [
+    "Source data must be checked against game version 3.30.",
+    "RePoE records are not necessarily distinct gem items.",
+    "Discriminator identifies alternate variants, not Soul Core eligibility.",
+    "Damage effectiveness is a source stat, not total skill damage.",
+    "All probability weights remain unverified."
+  ]
+}
