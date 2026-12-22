@@ -65,6 +65,7 @@ function cleanGem(gem) {
     active_skill: gem.active_skill ? {
       description: active.description || "",
       types: active.types || [],
+      minion_types: active.minion_types || [],
       weapon_restrictions: active.weapon_restrictions || [],
       is_manually_casted: active.is_manually_casted ?? null,
       is_skill_totem: active.is_skill_totem ?? null
