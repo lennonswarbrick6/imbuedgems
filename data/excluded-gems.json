@@ -1,0 +1,741 @@
+{
+  "skills": [
+    {
+      "id": "VaalFireball",
+      "name": "Vaal Fireball",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "Icefire",
+      "name": "Icefire",
+      "reason": "Unreleased skill"
+    },
+    {
+      "id": "VaalIceNova",
+      "name": "Vaal Ice Nova",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "Riptide",
+      "name": "Riptide",
+      "reason": "Unreleased skill"
+    },
+    {
+      "id": "DiscorectangleSlam",
+      "name": "Discorectangle Slam",
+      "reason": "Unreleased skill"
+    },
+    {
+      "id": "VaalSweep",
+      "name": "Vaal Sweep",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "WandTeleport",
+      "name": "Wand Teleport",
+      "reason": "Unreleased skill"
+    },
+    {
+      "id": "VaalGroundSlam",
+      "name": "Vaal Ground Slam",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VaalDoubleStrike",
+      "name": "Vaal Double Strike",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VaalImmortalCall",
+      "name": "Vaal Immortal Call",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VaalDetonateDead",
+      "name": "Vaal Detonate Dead",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VaalColdSnap",
+      "name": "Vaal Cold Snap",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "DamageInfusion",
+      "name": "Damage Infusion",
+      "reason": "Unreleased skill"
+    },
+    {
+      "id": "Ignite",
+      "name": "Ignite",
+      "reason": "Unreleased skill"
+    },
+    {
+      "id": "VaalRighteousFire",
+      "name": "Vaal Righteous Fire",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "FireWeapon",
+      "name": "Fire Weapon",
+      "reason": "Unreleased skill"
+    },
+    {
+      "id": "VaalBreach",
+      "name": "Vaal Breach",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "Backstab",
+      "name": "Backstab",
+      "reason": "Unreleased skill"
+    },
+    {
+      "id": "VaalFlickerStrike",
+      "name": "Vaal Flicker Strike",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VaalSpark",
+      "name": "Vaal Spark",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VaalGlacialHammer",
+      "name": "Vaal Glacial Hammer",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "NewShockNova",
+      "name": "New Shock Nova",
+      "reason": "Unreleased skill"
+    },
+    {
+      "id": "NewPunishment",
+      "name": "NewPunishment",
+      "reason": "Unreleased skill"
+    },
+    {
+      "id": "VaalLightningWarpInstant",
+      "name": "Vaal Lightning Warp",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VaalSummonSkeletons",
+      "name": "Vaal Summon Skeletons",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VaalHeavyStrike",
+      "name": "Vaal Heavy Strike",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VaalRainOfArrows",
+      "name": "Vaal Rain of Arrows",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VaalLightningStrike",
+      "name": "Vaal Lightning Strike",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VaalMoltenShell",
+      "name": "Vaal Molten Shell",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VaalPowerSiphon",
+      "name": "Vaal Power Siphon",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VaalHaste",
+      "name": "Vaal Haste",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VaalDiscipline",
+      "name": "Vaal Discipline",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VaalGrace",
+      "name": "Vaal Grace",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VaalBurningArrow",
+      "name": "Vaal Burning Arrow",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VaalClarity",
+      "name": "Vaal Clarity",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VaalFireTrap",
+      "name": "Vaal FireTrap",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VaalArc",
+      "name": "Vaal Arc",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VaalArcticArmour",
+      "name": "Vaal Arctic Armour",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VaalCyclone",
+      "name": "Vaal Cyclone",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VaalReave",
+      "name": "Vaal Reave",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VaalLightningTrap",
+      "name": "Vaal Lightning Trap",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VaalSpectralThrow",
+      "name": "Vaal Spectral Throw",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VaalImpurityOfFire",
+      "name": "Vaal Impurity of Fire",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VaalImpurityOfIce",
+      "name": "Vaal Impurity of Ice",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VaalImpurityOfLightning",
+      "name": "Vaal Impurity of Lightning",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VaalStormCall",
+      "name": "Vaal Storm Call",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VaalFlameblast",
+      "name": "Vaal Flameblast",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VortexOld",
+      "name": "Vortex Mine",
+      "reason": "Unreleased skill"
+    },
+    {
+      "id": "InfernalSwarm",
+      "name": "Wildfire",
+      "reason": "Unreleased skill"
+    },
+    {
+      "id": "ComboStrike",
+      "name": "...",
+      "reason": "Unreleased skill"
+    },
+    {
+      "id": "LightningCircle",
+      "name": "Lightning Circle",
+      "reason": "Unreleased skill"
+    },
+    {
+      "id": "LightningChannel",
+      "name": "Lightning Channel",
+      "reason": "Unreleased skill"
+    },
+    {
+      "id": "DoryanisTouch",
+      "name": "Touch of God",
+      "reason": "Unreleased skill"
+    },
+    {
+      "id": "StaticTether",
+      "name": "Static Tether",
+      "reason": "Unreleased skill"
+    },
+    {
+      "id": "VaalBladeVortex",
+      "name": "Vaal Blade Vortex",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "NewNewBladeVortex",
+      "name": "New Blade Vortex",
+      "reason": "Unreleased skill"
+    },
+    {
+      "id": "RighteousLightning",
+      "name": "Righteous Lightning",
+      "reason": "Unreleased skill"
+    },
+    {
+      "id": "ShadowBlades",
+      "name": "Shadow Blades",
+      "reason": "Unreleased skill"
+    },
+    {
+      "id": "AncestorTotemSlash",
+      "name": "Ancestral Blademaster",
+      "reason": "Unreleased skill"
+    },
+    {
+      "id": "ElementalProjectiles",
+      "name": "Elemental Projectiles",
+      "reason": "Unreleased skill"
+    },
+    {
+      "id": "SummonSkeletonsChannelled",
+      "name": "Summon Skeletons Channelled",
+      "reason": "Unreleased skill"
+    },
+    {
+      "id": "InfernalSweep",
+      "name": "Infernal Sweep",
+      "reason": "Unreleased skill"
+    },
+    {
+      "id": "SpectralSpinningWeapon",
+      "name": "Spectral Spinning Weapon",
+      "reason": "Unreleased skill"
+    },
+    {
+      "id": "CaptureMonster",
+      "name": "Capture Monster",
+      "reason": "Unreleased skill"
+    },
+    {
+      "id": "VaalFleshOffering",
+      "name": "Vaal Flesh Offering",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VaalEarthquake",
+      "name": "Vaal Earthquake",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VaalBlight",
+      "name": "Vaal Blight",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VaalAncestralWarchief",
+      "name": "Vaal Ancestral Warchief",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "RendingSteel",
+      "name": "Rending Steel",
+      "reason": "Unreleased skill"
+    },
+    {
+      "id": "BoneArmour",
+      "name": "[UNUSED] Bone Armour",
+      "reason": "Unreleased skill"
+    },
+    {
+      "id": "QuickBlock",
+      "name": "[UNUSED] Quick Block",
+      "reason": "Unreleased skill"
+    },
+    {
+      "id": "Replicate",
+      "name": "[UNUSED] Replicate",
+      "reason": "Unreleased skill"
+    },
+    {
+      "id": "Blitz",
+      "name": "[UNUSED] Blitz",
+      "reason": "Unreleased skill"
+    },
+    {
+      "id": "SliceAndDice",
+      "name": "[UNUSED] Slice And Dice",
+      "reason": "Unreleased skill"
+    },
+    {
+      "id": "SerpentStrike",
+      "name": "[UNUSED] Serpent Strike",
+      "reason": "Unreleased skill"
+    },
+    {
+      "id": "CoilingAssault",
+      "name": "[UNUSED] Coiling Assault",
+      "reason": "Unreleased skill"
+    },
+    {
+      "id": "ProjectilePortal",
+      "name": "[UNUSED] Projectile Portal",
+      "reason": "Unreleased skill"
+    },
+    {
+      "id": "BloodWhirl",
+      "name": "[UNUSED] Blood Whirl",
+      "reason": "Unreleased skill"
+    },
+    {
+      "id": "GluttonyOfElements",
+      "name": "Gluttony of Elements",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "BladeTrap",
+      "name": "Blade Trap",
+      "reason": "Unreleased skill"
+    },
+    {
+      "id": "BladeTrapAltX",
+      "name": "Blade Trap",
+      "reason": "Unreleased skill"
+    },
+    {
+      "id": "BladeTrapAltY",
+      "name": "Blade Trap",
+      "reason": "Unreleased skill"
+    },
+    {
+      "id": "VaalVolcanicFissure",
+      "name": "Vaal Volcanic Fissure",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VaalCleave",
+      "name": "Vaal Cleave",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VaalCausticArrow",
+      "name": "Vaal Caustic Arrow",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VaalMoltenStrike",
+      "name": "Vaal Molten Strike",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VaalVenomGyre",
+      "name": "Vaal Venom Gyre",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VaalSmite",
+      "name": "Vaal Smite",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VaalBladeFlurry",
+      "name": "Vaal Blade Flurry",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VaalReap",
+      "name": "Vaal Reap",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VaalAnimateWeapon",
+      "name": "Vaal Animate Weapon",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VaalLightningArrow",
+      "name": "Vaal Lightning Arrow",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VaalAbsolution",
+      "name": "Vaal Absolution",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VaalDomination",
+      "name": "Vaal Domination",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VaalIceShot",
+      "name": "Vaal Ice Shot",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VaalFirestorm",
+      "name": "Vaal Firestorm",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VaalRejuvenationTotem",
+      "name": "Vaal Rejuvenation Totem",
+      "reason": "Vaal skill"
+    },
+    {
+      "id": "VaalSplitArrow",
+      "name": "Vaal Split Arrow",
+      "reason": "Vaal skill"
+    }
+  ],
+  "supports": [
+    {
+      "id": "SupportCastLinkedCursesOnCurse",
+      "name": "WIP Support",
+      "reason": "Unreleased support"
+    },
+    {
+      "id": "SupportItemQuantity",
+      "name": "Item Quantity Support",
+      "reason": "Legacy support"
+    },
+    {
+      "id": "SupportSplitProjectiles",
+      "name": "Split Projectiles Support",
+      "reason": "Unreleased support"
+    },
+    {
+      "id": "SupportEmpower",
+      "name": "Empower Support",
+      "reason": "Exceptional support"
+    },
+    {
+      "id": "SupportEnhance",
+      "name": "Enhance Support",
+      "reason": "Exceptional support"
+    },
+    {
+      "id": "SupportEnlighten",
+      "name": "Enlighten Support",
+      "reason": "Exceptional support"
+    },
+    {
+      "id": "SupportVaalSoulHarvesting",
+      "name": "Vaal Soul Harvesting",
+      "reason": "Unreleased support"
+    },
+    {
+      "id": "SupportLesserReducedManaCost",
+      "name": "Lesser Reduced Mana Cost Support",
+      "reason": "Unreleased support"
+    },
+    {
+      "id": "HandcastRapidFireSupport",
+      "name": "[UNUSED] Handcast Rapid Fire",
+      "reason": "Unreleased support"
+    },
+    {
+      "id": "SupportEclipse",
+      "name": "Eclipse Support",
+      "reason": "Exceptional support"
+    },
+    {
+      "id": "SupportInvertTheRules",
+      "name": "Invert the Rules Support",
+      "reason": "Exceptional support"
+    },
+    {
+      "id": "SupportCastOnWardBreak",
+      "name": "Cast on Ward Break Support",
+      "reason": "Exceptional support"
+    },
+    {
+      "id": "SupportWard",
+      "name": "Ward Support",
+      "reason": "Exceptional support"
+    },
+    {
+      "id": "SupportVaalSacrifice",
+      "name": "Vaal Sacrifice Support",
+      "reason": "Exceptional support"
+    },
+    {
+      "id": "SupportVaalTemptation",
+      "name": "Vaal Temptation Support",
+      "reason": "Exceptional support"
+    },
+    {
+      "id": "SupportMachinations",
+      "name": "Machinations Support",
+      "reason": "Exceptional support"
+    },
+    {
+      "id": "SupportPyre",
+      "name": "Pyre Support",
+      "reason": "Exceptional support"
+    },
+    {
+      "id": "SupportBonespire",
+      "name": "Bonespire Support",
+      "reason": "Exceptional support"
+    },
+    {
+      "id": "SupportFoulgrasp",
+      "name": "Foulgrasp Support",
+      "reason": "Exceptional support"
+    },
+    {
+      "id": "SupportHiveborn",
+      "name": "Hiveborn Support",
+      "reason": "Exceptional support"
+    },
+    {
+      "id": "SupportScornfulHerald",
+      "name": "Scornful Herald Support",
+      "reason": "Exceptional support"
+    },
+    {
+      "id": "SupportCullTheWeak",
+      "name": "Cull the Weak Support",
+      "reason": "Exceptional support"
+    },
+    {
+      "id": "SupportFissure",
+      "name": "Fissure Support",
+      "reason": "Exceptional support"
+    },
+    {
+      "id": "SupportHextoad",
+      "name": "Hextoad Support",
+      "reason": "Exceptional support"
+    },
+    {
+      "id": "SupportHexpass",
+      "name": "Hexpass Support",
+      "reason": "Exceptional support"
+    },
+    {
+      "id": "SupportLethalDose",
+      "name": "Lethal Dose Support",
+      "reason": "Exceptional support"
+    },
+    {
+      "id": "SupportCompanionship",
+      "name": "Companionship Support",
+      "reason": "Exceptional support"
+    },
+    {
+      "id": "SupportDivineSentinel",
+      "name": "Divine Sentinel Support",
+      "reason": "Exceptional support"
+    },
+    {
+      "id": "SupportAnnhilation",
+      "name": "Annihilation Support",
+      "reason": "Exceptional support"
+    },
+    {
+      "id": "SupportEdify",
+      "name": "Edify Support",
+      "reason": "Exceptional support"
+    },
+    {
+      "id": "SupportInvention",
+      "name": "Invention Support",
+      "reason": "Exceptional support"
+    },
+    {
+      "id": "SupportCooldownRecovery",
+      "name": "Cooldown Recovery Support",
+      "reason": "Exceptional support"
+    },
+    {
+      "id": "SupportVoidstorm",
+      "name": "Voidstorm Support",
+      "reason": "Exceptional support"
+    },
+    {
+      "id": "SupportVoidShockwave",
+      "name": "Void Shockwave Support",
+      "reason": "Exceptional support"
+    },
+    {
+      "id": "SupportEldritchBlasphemy",
+      "name": "Eldritch Blasphemy Support",
+      "reason": "Exceptional support"
+    },
+    {
+      "id": "SupportGluttony",
+      "name": "Gluttony Support",
+      "reason": "Exceptional support"
+    },
+    {
+      "id": "SupportOverheat",
+      "name": "Overheat Support",
+      "reason": "Exceptional support"
+    },
+    {
+      "id": "SupportCongregation",
+      "name": "Congregation Support",
+      "reason": "Exceptional support"
+    },
+    {
+      "id": "SupportFrostmage",
+      "name": "Frostmage Support",
+      "reason": "Exceptional support"
+    },
+    {
+      "id": "SupportMagnetism",
+      "name": "Magnetism Support",
+      "reason": "Exceptional support"
+    },
+    {
+      "id": "SupportPacifism",
+      "name": "Pacifism Support",
+      "reason": "Exceptional support"
+    },
+    {
+      "id": "SupportBloodsoakedBanner",
+      "name": "Bloodsoaked Banner Support",
+      "reason": "Exceptional support"
+    },
+    {
+      "id": "SupportMinionPact",
+      "name": "Communion Support",
+      "reason": "Exceptional support"
+    },
+    {
+      "id": "SupportHarrowingThrong",
+      "name": "Harrowing Throng Support",
+      "reason": "Exceptional support"
+    },
+    {
+      "id": "SupportUnholyTrinity",
+      "name": "Unholy Trinity Support",
+      "reason": "Exceptional support"
+    },
+    {
+      "id": "SupportOverloadedIntensity",
+      "name": "Overloaded Intensity Support",
+      "reason": "Exceptional support"
+    },
+    {
+      "id": "SupportTransfusion",
+      "name": "Transfusion Support",
+      "reason": "Exceptional support"
+    },
+    {
+      "id": "SupportCrustaceousGrasp",
+      "name": "Coursing Current Support",
+      "reason": "Exceptional support"
+    },
+    {
+      "id": "SupportCrystalfall",
+      "name": "Crystalfall Support",
+      "reason": "Exceptional support"
+    }
+  ]
+}
