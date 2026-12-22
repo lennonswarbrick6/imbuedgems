@@ -1,0 +1,220 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Imbue Lab - Compatibility Builder</title>
+<style>
+body{background:#11131a;color:#eee;font:15px Arial;max-width:850px;margin:35px auto;padding:20px}
+h1{color:#c5a66b}
+.panel{background:#1c202a;padding:22px;border-radius:9px;margin:18px 0}
+input{display:block;margin:15px 0;max-width:100%}
+button{background:#c5a66b;color:#17130c;border:0;padding:13px 18px;border-radius:5px;font-weight:bold;cursor:pointer}
+pre{background:#101116;padding:15px;border-radius:6px;white-space:pre-wrap;overflow-wrap:anywhere;color:#a9d5b5}
+small{color:#aaa}
+.stat{display:inline-block;background:#29251e;padding:12px;border-radius:6px;margin:5px}
+</style>
+</head>
+<body>
+<h1>IMBUE LAB</h1>
+<h2>Compatibility Database Builder</h2>
+<p>Path of Exile 1 · Provisional compatibility analysis</p>
+
+<div class="panel">
+<h3>01 / Upload skill gems</h3>
+<input type="file" id="skills" accept=".json">
+<h3>02 / Upload support gems</h3>
+<input type="file" id="supports" accept=".json">
+<button id="build">Build compatibility database</button>
+</div>
+
+<div class="panel">
+<h3>03 / Results</h3>
+<div id="stats">Waiting for files...</div>
+<pre id="output">No database generated.</pre>
+<button id="download" hidden>Download compatibility.json</button>
+</div>
+
+<script>
+let result = null;
+
+const $ = id => document.getElementById(id);
+
+async function readJSON(id) {
+  const file = $(id).files[0];
+  if (!file) throw new Error("Please upload both JSON files.");
+  return JSON.parse(await file.text());
+}
+
+function intersects(a,b) {
+  return a.some(x => b.includes(x));
+}
+
+function analyse(skill,support) {
+  const active = skill.active_skill || {};
+  const rules = support.support_gem || {};
+
+  const skillTypes = [
+    ...(active.types || []),
+    ...(active.minion_types || [])
+  ];
+
+  const allowed = rules.allowed_types || [];
+  const excluded = rules.excluded_types || [];
+
+  const blocked = intersects(skillTypes,excluded);
+
+  // An empty allowed_types list is treated as
+  // unrestricted by this particular type rule.
+  const allowedMatch =
+    allowed.length === 0 || intersects(skillTypes,allowed);
+
+  const compatible = !blocked && allowedMatch;
+
+  let reason = "Compatible by available type rules";
+
+  if (blocked) reason = "Excluded type detected";
+  else if (!allowedMatch) reason = "No allowed type matched";
+  else if (allowed.length === 0) reason = "No allowed-type restriction listed";
+
+  return {
+    compatible,
+    reason,
+    matched_types: skillTypes.filter(t => allowed.includes(t)),
+    blocked_types: skillTypes.filter(t => excluded.includes(t))
+  };
+}
+
+function build() {
+  const skills = null;
+  return skills;
+}
+
+$("build").addEventListener("click", async () => {
+  try {
+    $("stats").textContent = "Analysing gem compatibility...";
+
+    const skills = await readJSON("skills");
+    const supports = await readJSON("supports");
+
+    if (!Array.isArray(skills) || !Array.isArray(supports)) {
+      throw new Error("Expected both files to contain JSON arrays.");
+    }
+
+    const output = [];
+    let compatiblePairs = 0;
+
+    for (const skill of skills) {
+      const pools = {
+        power: [],
+        skill: [],
+        knowledge: []
+      };
+
+      for (const support of supports) {
+        const colour = support.colour;
+        const poolName = {
+          r: "power",
+          g: "skill",
+          b: "knowledge"
+        }[colour];
+
+        // White and unrecognised support colours
+        // are not included in the three coin pools.
+        if (!poolName || !support.support_gem) continue;
+
+        const check = analyse(skill,support);
+
+        if (check.compatible) {
+          compatiblePairs++;
+
+          pools[poolName].push({
+            support_id: support.id,
+            support_name: support.name,
+            support_colour: colour,
+            matched_types: check.matched_types,
+            compatibility_reason: check.reason,
+            compatibility_status: "provisional"
+          });
+        }
+      }
+
+      for (const pool of Object.values(pools)) {
+        pool.sort((a,b) =>
+          a.support_name.localeCompare(b.support_name)
+        );
+      }
+
+      output.push({
+        skill_id: skill.id,
+        skill_name: skill.name,
+        skill_colour: skill.colour,
+        skill_types: skill.active_skill?.types || [],
+        minion_types: skill.active_skill?.minion_types || [],
+        pools,
+        counts: {
+          power: pools.power.length,
+          skill: pools.skill.length,
+          knowledge: pools.knowledge.length
+        }
+      });
+    }
+
+    result = {
+      metadata: {
+        game: "Path of Exile 1",
+        generator: "Imbue Lab Compatibility Builder",
+        generated_at: new Date().toISOString(),
+        skill_count: skills.length,
+        support_count: supports.length,
+        compatible_pairs: compatiblePairs,
+        method: "RePoE type-rule comparison",
+        compatibility_status: "Provisional",
+        imbue_eligibility_status: "Not verified",
+        probability_weights_status: "Not verified",
+        warnings: [
+          "This is not the final imbue-eligible pool.",
+          "Hybrid and drop-restricted exclusions require separate verification.",
+          "Empty allowed_types is treated as unrestricted.",
+          "Minion types are included as possible compatibility types.",
+          "No probability weighting is assumed."
+        ]
+      },
+      skills: output
+    };
+
+    $("stats").innerHTML =
+      '<span class="stat">Skills: '+skills.length+'</span>'+
+      '<span class="stat">Supports: '+supports.length+'</span>'+
+      '<span class="stat">Compatible pairs: '+compatiblePairs+'</span>';
+
+    $("output").textContent =
+      JSON.stringify(result.metadata,null,2);
+
+    $("download").hidden = false;
+
+  } catch (error) {
+    $("stats").textContent = "Error";
+    $("output").textContent = error.message;
+  }
+});
+
+$("download").addEventListener("click", () => {
+  if (!result) return;
+
+  const blob = new Blob(
+    [JSON.stringify(result,null,2)],
+    {type:"application/json"}
+  );
+
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = "compatibility.json";
+  a.click();
+  URL.revokeObjectURL(url);
+});
+</script>
+</body>
+</html>
