@@ -3,177 +3,503 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Imbue Lab Database Importer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Imbue Lab - Gem Database Importer</title>
+
 <style>
-body{background:#11131a;color:#eee;font:15px Arial,sans-serif;max-width:750px;margin:50px auto;padding:20px}
-h1{color:#c5a66b}
-section{background:#1c202a;padding:22px;border-radius:10px;margin:18px 0}
-button,input{padding:12px;margin:8px 0}
-button{background:#c5a66b;border:0;border-radius:5px;cursor:pointer;font-weight:bold}
-input{max-width:100%}
-pre{white-space:pre-wrap;background:#101116;padding:15px;border-radius:6px;color:#a9d5b5}
-small{color:#a0a4b2}
+:root {
+  --bg:#101116;
+  --panel:#1c202a;
+  --text:#eeeef2;
+  --muted:#999eae;
+  --gold:#c5a66b;
+  --green:#63b987;
+  --red:#d66c6c;
+  --border:#30333e;
+}
+
+* {box-sizing:border-box}
+
+body {
+  margin:0;
+  padding:35px 20px;
+  background:var(--bg);
+  color:var(--text);
+  font-family:Arial,sans-serif;
+}
+
+main {
+  max-width:850px;
+  margin:auto;
+}
+
+h1 {color:var(--gold);letter-spacing:3px}
+h2 {font-size:17px}
+
+p {color:var(--muted);line-height:1.6}
+
+.panel {
+  background:var(--panel);
+  border:1px solid var(--border);
+  border-radius:9px;
+  padding:22px;
+  margin:20px 0;
+}
+
+input[type=file] {
+  display:block;
+  margin:18px 0;
+  max-width:100%;
+}
+
+button {
+  background:var(--gold);
+  color:#17130c;
+  border:0;
+  border-radius:5px;
+  padding:13px 20px;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+button:disabled {
+  opacity:.5;
+  cursor:not-allowed;
+}
+
+pre {
+  background:var(--bg);
+  padding:16px;
+  border-radius:6px;
+  overflow:auto;
+  white-space:pre-wrap;
+  overflow-wrap:anywhere;
+  color:#a9d5b5;
+  font-size:12px;
+  line-height:1.6;
+}
+
+.stat {
+  display:inline-block;
+  background:#29251e;
+  border:1px solid #5c4c31;
+  padding:13px;
+  border-radius:6px;
+  margin:5px;
+}
+
+.stat strong {
+  display:block;
+  font-size:23px;
+  color:var(--gold);
+}
+
+.stat span {
+  color:var(--muted);
+  font-size:11px;
+}
+
+.warning {
+  border-left:3px solid var(--gold);
+  background:#29251e;
+  padding:13px;
+  font-size:12px;
+  color:#d4c5a6;
+  line-height:1.6;
+}
 </style>
 </head>
+
 <body>
+<main>
+
 <h1>IMBUE LAB</h1>
-<p>PoE 1 gem database importer</p>
+<p>Path of Exile 1 · Gem Database Importer</p>
 
-<section>
-<h2>1. Select RePoE data</h2>
-<p>Choose your existing gems.min.json file.</p>
-<input type="file" id="file" accept=".json,application/json">
-<br>
-<button id="process">Process gem database</button>
-</section>
+<div class="panel">
+  <h2>01 / Select RePoE data</h2>
+  <p>
+    Upload your original gems.min.json file.
+    The importer will extract and classify the records.
+  </p>
 
-<section>
-<h2>2. Import results</h2>
-<div id="status">Waiting for a JSON file.</div>
-<pre id="summary">No data loaded.</pre>
-<div id="downloads"></div>
-</section>
+  <input
+    type="file"
+    id="file"
+    accept=".json,application/json"
+  >
+
+  <button id="process">Process gem database</button>
+</div>
+
+<div class="panel">
+  <h2>02 / Import results</h2>
+  <div id="status">Waiting for source data.</div>
+  <div id="stats"></div>
+  <pre id="summary">No data processed.</pre>
+  <div id="downloads"></div>
+</div>
+
+<div class="panel">
+  <h2>03 / Filtering policy</h2>
+
+  <div class="warning">
+    Target game version: 3.30
+
+    <br><br>
+
+    Awakened supports: excluded.
+
+    <br>
+    Exceptional supports: excluded.
+
+    <br>
+    Greater supports: excluded.
+
+    <br><br>
+
+    Explicit exceptions:
+    Greater Multiple Projectiles and Greater Volley.
+
+    <br><br>
+
+    All original records are preserved in the source file.
+    Excluded records are retained in an audit export.
+  </div>
+</div>
+
+</main>
 
 <script>
-const status = document.getElementById("status");
-const summary = document.getElementById("summary");
-const downloads = document.getElementById("downloads");
+const $ = id => document.getElementById(id);
+
+const GAME_VERSION = "3.30";
+const SOURCE_VERSION = "3.30.0.9.2";
+
+const GREATER_EXCEPTIONS = [
+  "Greater Multiple Projectiles Support",
+  "Greater Volley Support",
+  "Greater Multiple Projectiles",
+  "Greater Volley"
+];
+
+function normaliseName(name) {
+  return String(name || "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]/g, "");
+}
 
 function getRecords(data) {
   if (Array.isArray(data)) return data;
+
   if (data && typeof data === "object") {
-    return Object.entries(data).map(([key, value]) => ({
+    return Object.entries(data).map(([key,value]) => ({
       ...value,
       id: value.id || key
     }));
   }
-  throw new Error("Unexpected JSON format.");
+
+  throw new Error("Unexpected RePoE JSON format.");
 }
 
+function getBaseItem(gem) {
+  return (
+    gem.static?.base_item ||
+    gem.base_item ||
+    {}
+  );
+}
 
-function cleanGem(gem) {
+function getDisplayName(gem) {
+  const item = getBaseItem(gem);
   const active = gem.active_skill || {};
   const support = gem.support_gem || {};
-  const item = gem.base_item || {};
+
+  return (
+    item.display_name ||
+    gem.display_name ||
+    active.display_name ||
+    support.display_name ||
+    support.support_name ||
+    gem.id ||
+    "Unknown gem"
+  );
+}
+
+function getCategory(gem) {
+  if (gem.is_support === true && gem.support_gem) {
+    return "support";
+  }
+
+  if (gem.is_support === false && gem.active_skill) {
+    return "skill";
+  }
+
+  return "other";
+}
+
+function isGreaterException(name) {
+  const normalized = normaliseName(name);
+
+  return GREATER_EXCEPTIONS.some(exception =>
+    normalized === normaliseName(exception)
+  );
+}
+
+function classifySupport(name) {
+  const normalized = normaliseName(name);
+
+  if (isGreaterException(name)) {
+    return {
+      eligible: true,
+      category: "normal_exception",
+      reason: "Explicitly permitted Greater support"
+    };
+  }
+
+  if (normalized.includes("awakened")) {
+    return {
+      eligible: false,
+      category: "awakened",
+      reason: "Awakened supports excluded by project policy"
+    };
+  }
+
+  if (normalized.includes("exceptional")) {
+    return {
+      eligible: false,
+      category: "exceptional",
+      reason: "Exceptional supports excluded by project policy"
+    };
+  }
+
+  if (normalized.includes("greater")) {
+    return {
+      eligible: false,
+      category: "greater",
+      reason: "Greater supports excluded by project policy"
+    };
+  }
+
+  return {
+    eligible: true,
+    category: "standard",
+    reason: "No excluded naming category detected"
+  };
+}
+
+function cleanGem(gem) {
+  const item = getBaseItem(gem);
+  const active = gem.active_skill || {};
+  const support = gem.support_gem || {};
+
+  const name = getDisplayName(gem);
+  const category = getCategory(gem);
 
   return {
     id: gem.id || "",
     gem_id: item.id || null,
-
-    name:
-      item.display_name ||
-      active.display_name ||
-      support.support_name ||
-      gem.display_name ||
-      gem.name ||
-      gem.id,
-
-    has_gem_item: !!gem.base_item,
+    name,
+    has_gem_item: !!item.id,
     is_support: gem.is_support === true,
-    release_state: item.release_state || null,
-    colour: gem.color || "",
+    category,
 
-    tags: gem.tags || [],
+    colour: gem.color || item.color || null,
 
-    active_skill: gem.active_skill ? {
+    tags:
+      gem.static?.tags ||
+      gem.tags ||
+      [],
+
+    release_state:
+      item.release_state ||
+      null,
+
+    active_skill: category === "skill" ? {
       description: active.description || "",
       types: active.types || [],
       minion_types: active.minion_types || [],
       weapon_restrictions: active.weapon_restrictions || [],
-      is_manually_casted: active.is_manually_casted ?? null,
-      is_skill_totem: active.is_skill_totem ?? null
+      is_manually_casted:
+        active.is_manually_casted ?? null,
+      is_skill_totem:
+        active.is_skill_totem ?? null
     } : null,
 
-    support_gem: gem.support_gem ? {
+    support_gem: category === "support" ? {
       allowed_types: support.allowed_types || [],
       excluded_types: support.excluded_types || [],
       added_types: support.added_types || [],
-      supports_gems_only: support.supports_gems_only ?? null,
+      supports_gems_only:
+        support.supports_gems_only ?? null,
       letter: support.letter || ""
     } : null
   };
 }
 
-
 function download(filename, data) {
   const blob = new Blob(
-    [JSON.stringify(data, null, 2)],
+    [JSON.stringify(data,null,2)],
     {type:"application/json"}
   );
+
   const url = URL.createObjectURL(blob);
   const link = document.createElement("a");
+
   link.href = url;
   link.download = filename;
+  document.body.appendChild(link);
   link.click();
-  URL.revokeObjectURL(url);
+  link.remove();
+
+  setTimeout(() => URL.revokeObjectURL(url),1000);
 }
 
-document.getElementById("process").addEventListener("click", async () => {
-  const file = document.getElementById("file").files[0];
+$("process").addEventListener("click", async () => {
+  const file = $("file").files[0];
 
   if (!file) {
-    status.textContent = "Please select gems.min.json first.";
+    $("status").textContent =
+      "Please select gems.min.json first.";
     return;
   }
 
+  $("process").disabled = true;
+
   try {
-    status.textContent = "Reading and processing...";
-    const data = JSON.parse(await file.text());
-    const records = getRecords(data);
-    const gems = records.map(cleanGem);
+    $("status").textContent = "Reading source data...";
 
-  const skills = gems.filter(g =>
-    g.has_gem_item &&
-    !g.is_support &&
-    g.active_skill
-  );
+    const source = JSON.parse(await file.text());
+    const records = getRecords(source);
 
-  const supports = gems.filter(g =>
-    g.has_gem_item &&
-    g.is_support &&
-    g.support_gem
-  );
+    const all = records.map(cleanGem);
 
-    const unknown = gems.filter(g =>
-      !g.active_skill && !g.support_gem
+    // Only records with an actual base item
+    // are considered for the item database.
+    const itemRecords = all.filter(g =>
+      g.has_gem_item
+    );
+
+    const skills = itemRecords.filter(g =>
+      g.category === "skill"
+    );
+
+    const allSupports = itemRecords.filter(g =>
+      g.category === "support"
+    );
+
+    const eligibleSupports = [];
+    const excludedSupports = [];
+
+    for (const support of allSupports) {
+      const classification =
+        classifySupport(support.name);
+
+      const record = {
+        ...support,
+        eligibility: classification
+      };
+
+      if (classification.eligible) {
+        eligibleSupports.push(record);
+      } else {
+        excludedSupports.push(record);
+      }
+    }
+
+    const unknown = all.filter(g =>
+      g.category === "other"
     );
 
     const metadata = {
       game: "Path of Exile 1",
+      game_version: GAME_VERSION,
+      source_version: SOURCE_VERSION,
       source: "RePoE",
       source_file: file.name,
       imported_at: new Date().toISOString(),
-      total_records: gems.length,
+
+      raw_record_count: records.length,
+      item_record_count: itemRecords.length,
+
       skill_count: skills.length,
-      support_count: supports.length,
-      other_count: unknown.length,
+      support_count: eligibleSupports.length,
+      excluded_support_count: excludedSupports.length,
+      unknown_record_count: unknown.length,
 
-      skill_base_items: skills.filter(g => g.gem_id).length,
-      support_base_items: supports.filter(g => g.gem_id).length,
+      filtering_policy: {
+        awakened: "excluded",
+        exceptional: "excluded",
+        greater: "excluded",
+        greater_multiple_projectiles: "included",
+        greater_volley: "included"
+      },
 
-      missing_skill_ids: skills.filter(g => !g.gem_id).length,
-      missing_support_ids: supports.filter(g => !g.gem_id).length
-      compatibility_status: "Not yet verified",
-      probability_status: "Not yet verified"
+      compatibility_status: "Not calculated",
+      probability_status: "Not verified",
+
+      warnings: [
+        "RePoE gem effects are not necessarily distinct gem items.",
+        "Naming-based exclusions require manual verification.",
+        "Gem base item presence does not prove imbue eligibility.",
+        "Hybrid and drop-restricted support rules require validation.",
+        "All probability weights remain unverified."
+      ]
     };
 
-    download("skill-gems.json", skills);
-    download("support-gems.json", supports);
-    download("import-metadata.json", metadata);
+    const outputFiles = [
+      ["skill-gems.json",skills],
+      ["support-gems.json",eligibleSupports],
+      ["excluded-supports.json",excludedSupports],
+      ["import-metadata.json",metadata]
+    ];
 
-    status.textContent = "Import complete! Three files downloaded.";
+    $("status").textContent =
+      "Import complete! Four files generated.";
 
-    summary.textContent =
-      "Total records: " + gems.length +
-      "\nActive skill gems: " + skills.length +
-      "\nSupport gems: " + supports.length +
-      "\nOther records: " + unknown.length +
-      "\n\nSource: " + file.name +
-      "\n\nCompatibility has NOT been calculated yet.";
+    $("stats").innerHTML = `
+      <div class="stat">
+        <strong>${records.length}</strong>
+        <span>Raw records</span>
+      </div>
+      <div class="stat">
+        <strong>${skills.length}</strong>
+        <span>Skill gems</span>
+      </div>
+      <div class="stat">
+        <strong>${eligibleSupports.length}</strong>
+        <span>Included supports</span>
+      </div>
+      <div class="stat">
+        <strong>${excludedSupports.length}</strong>
+        <span>Excluded supports</span>
+      </div>
+      <div class="stat">
+        <strong>${unknown.length}</strong>
+        <span>Other records</span>
+      </div>
+    `;
+
+    $("summary").textContent =
+      JSON.stringify(metadata,null,2);
+
+    $("downloads").innerHTML = "";
+
+    outputFiles.forEach(([filename,data]) => {
+      const button = document.createElement("button");
+      button.textContent = "Download " + filename;
+      button.style.margin = "8px";
+      button.addEventListener("click",() =>
+        download(filename,data)
+      );
+      $("downloads").appendChild(button);
+    });
+
   } catch (error) {
-    status.textContent = "Import failed.";
-    summary.textContent = error.message;
+    $("status").textContent = "Import failed.";
+    $("summary").textContent = error.stack || error.message;
+  } finally {
+    $("process").disabled = false;
   }
 });
 </script>
