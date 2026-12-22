@@ -1,0 +1,827 @@
+[
+  {
+    "id": "FireballAltX",
+    "transfigured_name": "Fireball of Radiation",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "LeapSlamAltX",
+    "transfigured_name": "Leap Slam of Groundbreaking",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "ChargedDashAltX",
+    "transfigured_name": "Charged Dash of Projection",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "BladeFlurryAltX",
+    "transfigured_name": "Blade Flurry of Incision",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "SweepAltX",
+    "transfigured_name": "Holy Sweep of Hammerfalls",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "GroundSlamAltX",
+    "transfigured_name": "Ground Slam of Earthshaking",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "CleaveAltX",
+    "transfigured_name": "Cleave of Rage",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "DoubleStrikeAltX",
+    "transfigured_name": "Double Strike of Impaling",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "DoubleStrikeAltY",
+    "transfigured_name": "Double Strike of Momentum",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "LacerateAltX",
+    "transfigured_name": "Lacerate of Butchering",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "LacerateAltY",
+    "transfigured_name": "Lacerate of Haemorrhage",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "ElementalHitAltX",
+    "transfigured_name": "Elemental Hit of the Spectrum",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "DualStrikeAltX",
+    "transfigured_name": "Dual Strike of Ambidexterity",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "FrenzyAltX",
+    "transfigured_name": "Frenzy of Onslaught",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "DetonateDeadAltX",
+    "transfigured_name": "Detonate Dead of Scavenging",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "SplitArrowAltX",
+    "transfigured_name": "Split Arrow of Splitting",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "ColdSnapAltX",
+    "transfigured_name": "Cold Snap of Power",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "RaiseZombieAltX",
+    "transfigured_name": "Raise Zombie of Slamming",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "RaiseZombieAltY",
+    "transfigured_name": "Raise Zombie of Falling",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "CausticArrowAltX",
+    "transfigured_name": "Caustic Arrow of Poison",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "RighteousFireAltX",
+    "transfigured_name": "Righteous Fire of Arcane Devotion",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "FlickerStrikeAltX",
+    "transfigured_name": "Flicker Strike of Power",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "RaiseSpectreAltX",
+    "transfigured_name": "Raise Spectre of Transience",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "InfernalBlowAltX",
+    "transfigured_name": "Infernal Blow of Immolation",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "GlacialHammerAltX",
+    "transfigured_name": "Glacial Hammer of Shattering",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "FrostWallAltX",
+    "transfigured_name": "Frost Wall of Encroachment",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "ShockNovaAltX",
+    "transfigured_name": "Shock Nova of Procession",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "ViperStrikeAltX",
+    "transfigured_name": "Viper Strike of the Mamba",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "SummonSkeletonsAltX",
+    "transfigured_name": "Summon Skeletons of Archers",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "SummonSkeletonsAltY",
+    "transfigured_name": "Summon Skeletons of Mages",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "HeavyStrikeAltY",
+    "transfigured_name": "Heavy Strike of Trarthus",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "DominatingBlowAltX",
+    "transfigured_name": "Dominating Blow of Inspiring",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "RainOfArrowsAltX",
+    "transfigured_name": "Rain of Arrows of Artillery",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "RainOfArrowsAltY",
+    "transfigured_name": "Rain of Arrows of Saturation",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "FirestormAltX",
+    "transfigured_name": "Firestorm of Meteors",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "FirestormAltY",
+    "transfigured_name": "Firestorm of Pelting",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "LightningStrikeAltX",
+    "transfigured_name": "Lightning Strike of Arcing",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "PunctureAltX",
+    "transfigured_name": "Puncture of Shanking",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "LightningArrowAltX",
+    "transfigured_name": "Lightning Arrow of Electrocution",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "BurningArrowAltX",
+    "transfigured_name": "Burning Arrow of Vigour",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "EtherealKnivesAltX",
+    "transfigured_name": "Ethereal Knives of Lingering Blades",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "EtherealKnivesAltY",
+    "transfigured_name": "Ethereal Knives of the Massacre",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "IceShotAltX",
+    "transfigured_name": "Ice Shot of Penetration",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "IncinerateAltX",
+    "transfigured_name": "Incinerate of Expanse",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "IncinerateAltY",
+    "transfigured_name": "Incinerate of Venting",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "CycloneAltX",
+    "transfigured_name": "Cyclone of Tumult",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "SearingBondAltX",
+    "transfigured_name": "Searing Bond of Detonation",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "ReaveAltX",
+    "transfigured_name": "Reave of Refraction",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "AnimateGuardianAltX",
+    "transfigured_name": "Animate Guardian of Smiting",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "SpectralShieldThrowAltX",
+    "transfigured_name": "Spectral Shield Throw of Shattering",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "SpectralShieldThrowAltY",
+    "transfigured_name": "Spectral Shield Throw of Trarthus",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "SpectralThrowAltX",
+    "transfigured_name": "Spectral Throw of Materialising",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "SpectralThrowAltY",
+    "transfigured_name": "Spectral Throw of Trarthus",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "AnimateWeaponAltX",
+    "transfigured_name": "Animate Weapon of Self Reflection",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "AnimateWeaponAltY",
+    "transfigured_name": "Animate Weapon of Ranged Arms",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "BarrageAltX",
+    "transfigured_name": "Barrage of Volley Fire",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "SummonRagingSpiritAltX",
+    "transfigured_name": "Summon Raging Spirit of Enormity",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "GlacialCascadeAltX",
+    "transfigured_name": "Glacial Cascade of the Fissure",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "MoltenStrikeAltX",
+    "transfigured_name": "Molten Strike of the Zenith",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "PyroclastMineAltX",
+    "transfigured_name": "Pyroclast Mine of Sabotage",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "TornadoShotAltX",
+    "transfigured_name": "Tornado Shot of Cloudburst",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "LightningTendrilsAltX",
+    "transfigured_name": "Lightning Tendrils of Eccentricity",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "LightningTendrilsAltY",
+    "transfigured_name": "Lightning Tendrils of Escalation",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "KineticBlastAltX",
+    "transfigured_name": "Kinetic Blast of Clustering",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "BlinkArrowAltX",
+    "transfigured_name": "Blink Arrow of Bombarding Clones",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "BlinkArrowAltY",
+    "transfigured_name": "Blink Arrow of Prismatic Clones",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "MirrorArrowAltX",
+    "transfigured_name": "Mirror Arrow of Bombarding Clones",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "MirrorArrowAltY",
+    "transfigured_name": "Mirror Arrow of Prismatic Clones",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "StaticStrikeAltX",
+    "transfigured_name": "Static Strike of Gathering Lightning",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "SummonChaosGolemAltX",
+    "transfigured_name": "Summon Chaos Golem of Hordes",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "SummonChaosGolemAltY",
+    "transfigured_name": "Summon Chaos Golem of the Maelström",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "SummonIceGolemAltX",
+    "transfigured_name": "Summon Ice Golem of Hordes",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "SummonIceGolemAltY",
+    "transfigured_name": "Summon Ice Golem of Shattering",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "SummonFlameGolemAltX",
+    "transfigured_name": "Summon Flame Golem of Hordes",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "SummonFlameGolemAltY",
+    "transfigured_name": "Summon Flame Golem of the Meteor",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "SummonLightningGolemAltX",
+    "transfigured_name": "Summon Lightning Golem of Hordes",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "IceCrashAltX",
+    "transfigured_name": "Ice Crash of Cadence",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "FlameDashAltY",
+    "transfigured_name": "Flame Dash of Return",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "FrostBladesAltX",
+    "transfigured_name": "Frost Blades of Katabasis",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "WildStrikeAltX",
+    "transfigured_name": "Wild Strike of Extremes",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "IceTrapAltX",
+    "transfigured_name": "Ice Trap of Hollowness",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "BlastRainAltX",
+    "transfigured_name": "Blast Rain of Trarthus",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "GalvanicArrowAltX",
+    "transfigured_name": "Galvanic Arrow of Energy",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "GalvanicArrowAltY",
+    "transfigured_name": "Galvanic Arrow of Surging",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "FrostBombAltX",
+    "transfigured_name": "Frost Bomb of Instability",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "FrostBombAltY",
+    "transfigured_name": "Frost Bomb of Forthcoming",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "SiegeBallistaAltX",
+    "transfigured_name": "Siege Ballista of Splintering",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "SiegeBallistaAltY",
+    "transfigured_name": "Siege Ballista of Trarthus",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "OrbOfStormsAltX",
+    "transfigured_name": "Orb of Storms of Squalls",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "SummonStoneGolemAltX",
+    "transfigured_name": "Summon Stone Golem of Hordes",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "SummonStoneGolemAltY",
+    "transfigured_name": "Summon Stone Golem of Safeguarding",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "EarthquakeAltX",
+    "transfigured_name": "Earthquake of Amplification",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "ContagionAltX",
+    "transfigured_name": "Contagion of Subsiding",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "ContagionAltY",
+    "transfigured_name": "Contagion of Transference",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "BlightAltX",
+    "transfigured_name": "Blight of Contagion",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "BlightAltY",
+    "transfigured_name": "Blight of Atrophy",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "SunderAltX",
+    "transfigured_name": "Sunder of Earthbreaking",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "SunderAltY",
+    "transfigured_name": "Sunder of Trarthus",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "VortexAltX",
+    "transfigured_name": "Vortex of Projection",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "DarkPactAltX",
+    "transfigured_name": "Dark Bargain of Trarthus",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "ScorchingRayAltX",
+    "transfigured_name": "Scorching Ray of Immolation",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "CremationAltX",
+    "transfigured_name": "Cremation of Exhuming",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "BodyswapAltX",
+    "transfigured_name": "Bodyswap of Sacrifice",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "TectonicSlamAltX",
+    "transfigured_name": "Tectonic Slam of Cataclysm",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "SiphoningTrapAltX",
+    "transfigured_name": "Siphoning Trap of Pain",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "FlamethrowerTrapAltX",
+    "transfigured_name": "Flamethrower Trap of Stability",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "LightningSpireTrapAltX",
+    "transfigured_name": "Lightning Spire Trap of Zapping",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "SeismicTrapAltX",
+    "transfigured_name": "Seismic Trap of Swells",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "ConsecratedPathAltX",
+    "transfigured_name": "Consecrated Path of Endurance",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "SmiteAltX",
+    "transfigured_name": "Smite of Divine Judgement",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "ScourgeArrowAltX",
+    "transfigured_name": "Scourge Arrow of Menace",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "ToxicRainAltX",
+    "transfigured_name": "Toxic Rain of Sporeburst",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "ToxicRainAltY",
+    "transfigured_name": "Toxic Rain of Withering",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "SummonHolyRelicAltX",
+    "transfigured_name": "Summon Holy Relic of Conviction",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "LancingSteelAltX",
+    "transfigured_name": "Lancing Steel of Spraying",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "ShatteringSteelAltX",
+    "transfigured_name": "Shattering Steel of Ammunition",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "ArmageddonBrandAltX",
+    "transfigured_name": "Armageddon Brand of Volatility",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "ArmageddonBrandAltY",
+    "transfigured_name": "Armageddon Brand of Recall",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "PurifyingFlameAltX",
+    "transfigured_name": "Purifying Flame of Revelations",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "BaneAltX",
+    "transfigured_name": "Bane of Condemnation",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "WaveOfConvictionAltY",
+    "transfigured_name": "Wave of Conviction of Trarthus",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "DivineIreAltX",
+    "transfigured_name": "Divine Ire of Holy Lightning",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "BladestormAltX",
+    "transfigured_name": "Bladestorm of Uncertainty",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "PerforateAltX",
+    "transfigured_name": "Perforate of Duality",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "PerforateAltY",
+    "transfigured_name": "Perforate of Bloodshed",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "ChainHookAltX",
+    "transfigured_name": "Chain Hook of Angling",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "ChainHookAltY",
+    "transfigured_name": "Chain Hook of Trarthus",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "FrostblinkAltX",
+    "transfigured_name": "Frostblink of Wintry Blast",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "SummonCarrionGolemAltX",
+    "transfigured_name": "Summon Carrion Golem of Hordes",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "SummonCarrionGolemAltY",
+    "transfigured_name": "Summon Carrion Golem of Scavenging",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "ShrapnelBallistaAltX",
+    "transfigured_name": "Shrapnel Ballista of Steel",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "ArtilleryBallistaAltX",
+    "transfigured_name": "Artillery Ballista of Cross Strafe",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "ArtilleryBallistaAltY",
+    "transfigured_name": "Artillery Ballista of Focus Fire",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "StormbindAltX",
+    "transfigured_name": "Stormbind of Teleportation",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "KineticBoltAltX",
+    "transfigured_name": "Kinetic Bolt of Fragmentation",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "BladeBlastAltY",
+    "transfigured_name": "Blade Blast of Dagger Detonation",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "PenanceBrandAltX",
+    "transfigured_name": "Penance Brand of Dissipation",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "PenanceBrandAltY",
+    "transfigured_name": "Penance Brand of Conduction",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "EarthshatterAltX",
+    "transfigured_name": "Earthshatter of Fragility",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "EarthshatterAltY",
+    "transfigured_name": "Earthshatter of Prominence",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "VoidSphereAltX",
+    "transfigured_name": "Void Sphere of Rending",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "CracklingLanceAltX",
+    "transfigured_name": "Crackling Lance of Branching",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "CracklingLanceAltY",
+    "transfigured_name": "Crackling Lance of Disintegration",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "SplittingSteelAltX",
+    "transfigured_name": "Splitting Steel of Ammunition",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "RageVortexAltX",
+    "transfigured_name": "Rage Vortex of Berserking",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "SpectralHelixAltY",
+    "transfigured_name": "Spectral Helix of Trarthus",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "AbsolutionAltX",
+    "transfigured_name": "Absolution of Inspiring",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "BladeTrapAltX",
+    "transfigured_name": "Blade Trap of Greatswords",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "BladeTrapAltY",
+    "transfigured_name": "Blade Trap of Laceration",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "StormRainAltX",
+    "transfigured_name": "Storm Rain of the Conduit",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "StormRainAltY",
+    "transfigured_name": "Storm Rain of the Fence",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "ShieldCrushAltX",
+    "transfigured_name": "Shield Crush of the Chieftain",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "SummonReaperAltX",
+    "transfigured_name": "Summon Reaper of Revenants",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "SummonReaperAltY",
+    "transfigured_name": "Summon Reaper of Eviscerating",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "BoneshatterAltX",
+    "transfigured_name": "Boneshatter of Complex Trauma",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "BoneshatterAltY",
+    "transfigured_name": "Boneshatter of Carnage",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "ExplosiveConcoctionAltX",
+    "transfigured_name": "Explosive Concoction of Destruction",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "PoisonousConcoctionAltX",
+    "transfigured_name": "Poisonous Concoction of Bouncing",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "GalvanicFieldAltX",
+    "transfigured_name": "Galvanic Field of Intensity",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "VolcanicFissureAltX",
+    "transfigured_name": "Volcanic Fissure of Snaking",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "FrozenLegionAltX",
+    "transfigured_name": "Frozen Legion of Rallying",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "KineticRainAltX",
+    "transfigured_name": "Kinetic Rain of Impact",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "KineticFusilladeAltX",
+    "transfigured_name": "Kinetic Fusillade of Detonation",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "HolyHammersAltX",
+    "transfigured_name": "Holy Hammers of Spirals",
+    "reason": "Damage effectiveness missing"
+  },
+  {
+    "id": "DivineBlastAltX",
+    "transfigured_name": "Divine Blast of Radiance",
+    "reason": "Damage effectiveness missing"
+  }
+]

@@ -9,7 +9,7 @@
     "variant": "X",
     "colour": "r",
     "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "critical_strike_chance": 600,
     "active_skill_id": "absolution_alt_x",
     "description": "Damages enemies in an area, applying a debuff for a short duration. If a non-unique enemy dies while affected by the debuff, the corpse will be consumed to summon a Sentinel of Absolution for a secondary duration, or to refresh the duration and life of an existing one instead if you have the maximum number of them.",
     "skill_types": [
@@ -142,8 +142,8 @@
     "discriminator": "alt_x",
     "variant": "X",
     "colour": "b",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": 130,
+    "critical_strike_chance": 600,
     "active_skill_id": "arc_alt_x",
     "description": "An arc of lightning reaches from the caster to a targeted enemy and splits to simultaneously hit several other enemies.",
     "skill_types": [
@@ -162,8 +162,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -175,8 +175,8 @@
     "discriminator": "alt_y",
     "variant": "Y",
     "colour": "b",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": -40,
+    "critical_strike_chance": 600,
     "active_skill_id": "arc_alt_y",
     "description": "An arc of lightning reaches from the caster to a targeted enemy and chains to other enemies. Each time the arc chains, it will also chain a secondary arc to another enemy, but this secondary arc cannot chain further.",
     "skill_types": [
@@ -195,8 +195,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -209,7 +209,7 @@
     "variant": "X",
     "colour": "b",
     "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "critical_strike_chance": 750,
     "active_skill_id": "armageddon_brand_alt_x",
     "description": "Creates a magical brand which can attach to a nearby enemy. It activates once, causing a fiery meteor to fall from the sky, then is destroyed.",
     "skill_types": [
@@ -244,7 +244,7 @@
     "variant": "Y",
     "colour": "b",
     "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "critical_strike_chance": 500,
     "active_skill_id": "armageddon_brand_alt_y",
     "description": "Creates a magical brand which can attach to a nearby enemy. It periodically activates while attached, causing a fiery meteor to fall from the sky. The brand will detach if the enemy dies.",
     "skill_types": [
@@ -346,8 +346,8 @@
     "discriminator": "alt_x",
     "variant": "X",
     "colour": "b",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": -50,
+    "critical_strike_chance": 500,
     "active_skill_id": "ball_lightning_alt_x",
     "description": "Fires a single projectile which moves in a spiral while damaging each enemy in an area around it repeatedly with bolts of lightning.",
     "skill_types": [
@@ -371,8 +371,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -384,8 +384,8 @@
     "discriminator": "alt_y",
     "variant": "Y",
     "colour": "b",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": -10,
+    "critical_strike_chance": 500,
     "active_skill_id": "ball_lightning_alt_y",
     "description": "Creates a ball of lightning at a location that damages each enemy in an area around it repeatedly with bolts of lightning. Cannot be supported by Spell Echo or used by Totems.",
     "skill_types": [
@@ -404,8 +404,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -484,8 +484,8 @@
     "discriminator": "alt_x",
     "variant": "X",
     "colour": "g",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": 50,
+    "critical_strike_chance": 600,
     "active_skill_id": "bear_trap_alt_x",
     "description": "Throws a trap that damages and impales a single enemy, and immobilises them for a duration based on how much damage was dealt. Modifiers to spell damage do not affect this skill's damage.",
     "skill_types": [
@@ -501,8 +501,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -514,8 +514,8 @@
     "discriminator": "alt_x",
     "variant": "X",
     "colour": "g",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": 150,
+    "critical_strike_chance": 1000,
     "active_skill_id": "blade_blast_alt_x",
     "description": "Deals spell damage in an area around you. If you have Blade Vortex blades orbiting you, it will detonate each of them in turn, dealing damage again in an area around you for each one.",
     "skill_types": [
@@ -536,8 +536,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -550,7 +550,7 @@
     "variant": "Y",
     "colour": "g",
     "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "critical_strike_chance": 1000,
     "active_skill_id": "blade_blast_alt_y",
     "description": "Deals spell damage in an area around you. Your equipped daggers add to this damage.",
     "skill_types": [
@@ -672,8 +672,8 @@
     "discriminator": "alt_x",
     "variant": "X",
     "colour": "g",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": 270,
+    "critical_strike_chance": 1000,
     "active_skill_id": "blade_vortex_alt_x",
     "description": "This spell creates a swarm of ethereal blades which briefly orbit in an area around you, dealing damage every 0.6 seconds to all enemies in their radius.",
     "skill_types": [
@@ -693,8 +693,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -706,8 +706,8 @@
     "discriminator": "alt_x",
     "variant": "X",
     "colour": "g",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": 20,
+    "critical_strike_chance": 1000,
     "active_skill_id": "bladefall_alt_x",
     "description": "Ethereal weapons rain from the sky, dealing damage to enemies in a sequence of volleys, each wider and more damaging than the last. Enemies can be hit multiple times where these overlap.",
     "skill_types": [
@@ -728,8 +728,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -741,8 +741,8 @@
     "discriminator": "alt_y",
     "variant": "Y",
     "colour": "g",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": 70,
+    "critical_strike_chance": 2500,
     "active_skill_id": "bladefall_alt_y",
     "description": "Ethereal weapons rain from the sky, dealing damage to enemies in a sequence of volleys. Enemies can be hit multiple times where these overlap.",
     "skill_types": [
@@ -763,8 +763,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -984,7 +984,7 @@
     "variant": "X",
     "colour": "b",
     "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "critical_strike_chance": 600,
     "active_skill_id": "bodyswap_alt_x",
     "description": "Violently destroys your body and recreates it at the location of a targeted enemy or damageable minion, dealing spell damage in an area at both locations. If there is no specific target, it will prioritise minions over enemies. If targeting a minion, the minion will also be destroyed in an explosion which deals damage around it that is not affected by modifiers to spell damage, and cannot be reflected. This spell cannot be repeated.",
     "skill_types": [
@@ -1260,7 +1260,7 @@
     "variant": "X",
     "colour": "b",
     "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "critical_strike_chance": 1000,
     "active_skill_id": "cold_snap_alt_x",
     "description": "Creates a sudden burst of cold in a targeted area, damaging enemies. The cooldown can be bypassed by expending a Power Charge.",
     "skill_types": [
@@ -1404,7 +1404,7 @@
     "variant": "X",
     "colour": "b",
     "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "critical_strike_chance": 600,
     "active_skill_id": "crackling_lance_alt_x",
     "description": "Release a beam which deals lightning damage to enemies in a long area in front of you, and has several smaller beams branch off from it at an angle, hitting more enemies to the sides.",
     "skill_types": [
@@ -1438,7 +1438,7 @@
     "variant": "Y",
     "colour": "b",
     "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "critical_strike_chance": 600,
     "active_skill_id": "crackling_lance_alt_y",
     "description": "Release a concentrated beam which deals lightning damage to enemies in a long area in front of you.",
     "skill_types": [
@@ -1471,8 +1471,8 @@
     "discriminator": "alt_x",
     "variant": "X",
     "colour": "b",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": -35,
+    "critical_strike_chance": 750,
     "active_skill_id": "creeping_frost_alt_x",
     "description": "Fire a single icy projectile that bursts on impact or when reaching the targeted area, dealing area damage and creating a chilling area that deals cold damage over time. This area will creep rapidly across the ground towards nearby enemies until its duration expires.",
     "skill_types": [
@@ -1497,8 +1497,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -1511,7 +1511,7 @@
     "variant": "X",
     "colour": "g",
     "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "critical_strike_chance": 500,
     "active_skill_id": "cremation_alt_x",
     "description": "A targeted corpse explodes, dealing area damage and turning into a volcanic geyser, which will repeatedly unleash projectiles sequentially over the surrounding area and detonate nearby corpses for a duration. Corpse explosions are not affected by modifiers to spell damage, and cannot be reflected.",
     "skill_types": [
@@ -1549,8 +1549,8 @@
     "discriminator": "alt_y",
     "variant": "Y",
     "colour": "g",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": -30,
+    "critical_strike_chance": 500,
     "active_skill_id": "cremation_alt_y",
     "description": "Creates a volcanic geyser at a location, which will repeatedly unleash projectiles sequentially over the surrounding area for a duration.",
     "skill_types": [
@@ -1575,8 +1575,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -1617,7 +1617,7 @@
     "variant": "X",
     "colour": "b",
     "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "critical_strike_chance": 1000,
     "active_skill_id": "dark_pact_alt_x",
     "description": "This spell deals chaos damage in an area around you. Casting this spell will cause you to gain Ruin. If this spell inflicts your seventh Ruin, it will [Sacrifice] a large portion of your life to deal extra chaos damage based on the amount [Sacrifice|Sacrificed], and remove all Ruin from you.",
     "skill_types": [
@@ -1652,7 +1652,7 @@
     "variant": "X",
     "colour": "g",
     "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "critical_strike_chance": 600,
     "active_skill_id": "detonate_dead_alt_x",
     "description": "Targets a corpse, causing it to explode, dealing fire damage. The explosion is not affected by modifiers to spell damage and cannot be reflected. Cannot target corpses that have been created by skills.",
     "skill_types": [
@@ -1687,8 +1687,8 @@
     "discriminator": "alt_y",
     "variant": "Y",
     "colour": "g",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": -35,
+    "critical_strike_chance": 600,
     "active_skill_id": "detonate_dead_alt_y",
     "description": "Targets a corpse, and deals spell damage to enemies around the corpse, as well as causing the corpse to explode, dealing fire damage. The explosion is not affected by modifiers to spell damage and cannot be reflected. This will continue to target other corpses in the area, with a shorter delay between each one, until it runs out of corpses or has destroyed 8 corpses. Cannot be supported by Spell Cascade.",
     "skill_types": [
@@ -1709,8 +1709,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -1722,8 +1722,8 @@
     "discriminator": "alt_x",
     "variant": "X",
     "colour": "b",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": 110,
+    "critical_strike_chance": 700,
     "active_skill_id": "discharge_alt_x",
     "description": "Discharge all the character's charges to deal elemental damage to all nearby monsters.",
     "skill_types": [
@@ -1743,8 +1743,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -1786,7 +1786,7 @@
     "variant": "X",
     "colour": "b",
     "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "critical_strike_chance": 600,
     "active_skill_id": "divine_ire_alt_x",
     "description": "Channelling draws in energy around you to repeatedly build up stages, damaging a number of nearby enemies when you do so. Release to unleash this energy in a powerful burst around you. Maximum of 10 Stages.",
     "skill_types": [
@@ -1816,8 +1816,8 @@
     "discriminator": "alt_y",
     "variant": "Y",
     "colour": "b",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": 40,
+    "critical_strike_chance": 600,
     "active_skill_id": "divine_ire_alt_y",
     "description": "Channelling draws in energy around you to repeatedly build up stages. Release to unleash this energy in a beam in front of you. Modifiers to area of effect do not affect this skill. Maximum of 10 Stages.",
     "skill_types": [
@@ -1834,8 +1834,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -2092,8 +2092,8 @@
     "discriminator": "alt_x",
     "variant": "X",
     "colour": "b",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": 60,
+    "critical_strike_chance": 500,
     "active_skill_id": "essence_drain_alt_x",
     "description": "Fires a projectile that applies a damage over time debuff when it hits. You lose Life and Energy Shield equal to a portion of the debuff damage. The debuff is spread by Contagion.",
     "skill_types": [
@@ -2117,8 +2117,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -2130,8 +2130,8 @@
     "discriminator": "alt_y",
     "variant": "Y",
     "colour": "b",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": 230,
+    "critical_strike_chance": 500,
     "active_skill_id": "essence_drain_alt_y",
     "description": "Fires a piercing projectile that applies a damage over time debuff when it hits. You are healed for a portion of the debuff damage.",
     "skill_types": [
@@ -2155,8 +2155,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -2169,7 +2169,7 @@
     "variant": "X",
     "colour": "g",
     "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "critical_strike_chance": 1000,
     "active_skill_id": "ethereal_knives_alt_x",
     "description": "Fires an arc of knives down into the ground in front of the caster which deal physical damage.\nCannot be supported by Volley.",
     "skill_types": [
@@ -2205,7 +2205,7 @@
     "variant": "Y",
     "colour": "g",
     "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "critical_strike_chance": 1000,
     "active_skill_id": "ethereal_knives_alt_y",
     "description": "Fires a circle of knives outwards around the caster which deal physical damage.",
     "skill_types": [
@@ -2272,8 +2272,8 @@
     "discriminator": "alt_x",
     "variant": "X",
     "colour": "g",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": 40,
+    "critical_strike_chance": 600,
     "active_skill_id": "explosive_trap_alt_x",
     "description": "Throws a trap that creates an explosion when triggered, dealing spell damage in an area around it. A number of smaller explosions occur within a secondary area around the trap in quick succession after the first.",
     "skill_types": [
@@ -2290,8 +2290,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -2303,8 +2303,8 @@
     "discriminator": "alt_y",
     "variant": "Y",
     "colour": "g",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": 230,
+    "critical_strike_chance": 600,
     "active_skill_id": "explosive_trap_alt_y",
     "description": "Throws a trap that creates a large explosion when triggered, dealing spell damage in an area around it.",
     "skill_types": [
@@ -2320,8 +2320,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -2333,8 +2333,8 @@
     "discriminator": "alt_x",
     "variant": "X",
     "colour": "r",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": -40,
+    "critical_strike_chance": 600,
     "active_skill_id": "exsanguinate_alt_x",
     "description": "Releases a tendril of blood from your character, which will target an enemy in front of you, then chain to other enemies. The tendril deals physical damage and inflicts a physical damage over time debuff to enemies, which can stack up to 3 times.",
     "skill_types": [
@@ -2355,8 +2355,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -2368,8 +2368,8 @@
     "discriminator": "alt_x",
     "variant": "X",
     "colour": "b",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": -20,
+    "critical_strike_chance": 750,
     "active_skill_id": "eye_of_winter_alt_x",
     "description": "Fires a single eye projectile which cannot damage enemies. When the eye dissipates or collides with terrain, it releases a fast spiral of shards. The shards will deal cold damage to enemies they impact.",
     "skill_types": [
@@ -2391,8 +2391,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -2404,8 +2404,8 @@
     "discriminator": "alt_y",
     "variant": "Y",
     "colour": "b",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": 20,
+    "critical_strike_chance": 750,
     "active_skill_id": "eye_of_winter_alt_y",
     "description": "Fires a single eye projectile which releases a number shard projectiles in a spiral before dissipating. The shards will damage enemies they impact, dealing cold damage. The eye cannot damage enemies.",
     "skill_types": [
@@ -2427,8 +2427,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -2440,8 +2440,8 @@
     "discriminator": "alt_x",
     "variant": "X",
     "colour": "g",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": 160,
+    "critical_strike_chance": 600,
     "active_skill_id": "fire_trap_alt_x",
     "description": "Throws a trap that explodes when triggered, dealing fire damage to surrounding enemies.",
     "skill_types": [
@@ -2460,8 +2460,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -2512,7 +2512,7 @@
     "variant": "X",
     "colour": "b",
     "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "critical_strike_chance": 600,
     "active_skill_id": "firestorm_alt_x",
     "description": "A large flaming bolt falls towards the targeted area. The bolt explodes when landing, dealing damage to nearby enemies.",
     "skill_types": [
@@ -2547,7 +2547,7 @@
     "variant": "Y",
     "colour": "b",
     "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "critical_strike_chance": 600,
     "active_skill_id": "firestorm_alt_y",
     "description": "Flaming bolts rain down over the targeted area. They explode when landing, dealing damage to nearby enemies.",
     "skill_types": [
@@ -2583,7 +2583,7 @@
     "variant": "Y",
     "colour": "b",
     "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "critical_strike_chance": 500,
     "active_skill_id": "flame_dash_alt_y",
     "description": "Teleport to a location, damaging enemies and leaving a trail of burning ground, then repeat the teleport in the other direction. Cannot be triggered, or used by a totem, trap or mine. Cannot be supported by Unleash.",
     "skill_types": [
@@ -2612,8 +2612,8 @@
     "discriminator": "alt_x",
     "variant": "X",
     "colour": "b",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": 310,
+    "critical_strike_chance": 500,
     "active_skill_id": "flame_surge_alt_x",
     "description": "Strikes enemies in front of you with a surge of flame. If this ignites an enemy a large area of burning ground will be created under them. Your damage modifiers don't apply to this burning ground.",
     "skill_types": [
@@ -2634,8 +2634,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -2647,8 +2647,8 @@
     "discriminator": "alt_x",
     "variant": "X",
     "colour": "b",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": 40,
+    "critical_strike_chance": 500,
     "active_skill_id": "flameblast_alt_x",
     "description": "Channels to build up an explosion, which is released when you stop using the skill or automatically at maximum stages. The longer you channel, the larger the area of effect and damage of the explosion.",
     "skill_types": [
@@ -2665,8 +2665,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -2678,8 +2678,8 @@
     "discriminator": "alt_y",
     "variant": "Y",
     "colour": "b",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": -60,
+    "critical_strike_chance": 500,
     "active_skill_id": "flameblast_alt_y",
     "description": "Channels to concentrate an explosion, which is released when you stop using the skill. The longer you channel, the larger the damage of the explosion, but the smaller the area.",
     "skill_types": [
@@ -2696,8 +2696,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -2710,7 +2710,7 @@
     "variant": "X",
     "colour": "g",
     "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "critical_strike_chance": 500,
     "active_skill_id": "flamethrower_trap_alt_x",
     "description": "Throws a trap that releases a number of flames in different directions around it when triggered. The flames last for a duration repeatedly dealing damage.",
     "skill_types": [
@@ -2771,8 +2771,8 @@
     "discriminator": "alt_x",
     "variant": "X",
     "colour": "b",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": 10,
+    "critical_strike_chance": 600,
     "active_skill_id": "forbidden_rite_alt_x",
     "description": "Lobs an exploding projectile near the targeted location, and extra projectiles toward enemies around you. The projectiles deal chaos damage based on your energy shield. Casting this spell damages you.",
     "skill_types": [
@@ -2795,8 +2795,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -2868,7 +2868,7 @@
     "variant": "X",
     "colour": "b",
     "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "critical_strike_chance": 750,
     "active_skill_id": "frost_bomb_alt_x",
     "description": "Creates a crystal which lasts for a duration. When the crystal's duration ends, it explodes, dealing cold damage to enemies around it.",
     "skill_types": [
@@ -2904,7 +2904,7 @@
     "variant": "Y",
     "colour": "b",
     "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "critical_strike_chance": 750,
     "active_skill_id": "frost_bomb_alt_y",
     "description": "Creates a crystal which lasts for a duration. When the crystal's duration ends, it explodes, dealing heavy cold damage to enemies around it.",
     "skill_types": [
@@ -2974,7 +2974,7 @@
     "variant": "X",
     "colour": "b",
     "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "critical_strike_chance": 750,
     "active_skill_id": "frostblink_alt_x",
     "description": "Teleport to a location, damaging enemies in an area at both ends of the teleport. Deals higher damage to chilled enemies, then removes chill from them. Cannot be supported by Unleash.",
     "skill_types": [
@@ -3103,7 +3103,7 @@
     "variant": "X",
     "colour": "b",
     "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "critical_strike_chance": 600,
     "active_skill_id": "galvanic_field_alt_x",
     "description": "Applies a buff boosting chance to shock. When you shock an enemy while you have this buff, creates a spherical field of energy attached to the shocked enemy for a duration, which will damage it and other nearby enemies with beams of lightning.",
     "skill_types": [
@@ -3135,7 +3135,7 @@
     "variant": "X",
     "colour": "b",
     "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "critical_strike_chance": 600,
     "active_skill_id": "player_glacial_cascade_alt_x",
     "description": "Icicles emerge from the ground in a series of small bursts, each damaging enemies caught in the area.",
     "skill_types": [
@@ -3254,8 +3254,8 @@
     "discriminator": "alt_x",
     "variant": "X",
     "colour": "b",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": 240,
+    "critical_strike_chance": 750,
     "active_skill_id": "hexblast_alt_x",
     "description": "Deals chaos damage to a single enemy, dealing more damage if they are Hexed, then removing the Hex. If the enemy was Hexed, also deals area damage to other enemies around the target, boosting damage and removing Hexes from those enemies in the same way.",
     "skill_types": [
@@ -3277,8 +3277,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -3290,8 +3290,8 @@
     "discriminator": "alt_y",
     "variant": "Y",
     "colour": "b",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": 270,
+    "critical_strike_chance": 1000,
     "active_skill_id": "hexblast_alt_y",
     "description": "Deals chaos damage to a single enemy. If the enemy was Hexed, also deals area damage to other enemies around the target.",
     "skill_types": [
@@ -3312,8 +3312,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -3325,8 +3325,8 @@
     "discriminator": "alt_x",
     "variant": "X",
     "colour": "r",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": -60,
+    "critical_strike_chance": 600,
     "active_skill_id": "holy_flame_totem_alt_x",
     "description": "Summons a totem that channels to fire a stream of flame at nearby enemies, and creates an area of consecrated ground around the totem.",
     "skill_types": [
@@ -3347,8 +3347,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -3450,8 +3450,8 @@
     "discriminator": "alt_x",
     "variant": "X",
     "colour": "b",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": 30,
+    "critical_strike_chance": 750,
     "active_skill_id": "ice_nova_alt_x",
     "description": "A circle of ice expands from the caster. If the caster targets near their Frostbolt projectiles, it will expand from a number of those projectiles instead. If this skill would repeat when cast this way, it will instead expand again from the same projectiles after a short delay.",
     "skill_types": [
@@ -3472,8 +3472,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -3485,8 +3485,8 @@
     "discriminator": "alt_y",
     "variant": "Y",
     "colour": "b",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": 80,
+    "critical_strike_chance": 750,
     "active_skill_id": "ice_nova_alt_y",
     "description": "A circle of ice expands from the caster.",
     "skill_types": [
@@ -3507,8 +3507,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -3554,8 +3554,8 @@
     "discriminator": "alt_x",
     "variant": "X",
     "colour": "b",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": 230,
+    "critical_strike_chance": 750,
     "active_skill_id": "ice_spear_alt_x",
     "description": "Launches a shard of ice that splits on hitting terrain or enemies. After splitting, the projectiles are in second form, which moves much faster and pierces through enemies.",
     "skill_types": [
@@ -3575,8 +3575,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -3589,7 +3589,7 @@
     "variant": "X",
     "colour": "g",
     "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "critical_strike_chance": 500,
     "active_skill_id": "ice_trap_alt_x",
     "description": "Throws a trap that creates a series of icy runic explosions in a circle around itself when triggered, dealing cold damage to all enemies caught in the blasts.",
     "skill_types": [
@@ -3618,8 +3618,8 @@
     "discriminator": "alt_x",
     "variant": "X",
     "colour": "b",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": 30,
+    "critical_strike_chance": 600,
     "active_skill_id": "icicle_mine_alt_x",
     "description": "Throws a mine that fires projectiles at enemies when detonated. These projectiles quickly dissipate as they travel, before disappearing.",
     "skill_types": [
@@ -3639,8 +3639,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -3652,8 +3652,8 @@
     "discriminator": "alt_y",
     "variant": "Y",
     "colour": "b",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": -10,
+    "critical_strike_chance": 400,
     "active_skill_id": "icicle_mine_alt_y",
     "description": "Throws a mine that fires projectiles around it when detonated. These projectiles quickly dissipate as they travel, before disappearing.",
     "skill_types": [
@@ -3673,8 +3673,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -3687,7 +3687,7 @@
     "variant": "X",
     "colour": "b",
     "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "critical_strike_chance": 500,
     "active_skill_id": "incinerate_alt_x",
     "description": "Continuously launches a torrent of fire from your hand, repeatedly damaging enemies. As you channel this spell longer, the flames spread wider close to you and spread longer directly in front of you. When you stop channelling you release a slow-moving wave of fire damage over a very large area that will apply a powerful Ignite.",
     "skill_types": [
@@ -3718,7 +3718,7 @@
     "variant": "Y",
     "colour": "b",
     "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "critical_strike_chance": 500,
     "active_skill_id": "incinerate_alt_y",
     "description": "Continuously launches a torrent of fire from your hand, repeatedly damaging enemies. As you channel this spell longer, the flames spread wider close to you and spread longer directly in front of you.",
     "skill_types": [
@@ -4054,8 +4054,8 @@
     "discriminator": "alt_x",
     "variant": "X",
     "colour": "b",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": 170,
+    "critical_strike_chance": 600,
     "active_skill_id": "lightning_conduit_alt_x",
     "description": "Lightning strikes a number of enemies around a targeted location. Cannot be supported by Spell Cascade.",
     "skill_types": [
@@ -4075,8 +4075,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -4089,7 +4089,7 @@
     "variant": "X",
     "colour": "b",
     "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "critical_strike_chance": 600,
     "active_skill_id": "lightning_tower_trap_alt_x",
     "description": "Throws a trap which, once triggered, will repeatedly strike multiple areas around it for a duration, dealing lightning damage.",
     "skill_types": [
@@ -4119,8 +4119,8 @@
     "discriminator": "alt_y",
     "variant": "Y",
     "colour": "b",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": 70,
+    "critical_strike_chance": 10000,
     "active_skill_id": "lightning_tower_trap_alt_y",
     "description": "Throws a trap which, once triggered, will repeatedly strike multiple areas around it for a duration, dealing lightning damage.",
     "skill_types": [
@@ -4138,8 +4138,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -4184,7 +4184,7 @@
     "variant": "X",
     "colour": "b",
     "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "critical_strike_chance": 600,
     "active_skill_id": "lightning_tendrils_alt_x",
     "description": "While you channel this skill, it releases pulses of electrical energy, dealing lightning damage in a semicircular area in front of you.",
     "skill_types": [
@@ -4214,7 +4214,7 @@
     "variant": "Y",
     "colour": "b",
     "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "critical_strike_chance": 600,
     "active_skill_id": "lightning_tendrils_alt_y",
     "description": "While you channel this skill, it releases pulses of electrical energy, dealing lightning damage in a growing semicircular area in front of you.",
     "skill_types": [
@@ -4243,8 +4243,8 @@
     "discriminator": "alt_x",
     "variant": "X",
     "colour": "b",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": 185,
+    "critical_strike_chance": 600,
     "active_skill_id": "lightning_trap_alt_x",
     "description": "Throws a trap that launches projectiles through the enemy that set it off, dealing lightning damage to them and subsequent targets.",
     "skill_types": [
@@ -4260,8 +4260,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -4384,7 +4384,7 @@
     "variant": "X",
     "colour": "b",
     "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "critical_strike_chance": 500,
     "active_skill_id": "orb_of_storms_alt_x",
     "description": "Creates an electrical orb that will strike enemies in its area of effect with beams of lightning when placed, as well as when you use a lightning skill while within its area. These beams of lightning can then split to hit more enemies. When striking enemies, this orb will teleport to a random enemy struck. Casting this skill again will replace the previous orb.",
     "skill_types": [
@@ -4420,7 +4420,7 @@
     "variant": "X",
     "colour": "b",
     "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "critical_strike_chance": 600,
     "active_skill_id": "penance_brand_alt_x",
     "description": "Creates a magical brand which can attach to a nearby enemy. It periodically activates while attached, adding energy to the branded enemy and causing a pulse that deals damage to the branded enemy and other nearby enemies. The pulse gains area of effect and damage for each energy on the branded enemy, up to 20. All energy is removed from the enemy when the brand is detached.",
     "skill_types": [
@@ -4456,7 +4456,7 @@
     "variant": "Y",
     "colour": "b",
     "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "critical_strike_chance": 600,
     "active_skill_id": "penance_brand_alt_y",
     "description": "Creates a magical brand which can attach to a nearby enemy. It periodically activates while attached, adding energy to the branded enemy and nearby enemies who do not have energy. When the brand is detached, all enemies with energy are dealt damage.",
     "skill_types": [
@@ -4584,7 +4584,7 @@
     "discriminator": "alt_x",
     "variant": "X",
     "colour": "b",
-    "damage_effectiveness": null,
+    "damage_effectiveness": -40,
     "critical_strike_chance": null,
     "active_skill_id": "power_siphon_alt_x",
     "description": "Fires your wand to fire a single projectile each at a number of nearby enemies, granting you a power charge if an enemy is killed by, or soon after, the hit.",
@@ -4602,8 +4602,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -4645,7 +4645,7 @@
     "variant": "X",
     "colour": "b",
     "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "critical_strike_chance": 600,
     "active_skill_id": "purifying_flame_alt_x",
     "description": "A wave of divine fire deals damage in a line, then creates Consecrated Ground and deals damage in an area around the targeted location. A larger shockwave then expands outwards, damaging enemies standing on Consecrated Ground that were not already hit.",
     "skill_types": [
@@ -4681,7 +4681,7 @@
     "variant": "X",
     "colour": "b",
     "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "critical_strike_chance": 550,
     "active_skill_id": "pyroclast_mine_alt_x",
     "description": "Throws a mine that deals damage in an area when detonated, then launches fiery projectiles that rain down around it, each exploding to deal damage in a smaller area. Placed mines apply a fire exposure aura to nearby enemies.",
     "skill_types": [
@@ -4910,8 +4910,8 @@
     "discriminator": "alt_x",
     "variant": "X",
     "colour": "r",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": 30,
+    "critical_strike_chance": 600,
     "active_skill_id": "reap_alt_x",
     "description": "A bloody scythe swipes around you, applying a physical damage over time debuff and hitting enemies with physical damage. If any survive, you gain a blood charge which raises the damage and cost of the skill. Players can have 5 maximum blood charges.",
     "skill_types": [
@@ -4933,8 +4933,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -5111,7 +5111,7 @@
     "variant": "X",
     "colour": "g",
     "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "critical_strike_chance": 500,
     "active_skill_id": "seismic_trap_alt_x",
     "description": "Throws a trap which, once triggered, releases a number of waves. Each wave deals damage in a series of small bursts in a line, ending with a larger burst.",
     "skill_types": [
@@ -5204,7 +5204,7 @@
     "variant": "X",
     "colour": "b",
     "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "critical_strike_chance": 600,
     "active_skill_id": "shock_nova_alt_x",
     "description": "Casts a ring of Lightning around you, followed by a larger Lightning nova. Each effect hits enemies caught in their area with Lightning Damage. This then repeats, with each repeat offset from the previous in the direction you target.",
     "skill_types": [
@@ -5238,8 +5238,8 @@
     "discriminator": "alt_x",
     "variant": "X",
     "colour": "r",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": 30,
+    "critical_strike_chance": 500,
     "active_skill_id": "shockwave_totem_alt_x",
     "description": "Summons a totem that shakes the earth around you, damaging enemies.",
     "skill_types": [
@@ -5258,8 +5258,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -5432,8 +5432,8 @@
     "discriminator": "alt_x",
     "variant": "X",
     "colour": "b",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": 300,
+    "critical_strike_chance": 1000,
     "active_skill_id": "soulrend_alt_x",
     "description": "Fires a projectile that deals chaos damage to enemies it hits and leeches some of that damage as energy shield.",
     "skill_types": [
@@ -5453,8 +5453,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -5466,8 +5466,8 @@
     "discriminator": "alt_y",
     "variant": "Y",
     "colour": "b",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": 70,
+    "critical_strike_chance": 500,
     "active_skill_id": "soulrend_alt_y",
     "description": "Fires a series of projectiles in a spiral that turn towards enemies in front of them, damaging and piercing through those they hit, and leeching some of that damage as energy shield. As the projectiles travel, they repeatedly apply a short but powerful chaos damage over time debuff to each enemy in an area around them.",
     "skill_types": [
@@ -5492,8 +5492,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -5505,8 +5505,8 @@
     "discriminator": "alt_x",
     "variant": "X",
     "colour": "b",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": 100,
+    "critical_strike_chance": 600,
     "active_skill_id": "spark_alt_x",
     "description": "Launches unpredictable sparks in all directions that move randomly until they hit an enemy or expire.",
     "skill_types": [
@@ -5527,8 +5527,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -5540,8 +5540,8 @@
     "discriminator": "alt_y",
     "variant": "Y",
     "colour": "b",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": 90,
+    "critical_strike_chance": 600,
     "active_skill_id": "spark_alt_y",
     "description": "Launches unpredictable sparks with that move randomly with large differences in speed and distance until they hit an enemy or expire.",
     "skill_types": [
@@ -5562,8 +5562,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -5812,8 +5812,8 @@
     "discriminator": "alt_x",
     "variant": "X",
     "colour": "b",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": -40,
+    "critical_strike_chance": 600,
     "active_skill_id": "storm_brand_alt_x",
     "description": "Creates a magical brand which can attach to a nearby enemy. It periodically activates while attached, firing a beam which deals damage to the branded enemy and those around it. The brand will detach if the enemy dies.",
     "skill_types": [
@@ -5835,8 +5835,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -5848,8 +5848,8 @@
     "discriminator": "alt_x",
     "variant": "X",
     "colour": "b",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": -20,
+    "critical_strike_chance": 600,
     "active_skill_id": "storm_burst_new_alt_x",
     "description": "Unleash orbs of energy while you channel that repeatedly jump away from the targeted location until their duration expires, dealing damage in a small area after each jump. When you stop channelling, all remaining orbs explode, dealing higher damage in a larger area.",
     "skill_types": [
@@ -5867,8 +5867,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -5880,8 +5880,8 @@
     "discriminator": "alt_x",
     "variant": "X",
     "colour": "b",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": 150,
+    "critical_strike_chance": 600,
     "active_skill_id": "storm_call_alt_x",
     "description": "Sets a marker at a location. After a short duration, a bolt strikes the marker, dealing physical damage around it and causing bolts to strike at any other markers you've cast. Bolt impacts will leave behind a pool of boiling blood, which deals physical damage over time to enemies within it for a secondary duration.",
     "skill_types": [
@@ -5904,8 +5904,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -5991,7 +5991,7 @@
     "variant": "X",
     "colour": "b",
     "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "critical_strike_chance": 600,
     "active_skill_id": "stormbind_alt_x",
     "description": "Channel to spread runes on the ground in a growing pattern. The runes fade away after a duration, or will be immediately removed and deal damage in a circular area when detonated by Rune Blast. Enemies standing on the runes are Hindered, reducing their movement speed.",
     "skill_types": [
@@ -6697,8 +6697,8 @@
     "discriminator": "alt_y",
     "variant": "Y",
     "colour": "g",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": -20,
+    "critical_strike_chance": 500,
     "active_skill_id": "tornado_alt_y",
     "description": "Create a Tornado of a random element that hinders and repeatedly damages enemies around it, converting physical damage to its element. The Tornado will chase down enemies for a duration.",
     "skill_types": [
@@ -6724,8 +6724,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -6875,7 +6875,7 @@
     "variant": "X",
     "colour": "b",
     "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "critical_strike_chance": 700,
     "active_skill_id": "void_sphere_alt_x",
     "description": "Creates a Void Sphere which Hinders enemies in an area around it, with the debuff being stronger on enemies closer to the sphere. It also regularly releases pulses of area damage. The Void Sphere will consume the corpses of any enemies which die in its area. Can only have one Void Sphere at a time.",
     "skill_types": [
@@ -6909,8 +6909,8 @@
     "discriminator": "alt_x",
     "variant": "X",
     "colour": "g",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": 110,
+    "critical_strike_chance": 500,
     "active_skill_id": "volatile_dead_alt_x",
     "description": "Corpses near the targeted location explode, dealing damage in a small area and creating an orb which detonates after a duration, dealing spell damage in a larger area. The explosion of the corpse is not affected by modifiers to spell damage, and cannot be reflected.",
     "skill_types": [
@@ -6932,8 +6932,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -6945,8 +6945,8 @@
     "discriminator": "alt_y",
     "variant": "Y",
     "colour": "g",
-    "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "damage_effectiveness": 110,
+    "critical_strike_chance": 500,
     "active_skill_id": "volatile_dead_alt_y",
     "description": "Corpses near the targeted location explode, dealing damage in a small area and creating an orb which moves towards nearby enemies before dealing spell damage in a larger area. The explosion of the corpse is not affected by modifiers to spell damage, and cannot be reflected.",
     "skill_types": [
@@ -6967,8 +6967,8 @@
     "verification": {
       "original_skill_found": true,
       "name_found": true,
-      "damage_effectiveness_found": false,
-      "status": "partial"
+      "damage_effectiveness_found": true,
+      "status": "source_data_present"
     }
   },
   {
@@ -7011,7 +7011,7 @@
     "variant": "X",
     "colour": "b",
     "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "critical_strike_chance": 750,
     "active_skill_id": "vortex_alt_x",
     "description": "An icy blast explodes around the caster, dealing cold damage to enemies, and leaving behind a whirling vortex which deals cold damage over time and chills enemies caught in it. If the caster targets near their Frostbolt projectiles, it will explode from a number of those projectiles instead, destroying them.",
     "skill_types": [
@@ -7049,7 +7049,7 @@
     "variant": "Y",
     "colour": "b",
     "damage_effectiveness": null,
-    "critical_strike_chance": null,
+    "critical_strike_chance": 600,
     "active_skill_id": "wave_of_conviction_alt_y",
     "description": "An expanding wave of energy surges outwards from you, damaging enemies in a ring-shaped area over a duration. The ring then returns, damaging enemies again on the way back. Only one Wave of Conviction can be active at a time",
     "skill_types": [

@@ -1,0 +1,13 @@
+{
+  "game": "Path of Exile 1",
+  "game_version": "3.30",
+  "generated_at": "2026-12-22T21:26:15.013Z",
+  "source_file": "skill-gems.json",
+  "total_transfigured": 215,
+  "alt_x_count": 155,
+  "alt_y_count": 60,
+  "original_matches": 215,
+  "damage_effectiveness_available": 50,
+  "review_count": 165,
+  "warning": "Damage effectiveness is copied from RePoE source data. It is not a measure of total skill damage."
+}
